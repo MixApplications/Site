@@ -171,9 +171,8 @@ const ctx = { apps, play, data: { ...data, faqFamilies: families }, policies, as
 // ---------------------------------------------------------------- pages
 const list = [];
 list.push(pages.home(ctx));
-const icons = { '{mail}': ICON.mail, '{whatsapp}': ICON.whatsapp, '{search}': ICON.search,
-  '{mail_s}': ICON.mail.replace(/width="22" height="22"/, 'width="18" height="18"'),
-  '{whatsapp_s}': ICON.whatsapp.replace(/width="22" height="22"/, 'width="18" height="18"') };
+const icons = { '{mail}': ICON.mail, '{search}': ICON.search,
+  '{mail_s}': ICON.mail.replace(/width="22" height="22"/, 'width="18" height="18"') };
 let supportHtml = read('content/support.html');
 // drop the groups of unreleased apps, and their tags on shared answers
 supportHtml = supportHtml.split(/(?=    <!-- ---------- )/).map(part => {

@@ -186,8 +186,6 @@ footer.site{background:var(--navy);color:var(--on-dark);padding:52px 0 40px;marg
 .btn svg{flex-shrink:0}
 .btn--ghost{background:var(--surface);color:var(--ink);border-color:var(--border)}
 .btn--ghost:hover{border-color:var(--c,var(--blue));filter:none}
-.btn--off,.btn--off:hover{cursor:not-allowed;color:var(--dim);border-color:var(--border)}
-.slow{margin-top:10px;font-weight:600;color:var(--dim)}
 .btn--sm{padding:8px 13px;font-size:.88rem;border-radius:7px}
 @media (prefers-color-scheme:dark){
   .btn:not(.btn--ghost){color:#0C1520}
@@ -316,7 +314,7 @@ details.full[open]>summary::before{transform:rotate(90deg)}
 .others img{width:34px;height:34px;border-radius:9px;border:1px solid var(--border)}
 
 /* ---- 11. support -------------------------------------------------------- */
-.support-hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px}
+.support-hero{display:grid;grid-template-columns:1fr;gap:20px;margin-top:26px}
 .ccard{padding:24px;display:flex;flex-direction:column}
 .ccard .ic{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--csoft);color:var(--c);margin-bottom:14px}
 .ccard h2{font-size:1.1rem;font-weight:700}
@@ -514,7 +512,6 @@ details.q .a strong{color:var(--ink);font-weight:600}
   .apphead .cta{grid-column:1/-1;min-width:0;flex-direction:row}
   .apphead .cta .btn{flex:1}
   .shots img{height:240px}
-  .support-hero{grid-template-columns:1fr}
   .panel{padding:22px 18px}
   .appmain .panel{padding:20px 18px}
   .principles{grid-template-columns:1fr}
