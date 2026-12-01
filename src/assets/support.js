@@ -94,3 +94,39 @@
     try { active.scrollIntoView({ block: 'nearest', inline: 'center' }); } catch (e) {}
   }
 })();
+
+/* Email form: the browser's own required/minlength checks stop an empty message;
+   then the user's email app opens with the subject and body filled in. Labels are
+   read from the page, so the email uses the page's language. A repeated or late
+   tap within a few seconds is ignored, so the email app opens once. */
+(function () {
+  'use strict';
+  var form = document.getElementById('mailform');
+  if (!form) return;
+  var to = form.getAttribute('action').replace(/^mailto:/, '');
+  var app = document.getElementById('mf-app');
+  var what = document.getElementById('mf-what');
+  var phone = document.getElementById('mf-phone');
+  var send = form.querySelector('button[type=submit]');
+  var busy = false;
+  function label(el) { var l = form.querySelector('label[for="' + el.id + '"]'); return l ? l.textContent.trim() : ''; }
+  // spaces alone are not an answer
+  function trimCheck(el, min) { el.setCustomValidity(el.value.trim().length < min ? label(el) : ''); }
+  phone.addEventListener('input', function () { trimCheck(phone, 2); });
+  what.addEventListener('input', function () { trimCheck(what, 20); });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (busy) return;
+    trimCheck(phone, 2); trimCheck(what, 20);
+    if (!form.reportValidity()) return;
+    busy = true; send.disabled = true;
+    setTimeout(function () { busy = false; send.disabled = false; }, 4000);
+    var lines = ['mf-app', 'mf-phone', 'mf-ver', 'mf-usb'].map(function (id) {
+      var el = document.getElementById(id), v = el.value.trim();
+      return v ? label(el) + ': ' + v : '';
+    }).filter(Boolean);
+    var body = lines.join('\n') + '\n\n' + label(what) + '\n' + what.value.trim() + '\n';
+    var subject = app.value + ' - ' + phone.value.trim();
+    location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+})();

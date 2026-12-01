@@ -3113,5 +3113,15 @@
  "tl.usb-defragmenter.summary": "Ultimate USB와 USB Tools의 USB 디프래그멘터는 FAT32와 exFAT 파티션의 조각 모음을 합니다. 토큰이 들지 않으며, 중간에 뽑아도 이동된 파일은 안전합니다.",
  "tl.usb-encryption.summary": "Ultimate USB의 USB 암호화는 USB 드라이브를 지우고 8자 이상의 비밀번호로 암호화합니다. 그 후에는 Ultimate USB에서만 열립니다.",
  "tl.ventoy.summary": "Ultimate USB 또는 Ventoy (Unofficial)로 USB 드라이브에 Ventoy를 설치하고, ISO 파일을 복사한 뒤 부팅할 때 하나를 고르세요. 설치에는 토큰 2개, 업데이트와 지우기에는 1개가 쓰입니다.",
- "tl.wipe-usb.summary": "Ultimate USB와 USB Tools의 USB 지우기는 다섯 가지 방법 중 하나로 드라이브 전체를 덮어쓰고, 검증할 수 있으며, 삭제 보고서를 제공합니다. 토큰이 들지 않습니다."
+ "tl.wipe-usb.summary": "Ultimate USB와 USB Tools의 USB 지우기는 다섯 가지 방법 중 하나로 드라이브 전체를 덮어쓰고, 검증할 수 있으며, 삭제 보고서를 제공합니다. 토큰이 들지 않습니다.",
+ "sup.f.app": "앱",
+ "sup.f.lead": "양식을 작성하세요. 그러면 메시지가 작성된 상태로 이메일 앱이 열립니다.",
+ "sup.f.other": "기타",
+ "sup.f.phone": "휴대폰 모델",
+ "sup.f.pick": "앱 선택",
+ "sup.f.send": "이메일 작성",
+ "sup.f.shot": "이메일 앱이 열리면 오류나 멈춘 화면의 스크린샷을 첨부해 주세요.",
+ "sup.f.usb": "USB 앱: 드라이브 용량, 파일 시스템, 어댑터",
+ "sup.f.ver": "앱 버전(알고 있는 경우)",
+ "sup.f.what": "무엇을 하고 있었고, 어떤 일이 일어났나요?"
 }
