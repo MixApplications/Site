@@ -1,5 +1,5 @@
 // Page bodies. Each returns { path, title, description, nav, main, ... } for layout().
-import { ICON, PLAY_DEV, SITE, EMAIL, WHATSAPP } from './layout.mjs';
+import { ICON, PLAY_DEV, SITE, EMAIL } from './layout.mjs';
 import { esc, playText, stripTags, playImg, installsNumber, compact, MIN_RATING } from './util.mjs';
 
 const playUrl = pkg => `https://play.google.com/store/apps/details?id=${pkg}`;
@@ -337,7 +337,7 @@ ${fragment.replace('<!--applist-->', applist).replace(/\{count\}/g, String(count
 </main>`;
   return {
     path: '/contact.html', nav: 'support',
-    title: 'MixApplications support: app help, email and WhatsApp', titleKey: 'sup.title',
+    title: 'MixApplications support: app help and email', titleKey: 'sup.title',
     description: SUP_DESC, descKey: 'sup.desc', i18n: { 'sup.desc': SUP_DESC },
     scripts: ['support.js'],
     head: (() => {
@@ -388,7 +388,7 @@ ${ctx.policies.map(p => `      <a href="/${p.file}"${p.file === file ? ' aria-cu
 //   kind     tool | faq | whatsnew | tokens | guide
 const KIND = { tool: ['Tools', 'pg.k.tool'], faq: ['FAQ', 'pg.k.faq'], whatsnew: ["What's new", 'pg.k.new'], tokens: ['Tokens', 'pg.k.tokens'], guide: ['Guides', 'pg.k.guide'], about: ['About', 'pg.k.about'] };
 const HOME_DESC = 'Free Android apps: bootable USB and Ventoy, USB repair and file manager, PDF and Office editor, private vault, MIUI themes and a puzzle game. All on your phone.';
-const SUP_DESC = 'Answers to the most common questions about MixApplications apps, and how to contact us by email or WhatsApp.';
+const SUP_DESC = 'Answers to the most common questions about MixApplications apps, and how to contact us by email.';
 const APP_TITLE = '{name} for Android — MixApplications';
 // shared last feature card on every USB app page (owner 2026-11-19); also in its JSON-LD featureList so counts match
 const USB_EASY = { title: 'Simple and easy to use', text: 'A clear interface: most jobs take a few steps.' };
@@ -409,7 +409,7 @@ ${inApps.map(a => `        <li><a href="/apps/${a.id}.html"><img src="${iconSrc(
       </ul>
 ${meta.kind === 'tool' || (meta.kind === 'faq' && owner?.category === 'usb')
   || (meta.kind === 'guide' && meta.key !== 'gd.fix-usb' && inApps.some(a => a.category === 'usb')) ? `      <p><a href="/guides/fix-usb-drive.html" data-i18n="foot.g4">Fix a damaged USB drive</a></p>
-` : ''}      <p><a href="/contact.html" data-i18n="pg.help">Still stuck? Ask us by WhatsApp or email.</a></p>
+` : ''}      <p><a href="/contact.html" data-i18n="pg.help">Still stuck? Email us.</a></p>
     </section>
 ` : '';
   const main = `<main id="main" class="wrap narrow">
