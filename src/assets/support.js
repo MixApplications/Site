@@ -95,10 +95,10 @@
   }
 })();
 
-/* Email form: the browser's own required/minlength checks stop an empty message;
-   then the user's email app opens with the subject and body filled in. Labels are
-   read from the page, so the email uses the page's language. A repeated or late
-   tap within a few seconds is ignored, so the email app opens once. */
+/* Email form: the browser's own required check stops an empty field, and the message
+   needs a few real letters; then the user's email app opens with the subject and body
+   filled in. Labels are read from the page, so the email uses the page's language.
+   A repeated or late tap within a few seconds is ignored, so the email app opens once. */
 (function () {
   'use strict';
   var form = document.getElementById('mailform');
@@ -107,17 +107,42 @@
   var app = document.getElementById('mf-app');
   var what = document.getElementById('mf-what');
   var phone = document.getElementById('mf-phone');
+  var tooShort = document.getElementById('mf-short');
   var send = form.querySelector('button[type=submit]');
   var busy = false;
+  var MIN_WORDS = 3;   // "الاعلانات لا تعمل" / "ads not working" pass; "not working", "ok" or nothing do not
   function label(el) { var l = form.querySelector('label[for="' + el.id + '"]'); return l ? l.textContent.trim() : ''; }
-  // spaces alone are not an answer
-  function trimCheck(el, min) { el.setCustomValidity(el.value.trim().length < min ? label(el) : ''); }
-  phone.addEventListener('input', function () { trimCheck(phone, 2); });
-  what.addEventListener('input', function () { trimCheck(what, 20); });
+  // Intl.Segmenter also finds words in Chinese, Japanese and Thai, which use no spaces;
+  // without it, words are runs of letters/digits between spaces and punctuation
+  function words(s) {
+    if (window.Intl && Intl.Segmenter) {
+      var n = 0, it = new Intl.Segmenter(document.documentElement.lang || undefined, { granularity: 'word' }).segment(s);
+      for (var seg of it) if (seg.isWordLike) n++;
+      return n;
+    }
+    return (s.match(/[\p{L}\p{N}]+/gu) || []).length;
+  }
+  // too few words: block the send and ask for more details (the message names the minimum).
+  // After a blocked send the reason also stays under the box, since the browser's own
+  // bubble fades after a few seconds on phones.
+  var tried = false;
+  // the browser would block an invalid send before 'submit' fires, so the reason below
+  // would never show; this script runs the same checks itself (reportValidity below)
+  form.noValidate = true;
+  function checkWhat() {
+    var bad = words(what.value) < MIN_WORDS;
+    what.setCustomValidity(bad ? tooShort.textContent.trim() : '');
+    tooShort.hidden = !(tried && bad);
+    what.setAttribute('aria-invalid', String(tried && bad));
+  }
+  what.addEventListener('input', checkWhat);
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (busy) return;
-    trimCheck(phone, 2); trimCheck(what, 20);
+    // spaces alone count as empty
+    phone.value = phone.value.trim(); what.value = what.value.trim();
+    tried = true;
+    checkWhat();
     if (!form.reportValidity()) return;
     busy = true; send.disabled = true;
     setTimeout(function () { busy = false; send.disabled = false; }, 4000);

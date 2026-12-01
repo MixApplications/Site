@@ -3155,5 +3155,6 @@
  "sup.f.shot": "Screenshot o file: quando si apre la tua app di posta, tocca la graffetta per allegarli.",
  "sup.f.usb": "Per le app USB: dimensione dell'unità, file system e adattatore",
  "sup.f.ver": "Versione dell'app (se la conosci)",
- "sup.f.what": "Cosa stavi facendo e cosa è successo?"
+ "sup.f.what": "Cosa stavi facendo e cosa è successo?",
+ "sup.f.short": "Aggiungi più dettagli sul tuo problema (almeno 3 parole) così possiamo aiutarti."
 }

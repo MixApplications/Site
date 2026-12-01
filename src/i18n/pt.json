@@ -3173,5 +3173,6 @@
  "sup.f.shot": "Capturas de tela ou arquivos: quando seu app de e-mail abrir, toque no clipe para anexá-los.",
  "sup.f.usb": "Para apps USB: tamanho do pendrive, sistema de arquivos e adaptador",
  "sup.f.ver": "Versão do app (se souber)",
- "sup.f.what": "O que você estava fazendo e o que aconteceu?"
+ "sup.f.what": "O que você estava fazendo e o que aconteceu?",
+ "sup.f.short": "Adicione mais detalhes sobre o seu problema (pelo menos 3 palavras) para que possamos ajudar."
 }

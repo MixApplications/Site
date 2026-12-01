@@ -326,6 +326,8 @@ details.full[open]>summary::before{transform:rotate(90deg)}
 .mailform textarea{resize:vertical;min-height:7.5em}
 .mailform :focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-soft)}
 .mailform .btn:disabled{opacity:.6;cursor:progress}
+.mailform .err{margin-top:6px;color:var(--rose);font-weight:600;font-size:.93rem}
+.mailform [aria-invalid=true]{border-color:var(--rose)}
 .mailform .hint{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-weight:600;color:var(--ink)}
 .mailform .hint svg{flex:none;margin-top:2px;color:var(--blue)}
 .checklist{margin-top:20px;padding:22px 24px;background:var(--tint)}

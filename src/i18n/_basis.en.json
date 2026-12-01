@@ -3167,5 +3167,6 @@
  "sup.f.shot": "Screenshots or files: when your email app opens, tap the paperclip to attach them.",
  "sup.f.usb": "For USB apps: drive size, file system and adapter",
  "sup.f.ver": "App version (if you know it)",
- "sup.f.what": "What were you doing, and what happened?"
+ "sup.f.what": "What were you doing, and what happened?",
+ "sup.f.short": "Please add more details about your issue (at least 3 words) so we can help you."
 }

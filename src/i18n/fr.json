@@ -3173,5 +3173,6 @@
  "sup.f.shot": "Captures d'écran ou fichiers : quand votre application de messagerie s'ouvre, touchez le trombone pour les joindre.",
  "sup.f.usb": "Pour les applications USB : taille de la clé, système de fichiers et adaptateur",
  "sup.f.ver": "Version de l'application (si vous la connaissez)",
- "sup.f.what": "Que faisiez-vous, et que s'est-il passé ?"
+ "sup.f.what": "Que faisiez-vous, et que s'est-il passé ?",
+ "sup.f.short": "Ajoutez plus de détails sur votre problème (au moins 3 mots) pour que nous puissions vous aider."
 }

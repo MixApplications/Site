@@ -161,7 +161,19 @@ try {
   await typeInto('#mf-what', '                         ');   // spaces only
   await tap('#mailform button[type=submit]');
   await sleep(400);
-  check('email form: a message of spaces only opens no email', navs.length === 0, JSON.stringify(navs));
+  const MIN3 = 'Please add more details about your issue (at least 3 words) so we can help you.';
+  const whyBlank = await js(`document.getElementById('mf-what').validationMessage`);
+  check('email form: a message of spaces only opens no email and says why', navs.length === 0 && whyBlank === MIN3, JSON.stringify([navs, whyBlank]));
+  for (const one of ['ok.', 'الاعلانات', 'not working']) {   // one or two words, Latin and Arabic
+    await js(`document.getElementById('mf-what').value = ''`);
+    await typeInto('#mf-what', one);
+    await tap('#mailform button[type=submit]');
+    await sleep(400);
+    const why = await js(`({ bubble: document.getElementById('mf-what').validationMessage,
+      shown: (e => e.offsetParent !== null ? e.textContent.trim() : null)(document.getElementById('mf-short')) })`);
+    check(`email form: a too-short message (${one}) opens no email and asks for more details`, navs.length === 0 && why.bubble === MIN3 && why.shown === MIN3, JSON.stringify([navs, why]));
+  }
+  await shot('support-form-error');
   await js(`document.getElementById('mf-what').value = ''`);
   await typeInto('#mf-what', 'Level 12 freezes after the second hint.');
   await tap('#mailform button[type=submit]');
@@ -173,6 +185,20 @@ try {
   check('email form: the email holds what was typed', !!q && q.get('subject') === 'TumTum - Pixel 8'
     && /App: TumTum\n/.test(q.get('body')) && /Phone model: Pixel 8\n/.test(q.get('body'))
     && q.get('body').includes('Level 12 freezes after the second hint.') && !/version|USB apps/.test(q.get('body')), q ? JSON.stringify([q.get('subject'), q.get('body')]) : 'no mailto');
+  // a short real message is accepted (owner 2026-12-01: "الاعلانات لا تعمل" was refused by the old 20-character minimum)
+  await sleep(4200);   // past the repeated-tap guard
+  await js(`document.getElementById('mf-what').value = ''`);
+  await typeInto('#mf-what', 'الاعلانات لا تعمل');
+  navs.length = 0;
+  await tap('#mailform button[type=submit]');
+  await sleep(600);
+  const ar = navs.filter(u => u.startsWith('mailto:'));
+  const arBody = ar[0] ? new URLSearchParams(ar[0].split('?')[1].replace(/\+/g, '%2B')).get('body') : '';
+  check('email form: a short real message ("الاعلانات لا تعمل") opens the email with that text', ar.length === 1 && arBody.includes('الاعلانات لا تعمل'), `${ar.length} mailto, body ${JSON.stringify(arBody)}`);
+  check('email form: the reason under the box is gone once the message is long enough', await js(`document.getElementById('mf-short').hidden && document.getElementById('mf-what').getAttribute('aria-invalid') === 'false'`));
+  await open('/ar/contact.html');
+  const arMsg = await js(`document.getElementById('mf-short').textContent.trim()`);
+  check('email form: the too-short message is translated', arMsg.length > 0 && arMsg !== MIN3, arMsg);
 
   // 4. language: a translated language turns the page around; a legal page stays tagged English
   const rtl = langs.find(l => l.rtl);

@@ -3173,5 +3173,6 @@
  "sup.f.shot": "Screenshots oder Dateien: Wenn sich Ihre E-Mail-App öffnet, tippen Sie auf die Büroklammer, um sie anzuhängen.",
  "sup.f.usb": "Für USB-Apps: Laufwerksgröße, Dateisystem und Adapter",
  "sup.f.ver": "App-Version (falls bekannt)",
- "sup.f.what": "Was haben Sie gemacht, und was ist passiert?"
+ "sup.f.what": "Was haben Sie gemacht, und was ist passiert?",
+ "sup.f.short": "Bitte beschreiben Sie Ihr Problem genauer (mindestens 3 Wörter), damit wir Ihnen helfen können."
 }

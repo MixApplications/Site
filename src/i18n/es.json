@@ -3173,5 +3173,6 @@
  "sup.f.shot": "Capturas o archivos: cuando se abra tu app de correo, toca el clip para adjuntarlos.",
  "sup.f.usb": "Para apps USB: tamaño de la unidad, sistema de archivos y adaptador",
  "sup.f.ver": "Versión de la app (si la sabes)",
- "sup.f.what": "¿Qué estabas haciendo y qué pasó?"
+ "sup.f.what": "¿Qué estabas haciendo y qué pasó?",
+ "sup.f.short": "Añade más detalles sobre tu problema (al menos 3 palabras) para que podamos ayudarte."
 }
