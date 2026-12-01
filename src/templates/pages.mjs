@@ -331,9 +331,10 @@ export function support(ctx, fragment) {
           <button type="button" data-app="all" aria-pressed="true"><span class="dot">${ICON.all}</span><span data-i18n="sup.app.all">All apps</span></button>
 ${data.faqFamilies.map(f => `          <button type="button" data-app="${f.id}" aria-pressed="false">${iconFor(f)}<span data-i18n="${f.key}">${f.name}</span></button>`).join('\n')}
         </div>`;
+  const appOptions = apps.filter(a => a.status === 'live').map(a => `          <option>${a.name}</option>`).join('\n');
   const count = (fragment.match(/<details class="q"/g) || []).length;
   const main = `<main id="main" class="wrap narrow">
-${fragment.replace('<!--applist-->', applist).replace(/\{count\}/g, String(count))}
+${fragment.replace('<!--applist-->', applist).replace('<!--appoptions-->', appOptions).replace(/\{count\}/g, String(count))}
 </main>`;
   return {
     path: '/contact.html', nav: 'support',

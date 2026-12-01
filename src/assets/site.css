@@ -320,6 +320,12 @@ details.full[open]>summary::before{transform:rotate(90deg)}
 .ccard h2{font-size:1.1rem;font-weight:700}
 .ccard p{color:var(--dim);font-size:.93rem;margin-top:6px;flex:1}
 .ccard .btn{margin-top:18px;overflow-wrap:anywhere}
+.mailform{display:flex;flex-direction:column;margin-top:14px}
+.mailform label{font-weight:600;font-size:.93rem;margin-top:12px}
+.mailform input,.mailform select,.mailform textarea{width:100%;margin-top:5px;font-family:var(--sans);font-size:1rem;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:11px 14px}
+.mailform textarea{resize:vertical;min-height:7.5em}
+.mailform :focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-soft)}
+.mailform .btn:disabled{opacity:.6;cursor:progress}
 .checklist{margin-top:20px;padding:22px 24px;background:var(--tint)}
 .checklist h2{font-size:1.05rem;font-weight:700}
 .checklist p{color:var(--dim);font-size:.94rem;margin-top:4px}

@@ -66,12 +66,13 @@ if (!target) {
 }
 const ws = new WebSocket(target.webSocketDebuggerUrl);
 await new Promise(r => ws.addEventListener('open', r));
-let seq = 0; const pending = new Map(); const errors = []; const paused = [];
+let seq = 0; const pending = new Map(); const errors = []; const paused = []; const navs = [];
 ws.addEventListener('message', e => {
   const m = JSON.parse(e.data);
   const done = typeof m.id === 'number' ? pending.get(m.id) : undefined;
   if (typeof done === 'function') { pending.delete(m.id); done(m); }
   if (m.method === 'Fetch.requestPaused') paused.push(m.params.requestId);
+  if (m.method === 'Page.frameRequestedNavigation') navs.push(m.params.url);
   if (m.method === 'Runtime.exceptionThrown') errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text);
   if (m.method === 'Runtime.consoleAPICalled' && m.params.type === 'error') errors.push(m.params.args.map(a => a.value ?? a.description).join(' '));
   if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error' && !/fonts\.g|play-lh|favicon/.test(m.params.entry.url || '')) errors.push(m.params.entry.text + ' ' + (m.params.entry.url || ''));
@@ -146,6 +147,32 @@ try {
   await js(`(() => { const i = document.getElementById('kbsearch'); i.value = 'zzzz-no-such-answer'; i.dispatchEvent(new Event('input')); })()`);
   check('a search with no match shows the empty state', await js(`!document.getElementById('noresult').classList.contains('hidden')`));
   await shot('support');
+
+  // 3b. email form: an empty or blank message cannot be sent; a filled one opens the email
+  //     app once (even on a double tap) with exactly what was typed
+  await open('/contact.html');
+  navs.length = 0;
+  await tap('#mailform button[type=submit]');
+  await sleep(400);
+  check('email form: an empty form opens no email', navs.length === 0 && await js(`!document.getElementById('mailform').checkValidity()`), JSON.stringify(navs));
+  const typeInto = async (sel, text) => { await tap(sel); await send('Input.insertText', { text }); };
+  await js(`(() => { const s = document.getElementById('mf-app'); s.value = 'TumTum'; s.dispatchEvent(new Event('change', { bubbles: true })); })()`);
+  await typeInto('#mf-phone', 'Pixel 8');
+  await typeInto('#mf-what', '                         ');   // spaces only
+  await tap('#mailform button[type=submit]');
+  await sleep(400);
+  check('email form: a message of spaces only opens no email', navs.length === 0, JSON.stringify(navs));
+  await js(`document.getElementById('mf-what').value = ''`);
+  await typeInto('#mf-what', 'Level 12 freezes after the second hint.');
+  await tap('#mailform button[type=submit]');
+  await tap('#mailform button[type=submit]');
+  await sleep(600);
+  const mail = navs.filter(u => u.startsWith('mailto:'));
+  const q = mail[0] ? new URLSearchParams(mail[0].split('?')[1].replace(/\+/g, '%2B')) : null;
+  check('email form: a double tap opens the email app once', mail.length === 1, `${mail.length} mailto navigation(s)`);
+  check('email form: the email holds what was typed', !!q && q.get('subject') === 'TumTum - Pixel 8'
+    && /App: TumTum\n/.test(q.get('body')) && /Phone model: Pixel 8\n/.test(q.get('body'))
+    && q.get('body').includes('Level 12 freezes after the second hint.') && !/version|USB apps/.test(q.get('body')), q ? JSON.stringify([q.get('subject'), q.get('body')]) : 'no mailto');
 
   // 4. language: a translated language turns the page around; a legal page stays tagged English
   const rtl = langs.find(l => l.rtl);

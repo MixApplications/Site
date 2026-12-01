@@ -3163,5 +3163,15 @@
  "tl.usb-defragmenter.summary": "USB Defragmenter in Ultimate USB and USB Tools defragments FAT32 and exFAT partitions. It uses no tokens, and moved files stay safe if you unplug.",
  "tl.usb-encryption.summary": "USB Encryption in Ultimate USB erases a USB drive and encrypts it with your password of 8 or more characters. After that, it opens only in Ultimate USB.",
  "tl.ventoy.summary": "Install Ventoy on a USB drive with Ultimate USB or Ventoy (Unofficial), copy ISO files and pick one at boot. Install uses 2 tokens; Update and Clear 1.",
- "tl.wipe-usb.summary": "Wipe USB in Ultimate USB and USB Tools overwrites the whole drive with one of five methods, can verify it, and gives an erasure report. It uses no tokens."
+ "tl.wipe-usb.summary": "Wipe USB in Ultimate USB and USB Tools overwrites the whole drive with one of five methods, can verify it, and gives an erasure report. It uses no tokens.",
+ "sup.f.app": "App",
+ "sup.f.lead": "Fill in the form. Your email app then opens with your message ready to send.",
+ "sup.f.other": "Other",
+ "sup.f.phone": "Phone model",
+ "sup.f.pick": "Choose your app",
+ "sup.f.send": "Write the email",
+ "sup.f.shot": "When your email app opens, attach a screenshot of the error or the screen you're stuck on.",
+ "sup.f.usb": "For USB apps: drive size, file system and adapter",
+ "sup.f.ver": "App version (if you know it)",
+ "sup.f.what": "What were you doing, and what happened?"
 }

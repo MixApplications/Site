@@ -4,11 +4,29 @@
   </section>
 
   <div class="support-hero" id="channels">
-    <div class="tile ccard" style="--c:var(--blue);--csoft:var(--blue-soft)">
+    <div class="tile ccard" id="write" style="--c:var(--blue);--csoft:var(--blue-soft)">
       <div class="ic">{mail}</div>
       <h2 data-i18n="sup.9">Email</h2>
-      <p data-i18n="sup.10">For purchases, refunds, business inquiries and press — anything that needs a written record.</p>
-      <a class="btn" href="mailto:islam.saad2005@gmail.com">islam.saad2005@gmail.com</a>
+      <p data-i18n="sup.f.lead">Fill in the form. Your email app then opens with your message ready to send.</p>
+      <!-- the address stays out of the page text so every message goes through the required fields -->
+      <form class="mailform" id="mailform" action="mailto:islam.saad2005@gmail.com" method="get">
+        <label for="mf-app" data-i18n="sup.f.app">App</label>
+        <select id="mf-app" required>
+          <option value="" data-i18n="sup.f.pick">Choose your app</option>
+<!--appoptions-->
+          <option value="Other" data-i18n="sup.f.other">Other</option>
+        </select>
+        <label for="mf-phone" data-i18n="sup.f.phone">Phone model</label>
+        <input id="mf-phone" type="text" required maxlength="80" autocomplete="off">
+        <label for="mf-ver" data-i18n="sup.f.ver">App version (if you know it)</label>
+        <input id="mf-ver" type="text" maxlength="40" autocomplete="off">
+        <label for="mf-usb" data-i18n="sup.f.usb">For USB apps: drive size, file system and adapter</label>
+        <input id="mf-usb" type="text" maxlength="120" autocomplete="off">
+        <label for="mf-what" data-i18n="sup.f.what">What were you doing, and what happened?</label>
+        <textarea id="mf-what" name="body" required minlength="20" maxlength="1500" rows="5"></textarea>
+        <p class="hint" data-i18n="sup.f.shot">When your email app opens, attach a screenshot of the error or the screen you're stuck on.</p>
+        <button class="btn" type="submit" data-i18n="sup.f.send">Write the email</button>
+      </form>
     </div>
   </div>
 
@@ -1179,6 +1197,6 @@
     <h2 data-i18n="sup.200">Still stuck?</h2>
     <p data-i18n="sup.201">Email us with the four details above and we'll work through it with you.</p>
     <div class="still-btns">
-      <a class="btn" style="--c:var(--blue)" href="mailto:islam.saad2005@gmail.com">{mail_s}<span data-i18n="sup.9">Email</span></a>
+      <a class="btn" style="--c:var(--blue)" href="#write">{mail_s}<span data-i18n="sup.9">Email</span></a>
     </div>
   </div>

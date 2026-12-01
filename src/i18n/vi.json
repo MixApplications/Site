@@ -3151,5 +3151,15 @@
  "tl.usb-defragmenter.summary": "Trình chống phân mảnh USB trong Ultimate USB và USB Tools chống phân mảnh phân vùng FAT32 và exFAT. Công cụ không dùng token, và tệp đã di chuyển vẫn an toàn nếu bạn rút ổ.",
  "tl.usb-encryption.summary": "Mã hóa USB trong Ultimate USB xóa ổ USB và mã hóa ổ bằng mật khẩu của bạn dài 8 ký tự trở lên. Sau đó, ổ chỉ mở được trong Ultimate USB.",
  "tl.ventoy.summary": "Cài Ventoy lên ổ USB bằng Ultimate USB hoặc Ventoy (Unofficial), sao chép tệp ISO và chọn một tệp khi khởi động. Cài đặt dùng 2 token; Cập nhật và Xóa dùng 1.",
- "tl.wipe-usb.summary": "Xóa USB trong Ultimate USB và USB Tools ghi đè toàn bộ ổ bằng một trong năm phương pháp, có thể xác minh và cung cấp báo cáo xóa. Công cụ không dùng token."
+ "tl.wipe-usb.summary": "Xóa USB trong Ultimate USB và USB Tools ghi đè toàn bộ ổ bằng một trong năm phương pháp, có thể xác minh và cung cấp báo cáo xóa. Công cụ không dùng token.",
+ "sup.f.app": "Ứng dụng",
+ "sup.f.lead": "Điền vào biểu mẫu. Sau đó ứng dụng email của bạn sẽ mở với tin nhắn sẵn sàng để gửi.",
+ "sup.f.other": "Khác",
+ "sup.f.phone": "Mẫu điện thoại",
+ "sup.f.pick": "Chọn ứng dụng của bạn",
+ "sup.f.send": "Viết email",
+ "sup.f.shot": "Khi ứng dụng email mở ra, hãy đính kèm ảnh chụp màn hình lỗi hoặc màn hình bạn đang bị kẹt.",
+ "sup.f.usb": "Với ứng dụng USB: dung lượng ổ, hệ thống tệp và bộ chuyển đổi",
+ "sup.f.ver": "Phiên bản ứng dụng (nếu bạn biết)",
+ "sup.f.what": "Bạn đang làm gì và chuyện gì đã xảy ra?"
 }

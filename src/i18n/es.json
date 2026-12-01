@@ -3169,5 +3169,15 @@
  "tl.usb-defragmenter.summary": "En Ultimate USB y USB Tools, Desfragmentador USB desfragmenta particiones FAT32 y exFAT. No usa tokens, y los archivos movidos están a salvo si desconectas la unidad.",
  "tl.usb-encryption.summary": "En Ultimate USB, Cifrado USB borra una unidad USB y la cifra con tu contraseña de 8 o más caracteres. Después, solo se abre en Ultimate USB.",
  "tl.ventoy.summary": "Instala Ventoy en una unidad USB con Ultimate USB o Ventoy (Unofficial), copia archivos ISO y elige uno al arrancar. Instalar usa 2 tokens; Actualizar y Limpiar, 1.",
- "tl.wipe-usb.summary": "En Ultimate USB y USB Tools, Borrar USB sobrescribe toda la unidad con uno de cinco métodos, puede comprobarla y emite un informe de borrado. No usa tokens."
+ "tl.wipe-usb.summary": "En Ultimate USB y USB Tools, Borrar USB sobrescribe toda la unidad con uno de cinco métodos, puede comprobarla y emite un informe de borrado. No usa tokens.",
+ "sup.f.app": "App",
+ "sup.f.lead": "Rellena el formulario. Después se abrirá tu app de correo con el mensaje listo para enviar.",
+ "sup.f.other": "Otra",
+ "sup.f.phone": "Modelo del teléfono",
+ "sup.f.pick": "Elige tu app",
+ "sup.f.send": "Escribir el correo",
+ "sup.f.shot": "Cuando se abra tu app de correo, adjunta una captura de pantalla del error o de la pantalla en la que te quedaste.",
+ "sup.f.usb": "Para apps USB: tamaño de la unidad, sistema de archivos y adaptador",
+ "sup.f.ver": "Versión de la app (si la sabes)",
+ "sup.f.what": "¿Qué estabas haciendo y qué pasó?"
 }

@@ -3169,5 +3169,15 @@
  "tl.usb-defragmenter.summary": "Der USB Defragmentierer in Ultimate USB und USB Tools defragmentiert FAT32- und exFAT-Partitionen. Keine Token; verschobene Dateien bleiben sicher, wenn Sie das Laufwerk abziehen.",
  "tl.usb-encryption.summary": "Die USB-Verschlüsselung in Ultimate USB löscht ein USB-Laufwerk und verschlüsselt es mit Ihrem Passwort aus 8 oder mehr Zeichen. Danach öffnet es sich nur in Ultimate USB.",
  "tl.ventoy.summary": "Ventoy mit Ultimate USB oder Ventoy (Unofficial) auf ein USB-Laufwerk installieren, ISO-Dateien kopieren und beim Booten eine wählen. Installieren: 2 Token; Aktualisieren und Löschen: 1.",
- "tl.wipe-usb.summary": "USB löschen in Ultimate USB und USB Tools überschreibt das ganze Laufwerk mit einer von fünf Methoden, kann das Ergebnis prüfen und erstellt einen Löschbericht. Es verbraucht keine Token."
+ "tl.wipe-usb.summary": "USB löschen in Ultimate USB und USB Tools überschreibt das ganze Laufwerk mit einer von fünf Methoden, kann das Ergebnis prüfen und erstellt einen Löschbericht. Es verbraucht keine Token.",
+ "sup.f.app": "App",
+ "sup.f.lead": "Füllen Sie das Formular aus. Danach öffnet sich Ihre E-Mail-App mit der fertigen Nachricht.",
+ "sup.f.other": "Andere",
+ "sup.f.phone": "Handymodell",
+ "sup.f.pick": "App auswählen",
+ "sup.f.send": "E-Mail schreiben",
+ "sup.f.shot": "Wenn sich Ihre E-Mail-App öffnet, hängen Sie einen Screenshot des Fehlers oder des Bildschirms an, bei dem Sie nicht weiterkommen.",
+ "sup.f.usb": "Für USB-Apps: Laufwerksgröße, Dateisystem und Adapter",
+ "sup.f.ver": "App-Version (falls bekannt)",
+ "sup.f.what": "Was haben Sie gemacht, und was ist passiert?"
 }

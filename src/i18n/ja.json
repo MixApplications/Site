@@ -3151,5 +3151,15 @@
  "tl.usb-defragmenter.summary": "Ultimate USB と USB Tools の USB デフラグツールは、FAT32 と exFAT のパーティションをデフラグします。トークンは使わず、途中で取り外しても移動済みのファイルは安全です。",
  "tl.usb-encryption.summary": "Ultimate USB の USB暗号化は、USB ドライブを消去し、8 文字以上のパスワードで暗号化します。その後、ドライブは Ultimate USB でしか開けません。",
  "tl.ventoy.summary": "Ultimate USB または Ventoy (Unofficial) で USB ドライブに Ventoy をインストールし、ISO ファイルをコピーして、起動時に 1 つ選びます。インストールは 2 トークン、更新とクリアは 1 トークンです。",
- "tl.wipe-usb.summary": "Ultimate USB と USB Tools の USBを消去は、5 つの方式のいずれかでドライブ全体を上書きし、検証もでき、消去レポートを作成します。トークンは使いません。"
+ "tl.wipe-usb.summary": "Ultimate USB と USB Tools の USBを消去は、5 つの方式のいずれかでドライブ全体を上書きし、検証もでき、消去レポートを作成します。トークンは使いません。",
+ "sup.f.app": "アプリ",
+ "sup.f.lead": "フォームに入力すると、メッセージが入った状態でメールアプリが開きます。",
+ "sup.f.other": "その他",
+ "sup.f.phone": "スマートフォンの機種",
+ "sup.f.pick": "アプリを選択",
+ "sup.f.send": "メールを作成",
+ "sup.f.shot": "メールアプリが開いたら、エラーや操作が止まった画面のスクリーンショットを添付してください。",
+ "sup.f.usb": "USB アプリの場合：ドライブの容量、ファイルシステム、アダプター",
+ "sup.f.ver": "アプリのバージョン（わかる場合）",
+ "sup.f.what": "何をしていて、何が起きましたか？"
 }
