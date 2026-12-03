@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const OUT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content', 'policies');
-const UPDATED = 'November 23, 2026';
+const UPDATED = 'December 4, 2026';
 
 // ps2       PS2 tools: game list and cover art from our artwork server, game title in crash reports,
 //           a POPS system file the user picks is kept for later drives
@@ -157,7 +157,7 @@ ${on(a.ps2, `        <li><strong>Requests to our artwork server</strong> are ans
     <h3>How to Opt-Out of the Sale or Sharing of Your Data</h3>
     <ul>
         <li><strong>In the App:</strong> where it is shown for your region, open the <em>Help</em> (?) icon and choose <em>Privacy Settings</em> (Section 6).</li>
-        <li><strong>Email Request:</strong> send an opt-out request to our Data Protection Officer at <a href="mailto:islam.saad2005@gmail.com">islam.saad2005@gmail.com</a>.</li>
+        <li><strong>Email Request:</strong> send an opt-out request to our Data Protection Officer at <a href="mailto:support@mixapplications.com">support@mixapplications.com</a>.</li>
         <li><strong>Device Settings:</strong> reset or delete your device&rsquo;s advertising ID in your Android settings (<em>Settings &gt; Google &gt; Ads</em>).</li>
     </ul>
 
@@ -243,7 +243,7 @@ ${on(a.ps2, `                <tr>
     <ul>
         <li><strong>Name of Data Controller:</strong> MixApplications</li>
         <li><strong>Data Protection Officer (DPO):</strong> Islam Saad Darwish Mohammed</li>
-        <li><strong>Contact Email:</strong> <a href="mailto:islam.saad2005@gmail.com">islam.saad2005@gmail.com</a></li>
+        <li><strong>Contact Email:</strong> <a href="mailto:support@mixapplications.com">support@mixapplications.com</a></li>
         <li><strong>Support:</strong> <a href="contact.html">https://www.mixapplications.com/contact.html</a></li>
     </ul>
     <p>We answer privacy requests (access, correction, deletion, objection or opt-out) free of charge and within 30 days, or within the shorter period your local law sets. We may ask you to confirm that a request comes from you before we act on it. Because we hold no data from the App tied to you as a person, we answer a deletion request by explaining this and pointing you to the steps in Section 7.</p>

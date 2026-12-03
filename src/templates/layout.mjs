@@ -2,7 +2,7 @@
 import { esc } from './util.mjs';
 
 export const SITE = 'https://www.mixapplications.com';
-export const EMAIL = 'islam.saad2005@gmail.com';
+export const EMAIL = 'support@mixapplications.com';
 export const PLAY_DEV = 'https://play.google.com/store/apps/developer?id=MixApplications';
 
 

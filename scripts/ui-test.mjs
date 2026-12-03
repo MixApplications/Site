@@ -182,6 +182,7 @@ try {
   const mail = navs.filter(u => u.startsWith('mailto:'));
   const q = mail[0] ? new URLSearchParams(mail[0].split('?')[1].replace(/\+/g, '%2B')) : null;
   check('email form: a double tap opens the email app once', mail.length === 1, `${mail.length} mailto navigation(s)`);
+  check('email form: the email goes to the support address', !!mail[0] && mail[0].startsWith('mailto:support@mixapplications.com?'), mail[0] || 'no mailto');
   check('email form: the email holds what was typed', !!q && q.get('subject') === 'TumTum - Pixel 8'
     && /App: TumTum\n/.test(q.get('body')) && /Phone model: Pixel 8\n/.test(q.get('body'))
     && q.get('body').includes('Level 12 freezes after the second hint.') && !/version|USB apps/.test(q.get('body')), q ? JSON.stringify([q.get('subject'), q.get('body')]) : 'no mailto');
