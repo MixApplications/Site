@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const OUT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content', 'policies');
-const UPDATED = 'November 23, 2026';
+const UPDATED = 'December 4, 2026';
 
 // ps2       PS2 tools: game list and cover art from our artwork server, game title in crash reports,
 //           a POPS system file the user picks is kept for later drives
