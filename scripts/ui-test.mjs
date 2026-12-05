@@ -186,17 +186,48 @@ try {
   check('email form: the email holds what was typed', !!q && q.get('subject') === 'TumTum - Pixel 8'
     && /App: TumTum\n/.test(q.get('body')) && /Phone model: Pixel 8\n/.test(q.get('body'))
     && q.get('body').includes('Level 12 freezes after the second hint.') && !/version|USB apps/.test(q.get('body')), q ? JSON.stringify([q.get('subject'), q.get('body')]) : 'no mailto');
+  // owner 2026-12-05: after a send the form is empty and the button counts down 2 minutes, also after a reload,
+  // so a user coming back from the email app cannot send the same email again
+  const formState = `({ app: document.getElementById('mf-app').value, phone: document.getElementById('mf-phone').value,
+    what: document.getElementById('mf-what').value, off: document.querySelector('#mailform button[type=submit]').disabled,
+    wait: document.querySelector('#mailform button[type=submit]').dataset.wait || '',
+    shown: getComputedStyle(document.querySelector('#mailform button[type=submit]'), '::after').content })`;
+  const after = await js(formState);
+  check('email form: the form is empty after a send', after.app === '' && after.phone === '' && after.what === '', JSON.stringify(after));
+  check('email form: after a send the button waits about 2 minutes and shows the time left', after.off && /^(2:00|1:5\d)$/.test(after.wait) && after.shown.includes(after.wait), JSON.stringify(after));
+  await shot('support-form-wait');
+  await open('/contact.html');
+  navs.length = 0;
+  await js(`(() => { const s = document.getElementById('mf-app'); s.value = 'TumTum'; s.dispatchEvent(new Event('change', { bubbles: true })); })()`);
+  await typeInto('#mf-phone', 'Pixel 8');
+  await typeInto('#mf-what', 'Level 12 freezes after the second hint.');
+  const reloaded = await js(formState);
+  await tap('#mailform button[type=submit]');
+  await js(`document.getElementById('mailform').requestSubmit()`);   // Enter in a field, the way a keyboard sends
+  await sleep(600);
+  check('email form: after a reload the button still waits and a filled form opens no email', reloaded.off && /^1:[3-5]\d$/.test(reloaded.wait) && navs.length === 0, JSON.stringify([reloaded, navs]));
+  // the wait ends by itself: put the end 1.5 s ahead (as if 2 minutes had passed) and let the real countdown run out
+  await js(`localStorage.setItem('mixapp.mailWait', String(Date.now() + 1500))`);
+  await open('/contact.html');
+  const near = await js(formState);
+  await sleep(2200);
+  const done = await js(formState);
+  check('email form: the button turns back on when the wait is over', near.off && /^0:0[12]$/.test(near.wait) && !done.off && done.wait === '' && await js(`localStorage.getItem('mixapp.mailWait') === null`), JSON.stringify([near, done]));
   // a short real message is accepted (owner 2026-12-01: "الاعلانات لا تعمل" was refused by the old 20-character minimum)
-  await sleep(4200);   // past the repeated-tap guard
+  await js(`(() => { const s = document.getElementById('mf-app'); s.value = 'TumTum'; s.dispatchEvent(new Event('change', { bubbles: true })); })()`);
+  await typeInto('#mf-phone', 'Pixel 8');
+  await typeInto('#mf-what', 'ok.');
+  await tap('#mailform button[type=submit]');   // too short first, so the reason shows
   await js(`document.getElementById('mf-what').value = ''`);
   await typeInto('#mf-what', 'الاعلانات لا تعمل');
+  check('email form: the reason under the box is gone once the message is long enough', await js(`document.getElementById('mf-short').hidden && document.getElementById('mf-what').getAttribute('aria-invalid') === 'false'`));
   navs.length = 0;
   await tap('#mailform button[type=submit]');
   await sleep(600);
   const ar = navs.filter(u => u.startsWith('mailto:'));
   const arBody = ar[0] ? new URLSearchParams(ar[0].split('?')[1].replace(/\+/g, '%2B')).get('body') : '';
   check('email form: a short real message ("الاعلانات لا تعمل") opens the email with that text', ar.length === 1 && arBody.includes('الاعلانات لا تعمل'), `${ar.length} mailto, body ${JSON.stringify(arBody)}`);
-  check('email form: the reason under the box is gone once the message is long enough', await js(`document.getElementById('mf-short').hidden && document.getElementById('mf-what').getAttribute('aria-invalid') === 'false'`));
+  await js(`localStorage.removeItem('mixapp.mailWait')`);
   await open('/ar/contact.html');
   const arMsg = await js(`document.getElementById('mf-short').textContent.trim()`);
   check('email form: the too-short message is translated', arMsg.length > 0 && arMsg !== MIN3, arMsg);

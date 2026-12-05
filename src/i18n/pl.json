@@ -3148,6 +3148,7 @@
  "tl.wipe-usb.summary": "Wyczyść USB w Ultimate USB i USB Tools nadpisuje cały dysk jedną z pięciu metod, może to zweryfikować i daje raport z wymazania. Nie zużywa żetonów.",
  "sup.f.app": "Aplikacja",
  "sup.f.lead": "Wypełnij formularz. Potem otworzy się Twoja aplikacja poczty z gotową wiadomością do wysłania.",
+ "sup.f.faq": "Zanim napiszesz, sprawdź <a href=\"#faq\">odpowiedzi poniżej</a>. Na większość pytań jest tam już odpowiedź, więc pomoc dostaniesz od razu, zamiast czekać na wiadomość.",
  "sup.f.other": "Inna",
  "sup.f.phone": "Model telefonu",
  "sup.f.pick": "Wybierz aplikację",

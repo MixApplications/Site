@@ -3168,5 +3168,6 @@
  "sup.f.usb": "For USB apps: drive size, file system and adapter",
  "sup.f.ver": "App version (if you know it)",
  "sup.f.what": "What were you doing, and what happened?",
- "sup.f.short": "Please add more details about your issue (at least 3 words) so we can help you."
+ "sup.f.short": "Please add more details about your issue (at least 3 words) so we can help you.",
+ "sup.f.faq": "Before you write, please check the <a href=\"#faq\">answers below</a>. Most questions are already answered there, so you get help right away instead of waiting for a reply."
 }

@@ -3166,6 +3166,7 @@
  "tl.wipe-usb.summary": "En Ultimate USB y USB Tools, Borrar USB sobrescribe toda la unidad con uno de cinco métodos, puede comprobarla y emite un informe de borrado. No usa tokens.",
  "sup.f.app": "App",
  "sup.f.lead": "Rellena el formulario. Después se abrirá tu app de correo con el mensaje listo para enviar.",
+ "sup.f.faq": "Antes de escribir, revisa las <a href=\"#faq\">respuestas de abajo</a>. La mayoría de las preguntas ya tienen respuesta allí, así obtienes ayuda al momento en lugar de esperar una respuesta.",
  "sup.f.other": "Otra",
  "sup.f.phone": "Modelo del teléfono",
  "sup.f.pick": "Elige tu app",
