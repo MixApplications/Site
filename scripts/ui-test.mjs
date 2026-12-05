@@ -186,7 +186,7 @@ try {
   check('email form: the email holds what was typed', !!q && q.get('subject') === 'TumTum - Pixel 8'
     && /App: TumTum\n/.test(q.get('body')) && /Phone model: Pixel 8\n/.test(q.get('body'))
     && q.get('body').includes('Level 12 freezes after the second hint.') && !/version|USB apps/.test(q.get('body')), q ? JSON.stringify([q.get('subject'), q.get('body')]) : 'no mailto');
-  // owner 2026-12-05: after a send the form is empty and the button counts down 2 minutes, also after a reload,
+  // owner 2026-12-05: after a send the form is empty and the button counts down 1 minute (owner: 60 s), also after a reload,
   // so a user coming back from the email app cannot send the same email again
   const formState = `({ app: document.getElementById('mf-app').value, phone: document.getElementById('mf-phone').value,
     what: document.getElementById('mf-what').value, off: document.querySelector('#mailform button[type=submit]').disabled,
@@ -194,7 +194,7 @@ try {
     shown: getComputedStyle(document.querySelector('#mailform button[type=submit]'), '::after').content })`;
   const after = await js(formState);
   check('email form: the form is empty after a send', after.app === '' && after.phone === '' && after.what === '', JSON.stringify(after));
-  check('email form: after a send the button waits about 2 minutes and shows the time left', after.off && /^(2:00|1:5\d)$/.test(after.wait) && after.shown.includes(after.wait), JSON.stringify(after));
+  check('email form: after a send the button waits about 1 minute and shows the time left', after.off && /^(1:00|0:5\d)$/.test(after.wait) && after.shown.includes(after.wait), JSON.stringify(after));
   await shot('support-form-wait');
   await open('/contact.html');
   navs.length = 0;
@@ -205,8 +205,8 @@ try {
   await tap('#mailform button[type=submit]');
   await js(`document.getElementById('mailform').requestSubmit()`);   // Enter in a field, the way a keyboard sends
   await sleep(600);
-  check('email form: after a reload the button still waits and a filled form opens no email', reloaded.off && /^1:[3-5]\d$/.test(reloaded.wait) && navs.length === 0, JSON.stringify([reloaded, navs]));
-  // the wait ends by itself: put the end 1.5 s ahead (as if 2 minutes had passed) and let the real countdown run out
+  check('email form: after a reload the button still waits and a filled form opens no email', reloaded.off && /^(1:00|0:[3-5]\d)$/.test(reloaded.wait) && navs.length === 0, JSON.stringify([reloaded, navs]));
+  // the wait ends by itself: put the end 1.5 s ahead (as if the minute had passed) and let the real countdown run out
   await js(`localStorage.setItem('mixapp.mailWait', String(Date.now() + 1500))`);
   await open('/contact.html');
   const near = await js(formState);
