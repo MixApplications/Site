@@ -3166,6 +3166,7 @@
  "tl.wipe-usb.summary": "USB löschen in Ultimate USB und USB Tools überschreibt das ganze Laufwerk mit einer von fünf Methoden, kann das Ergebnis prüfen und erstellt einen Löschbericht. Es verbraucht keine Token.",
  "sup.f.app": "App",
  "sup.f.lead": "Füllen Sie das Formular aus. Danach öffnet sich Ihre E-Mail-App mit der fertigen Nachricht.",
+ "sup.f.faq": "Bevor Sie schreiben, sehen Sie bitte in den <a href=\"#faq\">Antworten unten</a> nach. Die meisten Fragen sind dort schon beantwortet, so erhalten Sie sofort Hilfe, statt auf eine Antwort zu warten.",
  "sup.f.other": "Andere",
  "sup.f.phone": "Handymodell",
  "sup.f.pick": "App auswählen",

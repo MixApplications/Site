@@ -1676,6 +1676,7 @@
  "sup.count": "{n} answers",
  "sup.desc": "Answers to the most common questions about MixApplications apps, and how to contact us by email.",
  "sup.f.app": "App",
+ "sup.f.faq": "Before you write, please check the <a href=\"#faq\">answers below</a>. Most questions are already answered there, so you get help right away instead of waiting for a reply.",
  "sup.f.lead": "Fill in the form. Your email app then opens with your message ready to send.",
  "sup.f.other": "Other",
  "sup.f.phone": "Phone model",

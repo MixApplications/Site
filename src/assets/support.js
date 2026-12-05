@@ -98,7 +98,8 @@
 /* Email form: the browser's own required check stops an empty field, and the message
    needs a few real letters; then the user's email app opens with the subject and body
    filled in. Labels are read from the page, so the email uses the page's language.
-   A repeated or late tap within a few seconds is ignored, so the email app opens once. */
+   After a send the form is cleared and the button waits 2 minutes (countdown on the
+   button, kept across reloads), so coming back to the site does not send the same email again. */
 (function () {
   'use strict';
   var form = document.getElementById('mailform');
@@ -110,6 +111,24 @@
   var tooShort = document.getElementById('mf-short');
   var send = form.querySelector('button[type=submit]');
   var busy = false;
+  var WAIT_MS = 120000, KEY = 'mixapp.mailWait', end = 0, timer = 0;
+  try { end = +localStorage.getItem(KEY) || 0; } catch (e) {}
+  // shows the time left as m:ss after the button's text (CSS reads data-wait, so the translated label is untouched)
+  function countdown() {
+    clearTimeout(timer);
+    var ms = end - Date.now();
+    if (ms > WAIT_MS) ms = 0;   // the phone's clock went back: do not lock the button for longer than the wait
+    var s = Math.ceil(ms / 1000);
+    busy = s > 0; send.disabled = busy;
+    if (busy) {
+      send.setAttribute('data-wait', Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2));
+      timer = setTimeout(countdown, 1000);
+    } else {
+      send.removeAttribute('data-wait');
+      try { localStorage.removeItem(KEY); } catch (e) {}
+    }
+  }
+  countdown();
   var MIN_WORDS = 3;   // "الاعلانات لا تعمل" / "ads not working" pass; "not working", "ok" or nothing do not
   function label(el) { var l = form.querySelector('label[for="' + el.id + '"]'); return l ? l.textContent.trim() : ''; }
   // Intl.Segmenter also finds words in Chinese, Japanese and Thai, which use no spaces;
@@ -144,14 +163,18 @@
     tried = true;
     checkWhat();
     if (!form.reportValidity()) return;
-    busy = true; send.disabled = true;
-    setTimeout(function () { busy = false; send.disabled = false; }, 4000);
     var lines = ['mf-app', 'mf-phone', 'mf-ver', 'mf-usb'].map(function (id) {
       var el = document.getElementById(id), v = el.value.trim();
       return v ? label(el) + ': ' + v : '';
     }).filter(Boolean);
     var body = lines.join('\n') + '\n\n' + label(what) + '\n' + what.value.trim() + '\n';
     var subject = app.value + ' - ' + phone.value.trim();
+    end = Date.now() + WAIT_MS;
+    try { localStorage.setItem(KEY, String(end)); } catch (e) {}
+    countdown();
     location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    // the email is already built above; start the next one from an empty form
+    form.reset();
+    tried = false; tooShort.hidden = true; what.setAttribute('aria-invalid', 'false'); what.setCustomValidity('');
   });
 })();

@@ -3166,6 +3166,7 @@
  "tl.wipe-usb.summary": "O Limpar USB do Ultimate USB e do USB Tools sobrescreve o drive inteiro com um de cinco métodos, pode conferi-lo e emite um relatório de eliminação. Não usa tokens.",
  "sup.f.app": "App",
  "sup.f.lead": "Preencha o formulário. Depois seu app de e-mail abre com a mensagem pronta para enviar.",
+ "sup.f.faq": "Antes de escrever, confira as <a href=\"#faq\">respostas abaixo</a>. A maioria das perguntas já tem resposta lá, assim você recebe ajuda na hora em vez de esperar por uma resposta.",
  "sup.f.other": "Outro",
  "sup.f.phone": "Modelo do celular",
  "sup.f.pick": "Escolha seu app",
