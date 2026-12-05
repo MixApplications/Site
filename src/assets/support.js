@@ -98,7 +98,7 @@
 /* Email form: the browser's own required check stops an empty field, and the message
    needs a few real letters; then the user's email app opens with the subject and body
    filled in. Labels are read from the page, so the email uses the page's language.
-   After a send the form is cleared and the button waits 2 minutes (countdown on the
+   After a send the form is cleared and the button waits 1 minute (countdown on the
    button, kept across reloads), so coming back to the site does not send the same email again. */
 (function () {
   'use strict';
@@ -111,7 +111,7 @@
   var tooShort = document.getElementById('mf-short');
   var send = form.querySelector('button[type=submit]');
   var busy = false;
-  var WAIT_MS = 120000, KEY = 'mixapp.mailWait', end = 0, timer = 0;
+  var WAIT_MS = 60000, KEY = 'mixapp.mailWait', end = 0, timer = 0;
   try { end = +localStorage.getItem(KEY) || 0; } catch (e) {}
   // shows the time left as m:ss after the button's text (CSS reads data-wait, so the translated label is untouched)
   function countdown() {
