@@ -168,7 +168,9 @@
       return v ? label(el) + ': ' + v : '';
     }).filter(Boolean);
     var body = lines.join('\n') + '\n\n' + label(what) + '\n' + what.value.trim() + '\n';
-    var subject = app.value + ' - ' + phone.value.trim();
+    // a fresh reference per send keeps each request in its own email thread (same subject would merge them)
+    var ref = '#' + Math.random().toString(36).slice(2, 7).toUpperCase().padEnd(5, '0');
+    var subject = app.value + ' - ' + phone.value.trim() + ' ' + ref;
     end = Date.now() + WAIT_MS;
     try { localStorage.setItem(KEY, String(end)); } catch (e) {}
     countdown();

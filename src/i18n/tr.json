@@ -3174,6 +3174,7 @@
  "sup.f.shot": "Ekran görüntüleri veya dosyalar: e-posta uygulamanız açıldığında, eklemek için ataç simgesine dokunun.",
  "sup.f.usb": "USB uygulamaları için: sürücü boyutu, dosya sistemi ve adaptör",
  "sup.f.ver": "Uygulama sürümü (biliyorsanız)",
- "sup.f.what": "Ne yapıyordunuz ve ne oldu?",
+ "sup.f.what": "Sorununuzu veya isteğinizi ayrıntılı olarak açıklayın",
+ "sup.f.clear": "Lütfen ne denediğinizi, ne beklediğinizi ve gördüğünüz hata mesajını yazın. Yeterli ayrıntı içermeyen mesajlara yanıt veremeyebiliriz.",
  "sup.f.short": "Size yardımcı olabilmemiz için lütfen sorununuz hakkında daha fazla ayrıntı ekleyin (en az 3 kelime)."
 }
