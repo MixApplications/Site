@@ -183,7 +183,7 @@ try {
   const q = mail[0] ? new URLSearchParams(mail[0].split('?')[1].replace(/\+/g, '%2B')) : null;
   check('email form: a double tap opens the email app once', mail.length === 1, `${mail.length} mailto navigation(s)`);
   check('email form: the email goes to the support address', !!mail[0] && mail[0].startsWith('mailto:support@mixapplications.com?'), mail[0] || 'no mailto');
-  check('email form: the email holds what was typed', !!q && q.get('subject') === 'TumTum - Pixel 8'
+  check('email form: the email holds what was typed', !!q && /^TumTum - Pixel 8 #[A-Z0-9]{5}$/.test(q.get('subject'))
     && /App: TumTum\n/.test(q.get('body')) && /Phone model: Pixel 8\n/.test(q.get('body'))
     && q.get('body').includes('Level 12 freezes after the second hint.') && !/version|USB apps/.test(q.get('body')), q ? JSON.stringify([q.get('subject'), q.get('body')]) : 'no mailto');
   // owner 2026-12-05: after a send the form is empty and the button counts down 1 minute (owner: 60 s), also after a reload,
@@ -226,6 +226,9 @@ try {
   await sleep(600);
   const ar = navs.filter(u => u.startsWith('mailto:'));
   const arBody = ar[0] ? new URLSearchParams(ar[0].split('?')[1].replace(/\+/g, '%2B')).get('body') : '';
+  const arSubj = ar[0] ? new URLSearchParams(ar[0].split('?')[1].replace(/\+/g, '%2B')).get('subject') : '';
+  // owner 2026-12-13: each send starts its own email thread, so two sends never share a subject
+  check('email form: a second send gets a new subject reference', /^TumTum - Pixel 8 #[A-Z0-9]{5}$/.test(arSubj) && !!q && arSubj !== q.get('subject'), JSON.stringify([q && q.get('subject'), arSubj]));
   check('email form: a short real message ("الاعلانات لا تعمل") opens the email with that text', ar.length === 1 && arBody.includes('الاعلانات لا تعمل'), `${ar.length} mailto, body ${JSON.stringify(arBody)}`);
   await js(`localStorage.removeItem('mixapp.mailWait')`);
   await open('/ar/contact.html');

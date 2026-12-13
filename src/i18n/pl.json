@@ -3156,6 +3156,7 @@
  "sup.f.shot": "Zrzuty ekranu lub pliki: gdy otworzy się aplikacja poczty, dotknij spinacza, aby je dołączyć.",
  "sup.f.usb": "Dla aplikacji USB: rozmiar dysku, system plików i adapter",
  "sup.f.ver": "Wersja aplikacji (jeśli ją znasz)",
- "sup.f.what": "Co robiłeś i co się stało?",
+ "sup.f.what": "Opisz szczegółowo swój problem lub prośbę",
+ "sup.f.clear": "Napisz, co próbowałeś zrobić, czego oczekiwałeś i jaki komunikat o błędzie się pojawił. Na wiadomości bez wystarczających szczegółów możemy nie być w stanie odpowiedzieć.",
  "sup.f.short": "Dodaj więcej szczegółów o problemie (co najmniej 3 słowa), abyśmy mogli pomóc."
 }

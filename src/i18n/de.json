@@ -3174,6 +3174,7 @@
  "sup.f.shot": "Screenshots oder Dateien: Wenn sich Ihre E-Mail-App öffnet, tippen Sie auf die Büroklammer, um sie anzuhängen.",
  "sup.f.usb": "Für USB-Apps: Laufwerksgröße, Dateisystem und Adapter",
  "sup.f.ver": "App-Version (falls bekannt)",
- "sup.f.what": "Was haben Sie gemacht, und was ist passiert?",
+ "sup.f.what": "Beschreiben Sie Ihr Problem oder Ihr Anliegen ausführlich",
+ "sup.f.clear": "Bitte geben Sie an, was Sie versucht haben, was Sie erwartet haben und welche Fehlermeldung Sie gesehen haben. Auf Nachrichten ohne ausreichende Details können wir möglicherweise nicht antworten.",
  "sup.f.short": "Bitte beschreiben Sie Ihr Problem genauer (mindestens 3 Wörter), damit wir Ihnen helfen können."
 }
