@@ -227,6 +227,12 @@ ${a.category === 'usb' && !a.download ? `          <div class="feature"><h3 data
 ` : ''}        </div>
 ` : ''}${a.chips && a.chips.length ? `        <div class="chips">${a.chips.map(c => `<span class="chip">${c}</span>`).join('')}</div>
 ` : ''}      </section>
+` : ''}${(a.useCases || []).length ? `      <section class="panel">
+        <h2 data-i18n="app.uses">Use cases</h2>
+        <div class="features">
+${a.useCases.map((u, i) => `          <div class="feature usecase"><h3 data-i18n="app.${a.id}.u${i + 1}">${u.title}</h3><p data-i18n="app.${a.id}.u${i + 1}d">${u.text}</p></div>`).join('\n')}
+        </div>
+      </section>
 ` : ''}${guides(a, ctx)}${shots.length ? `      <section class="panel">
         <h2 data-i18n="app.shots">Screenshots</h2>
         <div class="shots">

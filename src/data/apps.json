@@ -337,12 +337,11 @@
       "definition": "USB File Manager is an Android app that opens USB drives formatted as NTFS, exFAT, FAT or ext4 and reads and writes their files, without a PC or root."
     },
     {
-      "_comment": "Distributed from this site only (not published on Google Play). status 'site' + download: the app is shown once the file named in download is in src/static (SITE_PREVIEW=1 shows it in a local preview); until then nothing about it is built. Text: only the facts the app session confirmed.",
+      "_comment": "Google Play app (owner 2026-12-16). status unlisted: the page goes live by itself when the daily Play sync finds the package. Text: only facts the app session confirmed (booting a computer from the drive and macOS/Linux computers are not confirmed). useCases = the Use cases section of the app page.",
       "id": "virtual-drive",
       "name": "Virtual Drive",
       "pkg": "com.mixapplications.virtualdrive",
-      "status": "site",
-      "download": "/download/virtual-drive.apk",
+      "status": "unlisted",
       "policy": "virtual_drive_privacy.html",
       "iconFile": "/icons/virtual-drive.png",
       "minAndroid": "7.0",
@@ -361,6 +360,7 @@
         "DROFUS",
         "USB Tools"
       ],
+      "headline": "Use your rooted phone instead of a USB flash drive: prepare it with Ultimate USB, DROFUS, Ventoy (Unofficial) or USB Tools, and connect it to a computer with a USB cable.",
       "features": [
         {
           "title": "Your phone as a USB flash drive",
@@ -385,9 +385,43 @@
         {
           "title": "In your language",
           "text": "The app follows your phone's language: English and 57 more."
+        },
+        {
+          "title": "No USB flash drive needed",
+          "text": "Everything Ultimate USB, DROFUS, Ventoy (Unofficial) and USB Tools do with a real USB drive, they do with a virtual drive on your phone. No flash drive and no OTG adapter."
+        },
+        {
+          "title": "Made for rooted phones",
+          "text": "Root, for example with Magisk or KernelSU, is what lets the phone act as a USB drive. Creating and preparing drives works without root; connecting a drive to a computer needs root."
         }
       ],
-      "definition": "Virtual Drive is an Android app that makes a rooted phone appear to a computer as a USB flash drive. You create virtual drives on the phone, choose the active one and connect the phone to the computer with a USB cable."
+      "useCases": [
+        {
+          "title": "No flash drive at hand",
+          "text": "Your phone is the drive. Prepare a virtual drive in one of our USB apps and connect the phone to the computer with its USB cable."
+        },
+        {
+          "title": "Write an ISO without a USB stick",
+          "text": "Write a Windows or Linux ISO to a virtual drive with DROFUS or Ultimate USB, then connect the phone: the computer sees the drive with everything that was written."
+        },
+        {
+          "title": "Ventoy on your phone",
+          "text": "Install Ventoy on a virtual drive with Ventoy (Unofficial), connect the phone and copy your ISO files to it from the computer."
+        },
+        {
+          "title": "Partition and format like a real drive",
+          "text": "Partition and format a virtual drive with USB Tools or Ultimate USB, the same way as a real USB flash drive."
+        },
+        {
+          "title": "One drive for each job",
+          "text": "Keep several drives, each with its own size and content, and choose which one is active."
+        },
+        {
+          "title": "Put your root access to work",
+          "text": "If your phone is rooted, Virtual Drive turns it into a USB drive for your computer, and the phone’s USB goes back to what it was when you disconnect."
+        }
+      ],
+      "definition": "Virtual Drive is an Android app that makes a rooted phone appear to a computer as a USB flash drive, so you do not need a real one. You create virtual drives on the phone, prepare them with our USB apps, choose the active one and connect the phone to the computer with a USB cable."
     },
     {
       "id": "chaome",
@@ -627,7 +661,11 @@
       "descKey": "home.iso2usb",
       "desc": "The original ISO burner, on Google Play since 2017. Every feature it had now lives in DROFUS, alongside everything added since.",
       "_stats": "Removed from Google Play, so set by hand from Play Console on 2026-11-18: Google Play rating 4.704 and 10,237 reviews; downloads = sum of Daily Device Installs 2017-10-23..2026-11-09 (2,439,999). Shown on its Retired tile and counted in the home totals.",
-      "stats": { "score": 4.704, "ratings": 10237, "installs": "2,400,000+" }
+      "stats": {
+        "score": 4.704,
+        "ratings": 10237,
+        "installs": "2,400,000+"
+      }
     },
     {
       "id": "emui-theme-editor",
@@ -638,7 +676,11 @@
       "descKey": "home.emui",
       "desc": "Create and edit themes for Huawei phones (EMUI). On Google Play since 2016.",
       "_stats": "com.mixapplications.themeeditor, unpublished. From Play Console on 2026-11-18: Default Google Play rating 3.188 from 10,459 users (below MIN_RATING, so not shown); downloads = sum of Daily Device Installs 2016-07-07..2026-11-09 (1,404,593).",
-      "stats": { "score": 3.188, "ratings": 10459, "installs": "1,400,000+" }
+      "stats": {
+        "score": 3.188,
+        "ratings": 10459,
+        "installs": "1,400,000+"
+      }
     },
     {
       "id": "chaome-theme-creator",
@@ -650,7 +692,11 @@
       "descKey": "home.chaomecreator",
       "desc": "Create themes for Xiaomi phones (MIUI). On Google Play since 2017.",
       "_stats": "com.mixapplications.miuithemecreator, unpublished. From Play Console on 2026-11-18: Default Google Play rating 2.495 from 5,550 users (below MIN_RATING, so not shown); downloads = sum of Daily Device Installs 2017-03-11..2026-11-09 (1,213,437).",
-      "stats": { "score": 2.495, "ratings": 5550, "installs": "1,200,000+" }
+      "stats": {
+        "score": 2.495,
+        "ratings": 5550,
+        "installs": "1,200,000+"
+      }
     },
     {
       "id": "multios-usb",
