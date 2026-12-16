@@ -226,7 +226,9 @@ for (const f of contentFiles) {
   if (meta.apps && !meta.apps.some(isLive)) continue;
   const updated = gitDate([`src/content/pages/${rel}`]) || TODAY;   // uncommitted: today
   let page;
-  try { page = pages.contentPage(rel, meta, raw.slice(m[0].length), ctx, updated); } catch (e) { fail(e.message); }
+  // a table row that links an app which is not live yet (About "Our official apps") appears only once the app is live
+  const body = raw.slice(m[0].length).replace(/\n *<tr><td><a href="\/apps\/([a-z0-9-]+)\.html">[^\n]*<\/tr>/g, (row, id) => apps.some(a => a.id === id) && !isLive(id) ? '' : row);
+  try { page = pages.contentPage(rel, meta, body, ctx, updated); } catch (e) { fail(e.message); }
   page.source = `src/content/pages/${rel}`;
   page.apps = meta.apps || (meta.app ? [meta.app] : []);
   page.related = meta.related || [];   // apps whose page links this guide without it being "available in" them
