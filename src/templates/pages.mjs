@@ -193,6 +193,19 @@ ${tools.map(card).join('\n')}
 ` : ''}      </section>
 `;
 }
+// "With our USB apps": what each live partner app does together with this app (apps.json withApps)
+function withApps(a, apps, play) {
+  const cards = (a.withApps || []).map((w, i) => ({ ...w, i, o: apps.find(x => x.id === w.app && x.status === 'live') })).filter(w => w.o);
+  if (!cards.length) return '';
+  return `      <section class="panel">
+        <h2 data-i18n="app.withapps">Even more with our USB apps</h2>
+${a.withAppsIntro ? `        <p class="lead" data-i18n="app.${a.id}.wi">${a.withAppsIntro}</p>
+` : ''}        <div class="features">
+${cards.map(w => `          <div class="feature usecase"><h3><a href="/apps/${w.o.id}.html" style="display:flex;align-items:center;gap:8px"><img src="${iconSrc(w.o, play, 's68')}" alt="" width="24" height="24" loading="lazy" style="border-radius:6px;flex:none">${w.o.short || w.o.name}</a></h3><p data-i18n="app.${a.id}.w${w.i + 1}">${w.text}</p></div>`).join('\n')}
+        </div>
+      </section>
+`;
+}
 export function appPage(a, ctx) {
   const { apps, play } = ctx;
   const p = play[a.pkg] || {};
@@ -233,7 +246,7 @@ ${a.category === 'usb' && !a.download ? `          <div class="feature"><h3 data
 ${a.useCases.map((u, i) => `          <div class="feature usecase"><h3 data-i18n="app.${a.id}.u${i + 1}">${u.title}</h3><p data-i18n="app.${a.id}.u${i + 1}d">${u.text}</p></div>`).join('\n')}
         </div>
       </section>
-` : ''}${guides(a, ctx)}${shots.length ? `      <section class="panel">
+` : ''}${withApps(a, apps, play)}${guides(a, ctx)}${shots.length ? `      <section class="panel">
         <h2 data-i18n="app.shots">Screenshots</h2>
         <div class="shots">
 ${shots.map((u, i) => `          <img src="${playImg(u, 'h600')}" alt="${esc(a.short || a.name)} screenshot ${i + 1}" height="300" loading="lazy">`).join('\n')}

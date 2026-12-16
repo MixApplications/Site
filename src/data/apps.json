@@ -337,7 +337,7 @@
       "definition": "USB File Manager is an Android app that opens USB drives formatted as NTFS, exFAT, FAT or ext4 and reads and writes their files, without a PC or root."
     },
     {
-      "_comment": "Google Play app (owner 2026-12-16). status unlisted: the page goes live by itself when the daily Play sync finds the package. Text: only facts the app session confirmed (booting a computer from the drive and macOS/Linux computers are not confirmed). useCases = the Use cases section of the app page.",
+      "_comment": "Google Play app (owner 2026-12-16). status unlisted: the page goes live by itself when the daily Play sync finds the package. Text: only facts the app session confirmed (owner 2026-12-16: booting a computer from the drive and Windows To Go work, and every DROFUS and Ventoy (Unofficial) job works on a virtual drive; macOS/Linux computers are not confirmed). useCases = the Use cases section of the app page.",
       "id": "virtual-drive",
       "name": "Virtual Drive",
       "pkg": "com.mixapplications.virtualdrive",
@@ -353,6 +353,8 @@
       "desc": "Create virtual drives on your phone, prepare them with <strong>Ultimate USB</strong>, <strong>Ventoy (Unofficial)</strong>, <strong>DROFUS</strong> or <strong>USB Tools</strong>, and connect the phone to a computer with a USB cable: the computer sees a normal USB drive that it can read and write.",
       "chips": [
         "phone as a USB drive",
+        "boot a PC",
+        "Windows To Go",
         "several drives",
         "Device check",
         "Ultimate USB",
@@ -405,8 +407,16 @@
           "text": "Write a Windows or Linux ISO to a virtual drive with DROFUS or Ultimate USB, then connect the phone: the computer sees the drive with everything that was written."
         },
         {
+          "title": "Boot a computer from your phone",
+          "text": "Write a Windows or Linux installer to a virtual drive with DROFUS or Ventoy (Unofficial), connect the phone and start the computer from it, just like from a USB flash drive."
+        },
+        {
+          "title": "Windows To Go from your phone",
+          "text": "Make a Windows To Go drive on a virtual drive with DROFUS, then run Windows on a computer straight from your phone."
+        },
+        {
           "title": "Ventoy on your phone",
-          "text": "Install Ventoy on a virtual drive with Ventoy (Unofficial), connect the phone and copy your ISO files to it from the computer."
+          "text": "Install Ventoy on a virtual drive with Ventoy (Unofficial), connect the phone, copy your ISO files to it from the computer and start the computer from the one you choose."
         },
         {
           "title": "Partition and format like a real drive",
@@ -421,7 +431,26 @@
           "text": "If your phone is rooted, Virtual Drive turns it into a USB drive for your computer, and the phone’s USB goes back to what it was when you disconnect."
         }
       ],
-      "definition": "Virtual Drive is an Android app that makes a rooted phone appear to a computer as a USB flash drive, so you do not need a real one. You create virtual drives on the phone, prepare them with our USB apps, choose the active one and connect the phone to the computer with a USB cable."
+      "definition": "Virtual Drive is an Android app that makes a rooted phone appear to a computer as a USB flash drive, so you do not need a real one. You create virtual drives on the phone, prepare them with our USB apps, choose the active one and connect the phone to the computer with a USB cable.",
+      "withAppsIntro": "Virtual Drive gives our USB apps a drive that is always with you. Everything they do with a USB flash drive, they do with your phone.",
+      "withApps": [
+        {
+          "app": "drofus",
+          "text": "Make your phone a Windows 7–11 installer, a Windows To Go drive or a Linux drive with persistence, with GPT or MBR, NTFS or FAT32, the Windows 11 requirements bypass and Windows setup options."
+        },
+        {
+          "app": "ventoy",
+          "text": "Keep many ISO files on one virtual drive and choose one when the computer starts, with Secure Boot, GPT or MBR, the Windows 11 requirements bypass and Linux persistence. Download ISO files straight to the drive from inside the app."
+        },
+        {
+          "app": "ultimate-usb",
+          "text": "Everything in one app: write ISO images, install Ventoy, make Windows To Go drives, format FAT16 to ext4, partition, convert MBR ↔ GPT, back up and restore the whole drive, and protect it with a password."
+        },
+        {
+          "app": "usb-tools",
+          "text": "Format FAT16 to ext4 with your own cluster size and label, partition, convert MBR ↔ GPT, back up and restore the whole drive, and defragment FAT32 and exFAT."
+        }
+      ]
     },
     {
       "id": "chaome",
