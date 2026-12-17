@@ -550,6 +550,9 @@ for (const a of apps.filter(x => x.status === 'live')) {
     `- [${a.short || a.name} overview](${SITE}/apps/${a.id}.html): ${strip(a.headline || a.desc)}`,
     // refreshed by every build from Google Play (daily), so agents always read the current release
     ...(play[a.pkg]?.version ? [`- Latest version on Google Play: ${play[a.pkg].version}${play[a.pkg].updated ? ` (updated ${play[a.pkg].updated})` : ''}`] : []),
+    // same tools the app page shows ("hold" tools only in a local preview), described in full at #tools
+    ...((ids => ids.length ? [`- [Every tool in ${a.short || a.name}](${SITE}/apps/${a.id}.html#tools), what each does and when to use it: ${ids.map(id => strip(tools.tools[id].name)).join(', ')}`] : [])(
+      (a.toolGroups || []).flatMap(g => g.tools).filter(id => !tools.tools[id].hold || process.env.SITE_PREVIEW))),
     ...own.map(p => `- [${p.linkTitle || p.title}](${SITE}${p.path}): ${strip(p.description)}`),
     a.download ? `- [Download ${a.short || a.name} (APK, from this site)](${SITE}${a.download})` : `- [${a.short || a.name} on Google Play](https://play.google.com/store/apps/details?id=${a.pkg})`, '');
 }
