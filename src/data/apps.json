@@ -129,7 +129,65 @@
           "text": "Its own C/C++ file-system drivers work over a plain OTG cable. Root is only needed for the internal SD slot."
         }
       ],
-      "definition": "Ultimate USB is an Android app that makes bootable USB drives, formats, partitions, tests, wipes and encrypts USB drives, recovers deleted files and manages PS2 and PS3 games, without a PC or root. It has 21 tools in 6 groups."
+      "definition": "Ultimate USB is an Android app that makes bootable USB drives, formats, partitions, tests, wipes and encrypts USB drives, recovers deleted files and manages PS2 and PS3 games, without a PC or root. It has 21 tools in 6 groups.",
+      "toolGroups": [
+        {
+          "group": "bootable-image-writing",
+          "tools": [
+            "ventoy",
+            "ventoy-config-hub",
+            "ventoy-theme-manager",
+            "iso-burner",
+            "raw-write"
+          ]
+        },
+        {
+          "group": "disk-management",
+          "tools": [
+            "format-usb",
+            "partition-wizard",
+            "usb-defragmenter",
+            "usb-encryption",
+            "wipe-usb",
+            "backup-restore",
+            "usb-clone"
+          ]
+        },
+        {
+          "group": "data-recovery",
+          "tools": [
+            "recover-files",
+            "recover-partitions"
+          ]
+        },
+        {
+          "group": "gaming-tools",
+          "tools": [
+            "ps2-usb-utils",
+            "ps3-iso-tools",
+            "game-converter"
+          ]
+        },
+        {
+          "group": "file-storage",
+          "tools": [
+            "file-manager",
+            "partition-mounter",
+            "partition-image-manager",
+            "archive-extractor",
+            "duplicate-finder",
+            "wifi-share"
+          ]
+        },
+        {
+          "group": "diagnostics-info",
+          "tools": [
+            "device-info",
+            "benchmark",
+            "bad-blocks-check"
+          ]
+        }
+      ]
     },
     {
       "id": "drofus",
@@ -184,7 +242,15 @@
           "text": "Flash drives, SD card adapters and external SSDs over OTG. Root only for the internal SD slot."
         }
       ],
-      "definition": "DROFUS is an Android app that writes bootable USB drives from Windows, Linux, macOS DMG, Raspberry Pi and DOS images, without a PC or root. DROFUS is an independent app, not affiliated with Rufus."
+      "definition": "DROFUS is an Android app that writes bootable USB drives from Windows, Linux, macOS DMG, Raspberry Pi and DOS images, without a PC or root. DROFUS is an independent app, not affiliated with Rufus.",
+      "toolGroups": [
+        {
+          "group": null,
+          "tools": [
+            "iso-burner"
+          ]
+        }
+      ]
     },
     {
       "id": "ventoy",
@@ -231,7 +297,18 @@
           "text": "GPT or MBR, exFAT, NTFS or FAT32, Windows 11 requirements bypass, and Ventoy themes and settings without editing files."
         }
       ],
-      "definition": "Ventoy (Unofficial) is an Android app that installs Ventoy on a USB drive, so one drive holds many ISO files and boots any of them, without a PC or root. It is an independent app, not affiliated with the Ventoy project."
+      "definition": "Ventoy (Unofficial) is an Android app that installs Ventoy on a USB drive, so one drive holds many ISO files and boots any of them, without a PC or root. It is an independent app, not affiliated with the Ventoy project.",
+      "toolGroups": [
+        {
+          "group": null,
+          "tools": [
+            "ventoy",
+            "file-manager",
+            "ventoy-config-hub",
+            "ventoy-theme-manager"
+          ]
+        }
+      ]
     },
     {
       "id": "usb-tools",
@@ -285,7 +362,43 @@
           "text": "Full drive backup and restore, a FAT32/exFAT defragmenter (needed by PS2 OPL), and PS2/PS3 game tools."
         }
       ],
-      "definition": "USB Tools is an Android app that formats, partitions, tests, wipes, backs up and recovers USB drives and manages PS2 and PS3 games on them, without a PC or root. It has 13 tools in 4 groups."
+      "definition": "USB Tools is an Android app that formats, partitions, tests, wipes, backs up and recovers USB drives and manages PS2 and PS3 games on them, without a PC or root. It has 13 tools in 4 groups.",
+      "toolGroups": [
+        {
+          "group": "disk-management",
+          "tools": [
+            "format-usb",
+            "partition-wizard",
+            "usb-defragmenter",
+            "wipe-usb",
+            "backup-restore",
+            "usb-clone"
+          ]
+        },
+        {
+          "group": "data-recovery",
+          "tools": [
+            "recover-files",
+            "recover-partitions"
+          ]
+        },
+        {
+          "group": "gaming-tools",
+          "tools": [
+            "ps2-usb-utils",
+            "ps3-iso-tools",
+            "game-converter"
+          ]
+        },
+        {
+          "group": "diagnostics-info",
+          "tools": [
+            "device-info",
+            "benchmark",
+            "bad-blocks-check"
+          ]
+        }
+      ]
     },
     {
       "id": "usb-file-manager",
@@ -334,7 +447,61 @@
           "text": "Eject writes out every change before you unplug, and a warning flags drives that may store less than their size says. Root is only needed for the internal SD card slot."
         }
       ],
-      "definition": "USB File Manager is an Android app that opens USB drives formatted as NTFS, exFAT, FAT or ext4 and reads and writes their files, without a PC or root."
+      "definition": "USB File Manager is an Android app that opens USB drives formatted as NTFS, exFAT, FAT or ext4 and reads and writes their files, without a PC or root.",
+      "toolGroups": [
+        {
+          "group": "storage",
+          "tools": [
+            "usbfm-drives",
+            "usbfm-refresh-drives",
+            "usbfm-eject",
+            "usbfm-sd-card",
+            "usbfm-rename-label",
+            "usbfm-repair",
+            "usbfm-drive-not-detected"
+          ]
+        },
+        {
+          "group": "files",
+          "tools": [
+            "usbfm-browse",
+            "usbfm-search",
+            "usbfm-sort",
+            "usbfm-select",
+            "usbfm-open",
+            "usbfm-share",
+            "usbfm-to-phone",
+            "usbfm-add",
+            "usbfm-copy-move",
+            "usbfm-copy-to",
+            "usbfm-rename",
+            "usbfm-delete",
+            "usbfm-properties",
+            "usbfm-volume-properties"
+          ]
+        },
+        {
+          "group": "tabs-and-panes",
+          "tools": [
+            "usbfm-tabs",
+            "usbfm-two-panes"
+          ]
+        },
+        {
+          "group": "operations",
+          "tools": [
+            "usbfm-operations"
+          ]
+        },
+        {
+          "group": "settings",
+          "tools": [
+            "usbfm-theme",
+            "usbfm-keep-damaged"
+          ]
+        }
+      ],
+      "allFree": true
     },
     {
       "_comment": "Google Play app (owner 2026-12-16). status unlisted: the page goes live by itself when the daily Play sync finds the package. Text: only facts the app session confirmed (owner 2026-12-16: booting a computer from the drive and Windows To Go work, and every DROFUS and Ventoy (Unofficial) job works on a virtual drive; macOS/Linux computers are not confirmed). useCases = the Use cases section of the app page.",
@@ -450,7 +617,36 @@
           "app": "usb-tools",
           "text": "Format FAT16 to ext4 with your own cluster size and label, partition, convert MBR ↔ GPT, back up and restore the whole drive, and defragment FAT32 and exFAT."
         }
-      ]
+      ],
+      "toolGroups": [
+        {
+          "group": "drives",
+          "tools": [
+            "vd-new-drive",
+            "vd-active-drive",
+            "vd-rename-drive",
+            "vd-delete-drive",
+            "vd-back-to-app"
+          ]
+        },
+        {
+          "group": "active-drive",
+          "tools": [
+            "vd-connect-to-pc",
+            "vd-method",
+            "vd-restore-usb"
+          ]
+        },
+        {
+          "group": "device-check",
+          "tools": [
+            "vd-device-check",
+            "vd-send-report",
+            "vd-reset-usb"
+          ]
+        }
+      ],
+      "allFree": true
     },
     {
       "id": "chaome",
@@ -504,7 +700,86 @@
           "text": "Every theme you build is kept in a library on the phone: search it, compare two themes, reuse single parts, and back it up to a zip file."
         }
       ],
-      "definition": "ChaoMe Theme Editor is an Android app that edits, builds and installs themes for Xiaomi phones with MIUI and HyperOS: icons, lock screen and fonts."
+      "definition": "ChaoMe Theme Editor is an Android app that edits, builds and installs themes for Xiaomi phones with MIUI and HyperOS: icons, lock screen and fonts.",
+      "toolGroups": [
+        {
+          "group": "select-theme",
+          "tools": [
+            "chaome-open-theme",
+            "chaome-templates"
+          ]
+        },
+        {
+          "group": "theme-library",
+          "tools": [
+            "chaome-library",
+            "chaome-compare",
+            "chaome-combine",
+            "chaome-convert"
+          ]
+        },
+        {
+          "group": "home-lock-screen",
+          "tools": [
+            "chaome-wallpaper",
+            "chaome-lock-screen",
+            "chaome-aod-power-menu",
+            "chaome-icons",
+            "chaome-launcher"
+          ]
+        },
+        {
+          "group": "system-ui",
+          "tools": [
+            "chaome-theme-palette",
+            "chaome-status-bar",
+            "chaome-notifications-panel",
+            "chaome-system-colours",
+            "chaome-volume-dialog",
+            "chaome-navigation-bar",
+            "chaome-fingerprint",
+            "chaome-hide-elements",
+            "chaome-more-system-ui",
+            "chaome-recent-background",
+            "chaome-incall-background"
+          ]
+        },
+        {
+          "group": "apps-fonts",
+          "tools": [
+            "chaome-fonts",
+            "chaome-sounds",
+            "chaome-apps"
+          ]
+        },
+        {
+          "group": "theme-details",
+          "tools": [
+            "chaome-description",
+            "chaome-preview",
+            "chaome-presets-reset",
+            "chaome-nine-patch",
+            "chaome-theme-check",
+            "chaome-advanced-editors",
+            "chaome-maml"
+          ]
+        },
+        {
+          "group": "preview-and-export",
+          "tools": [
+            "chaome-whole-theme-preview",
+            "chaome-export"
+          ]
+        },
+        {
+          "group": "settings",
+          "tools": [
+            "chaome-settings",
+            "chaome-reset-alert"
+          ]
+        }
+      ],
+      "allFreeFrom": "3.0.2"
     },
     {
       "id": "tumtum",
@@ -551,7 +826,33 @@
           "text": "Free, with no in-app purchases. Plays fully offline, in 11 languages."
         }
       ],
-      "definition": "TumTum is an offline logic puzzle game for Android in which one swipe slides every character, with 1,100 levels."
+      "definition": "TumTum is an offline logic puzzle game for Android in which one swipe slides every character, with 1,100 levels.",
+      "toolGroups": [
+        {
+          "group": "home",
+          "tools": [
+            "tumtum-play",
+            "tumtum-chapters"
+          ]
+        },
+        {
+          "group": "level",
+          "tools": [
+            "tumtum-board",
+            "tumtum-undo",
+            "tumtum-restart",
+            "tumtum-hint",
+            "tumtum-learn"
+          ]
+        },
+        {
+          "group": "settings",
+          "tools": [
+            "tumtum-sound",
+            "tumtum-language"
+          ]
+        }
+      ]
     },
     {
       "id": "mixdocs",
@@ -610,7 +911,116 @@
         }
       ],
       "category": "tools",
-      "definition": "MixDocs is an Android app that opens, edits, converts, scans and signs PDF and Office documents, with more than 50 tools and more than 50 file types."
+      "definition": "MixDocs is an Android app that opens, edits, converts, scans and signs PDF and Office documents, with more than 50 tools and more than 50 file types.",
+      "toolGroups": [
+        {
+          "group": "convert",
+          "tools": [
+            "mixdocs-blank-pdf",
+            "mixdocs-images-to-pdf",
+            "mixdocs-batch-convert",
+            "mixdocs-text-to-pdf",
+            "mixdocs-pdf-to-images",
+            "mixdocs-pdf-to-text",
+            "mixdocs-pdf-to-office",
+            "mixdocs-pdf-to-epub",
+            "mixdocs-make-ebook",
+            "mixdocs-pdf-tables",
+            "mixdocs-extract-images",
+            "mixdocs-remove-background",
+            "mixdocs-image-to-text",
+            "mixdocs-make-searchable",
+            "mixdocs-read-codes",
+            "mixdocs-receipts-to-list",
+            "mixdocs-fill-from-table",
+            "mixdocs-flashcards"
+          ]
+        },
+        {
+          "group": "edit-organize",
+          "tools": [
+            "mixdocs-office-compress",
+            "mixdocs-office-merge",
+            "mixdocs-split-workbook",
+            "mixdocs-merge-pdf",
+            "mixdocs-split-pdf",
+            "mixdocs-rotate-pages",
+            "mixdocs-organize-pages",
+            "mixdocs-bookmarks",
+            "mixdocs-page-numbers",
+            "mixdocs-watermark",
+            "mixdocs-remove-watermark",
+            "mixdocs-page-layout",
+            "mixdocs-grayscale",
+            "mixdocs-compress-pdf",
+            "mixdocs-edit-properties",
+            "mixdocs-attachments",
+            "mixdocs-add-code",
+            "mixdocs-class-split"
+          ]
+        },
+        {
+          "group": "protect-privacy",
+          "tools": [
+            "mixdocs-office-redact",
+            "mixdocs-pdf-password",
+            "mixdocs-office-password",
+            "mixdocs-sign-digitally",
+            "mixdocs-sign-several",
+            "mixdocs-check-signatures",
+            "mixdocs-remove-password",
+            "mixdocs-redact",
+            "mixdocs-remove-hidden-data",
+            "mixdocs-xray",
+            "mixdocs-flatten",
+            "mixdocs-filing-check"
+          ]
+        },
+        {
+          "group": "advanced",
+          "tools": [
+            "mixdocs-office-xray",
+            "mixdocs-links",
+            "mixdocs-health-check",
+            "mixdocs-compare",
+            "mixdocs-web-optimize",
+            "mixdocs-pdfa",
+            "mixdocs-make-fillable",
+            "mixdocs-accessibility",
+            "mixdocs-repair",
+            "mixdocs-versions",
+            "mixdocs-library-check",
+            "mixdocs-recipes"
+          ]
+        },
+        {
+          "group": "in-an-open-document",
+          "tools": [
+            "mixdocs-translate",
+            "mixdocs-read-aloud",
+            "mixdocs-export-audio",
+            "mixdocs-snapshot",
+            "mixdocs-print",
+            "mixdocs-look-up",
+            "mixdocs-mark-up",
+            "mixdocs-forms-sign",
+            "mixdocs-edit-pdf"
+          ]
+        },
+        {
+          "group": "scan",
+          "tools": [
+            "mixdocs-scan"
+          ]
+        },
+        {
+          "group": "files",
+          "tools": [
+            "mixdocs-create"
+          ]
+        }
+      ],
+      "allFree": true
     },
     {
       "id": "mixmedia",
@@ -622,7 +1032,95 @@
       "policy": "mixmedia_privacy.html",
       "descKey": "home.mixmedia",
       "desc": "Compress, convert, trim and merge video, audio and photos, make GIFs and handle subtitles, all on your device.",
-      "category": "tools"
+      "category": "tools",
+      "toolGroups": [
+        {
+          "group": "video",
+          "tools": [
+            "mixmedia-video-compress",
+            "mixmedia-video-convert",
+            "mixmedia-video-geometry",
+            "mixmedia-video-cut",
+            "mixmedia-video-merge",
+            "mixmedia-video-speed",
+            "mixmedia-video-frames",
+            "mixmedia-video-extract-audio",
+            "mixmedia-video-fix",
+            "mixmedia-video-watermark",
+            "mixmedia-video-effects",
+            "mixmedia-video-audio",
+            "mixmedia-video-privacy",
+            "mixmedia-video-editor"
+          ]
+        },
+        {
+          "group": "audio",
+          "tools": [
+            "mixmedia-audio-convert",
+            "mixmedia-audio-edit",
+            "mixmedia-audio-ringtone",
+            "mixmedia-audio-tags",
+            "mixmedia-audio-tovideo"
+          ]
+        },
+        {
+          "group": "images",
+          "tools": [
+            "mixmedia-image-convert",
+            "mixmedia-image-compress",
+            "mixmedia-image-form",
+            "mixmedia-image-geometry",
+            "mixmedia-image-edit",
+            "mixmedia-image-layers",
+            "mixmedia-image-meta"
+          ]
+        },
+        {
+          "group": "gif-motion",
+          "tools": [
+            "mixmedia-motion-make",
+            "mixmedia-motion-tools",
+            "mixmedia-motion-stickers",
+            "mixmedia-motion-photo"
+          ]
+        },
+        {
+          "group": "subtitles",
+          "tools": [
+            "mixmedia-subs-burn",
+            "mixmedia-subs-convert",
+            "mixmedia-subs-sync",
+            "mixmedia-subs-editor",
+            "mixmedia-subs-extract"
+          ]
+        },
+        {
+          "group": "more-tools",
+          "tools": [
+            "mixmedia-media-info"
+          ]
+        },
+        {
+          "group": "music",
+          "tools": [
+            "mixmedia-music-player"
+          ]
+        },
+        {
+          "group": "videos",
+          "tools": [
+            "mixmedia-video-player",
+            "mixmedia-channels"
+          ]
+        },
+        {
+          "group": "widgets",
+          "tools": [
+            "mixmedia-widgets"
+          ]
+        }
+      ],
+      "allFree": true
     },
     {
       "id": "cofferlock",
@@ -678,7 +1176,88 @@
         }
       ],
       "category": "tools",
-      "definition": "Cofferlock is an Android app that locks photos, videos and files in one private vault on the phone, with no cloud and no account."
+      "definition": "Cofferlock is an Android app that locks photos, videos and files in one private vault on the phone, with no cloud and no account.",
+      "toolGroups": [
+        {
+          "group": "add",
+          "tools": [
+            "cofferlock-import-files",
+            "cofferlock-import-photos",
+            "cofferlock-import-folder",
+            "cofferlock-new-folder",
+            "cofferlock-sweep",
+            "cofferlock-add-from-share"
+          ]
+        },
+        {
+          "group": "vault",
+          "tools": [
+            "cofferlock-browse",
+            "cofferlock-open",
+            "cofferlock-share",
+            "cofferlock-envelope",
+            "cofferlock-copy-out",
+            "cofferlock-delete",
+            "cofferlock-properties",
+            "cofferlock-folder-pin",
+            "cofferlock-show-mode",
+            "cofferlock-duplicates",
+            "cofferlock-trash",
+            "cofferlock-vaults"
+          ]
+        },
+        {
+          "group": "security",
+          "tools": [
+            "cofferlock-security",
+            "cofferlock-lock-now"
+          ]
+        },
+        {
+          "group": "vault-file",
+          "tools": [
+            "cofferlock-backup",
+            "cofferlock-copy-file",
+            "cofferlock-check-repair",
+            "cofferlock-reclaim-space",
+            "cofferlock-change-password"
+          ]
+        },
+        {
+          "group": "security-settings",
+          "tools": [
+            "cofferlock-auto-lock",
+            "cofferlock-fingerprint",
+            "cofferlock-shake-to-lock",
+            "cofferlock-block-screenshots",
+            "cofferlock-slow-down"
+          ]
+        },
+        {
+          "group": "privacy",
+          "tools": [
+            "cofferlock-blur-thumbnails",
+            "cofferlock-scrambled-keypad",
+            "cofferlock-clear-clipboard",
+            "cofferlock-hide-recents"
+          ]
+        },
+        {
+          "group": "identity",
+          "tools": [
+            "cofferlock-app-name-icon",
+            "cofferlock-decoy-vault"
+          ]
+        },
+        {
+          "group": "advanced",
+          "tools": [
+            "cofferlock-recovery-phrase",
+            "cofferlock-emergency-erase",
+            "cofferlock-erase-after-wrong"
+          ]
+        }
+      ]
     },
     {
       "id": "iso2usb",

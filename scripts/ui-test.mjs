@@ -263,6 +263,23 @@ try {
     await js(`localStorage.removeItem('mixapp.lang')`);
   }
 
+  // 4b. "Every tool in this app": each app page shows exactly its tools (apps.json toolGroups -> tools.json, held tools only in
+  //     a preview), in order, each with a description and use cases; the free line is where the inputs say (owner 2026-12-17)
+  {
+    const T = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/tools.json'), 'utf8'));
+    for (const a of data.apps.filter(x => (x.toolGroups || []).length && fs.existsSync(path.join(ROOT, '_site/apps', x.id + '.html')))) {
+      const want = a.toolGroups.flatMap(g => g.tools).filter(id => !T.tools[id].hold || process.env.SITE_PREVIEW);
+      const tokens = fs.existsSync(path.join(ROOT, '_site/apps', a.id, 'tokens.html'));
+      const ver = String(play[a.pkg]?.version || '').match(/\d+(\.\d+)*/)?.[0].split('.').map(Number) || [];
+      const allFree = a.allFree || (a.allFreeFrom && a.allFreeFrom.split('.').map(Number).reduce((r, n, i) => r ?? (ver[i] !== n ? (ver[i] || 0) > n : null), null) !== false);
+      await open(`/apps/${a.id}.html`);
+      const got = await js(`[...document.querySelectorAll('#tools .feature.tool')].map(c => ({ id: c.id.slice(2), d: !!c.querySelector('p[data-i18n$=".d"]')?.textContent.trim(), uses: c.querySelectorAll('ul.uses li').length, free: !!c.querySelector('.free') }))`);
+      const freeWant = id => tokens ? !!T.tools[id].free : allFree || T.tools[id].free === true;
+      check(`${a.id}: every tool shown once, in order, with description and use cases`, JSON.stringify(got.map(c => c.id)) === JSON.stringify(want) && got.every(c => c.d && c.uses >= 1), `${got.length}/${want.length}`);
+      check(`${a.id}: free line exactly on the free tools`, got.every(c => c.free === freeWant(c.id)), got.filter(c => c.free !== freeWant(c.id)).map(c => c.id).join(','));
+    }
+  }
+
   // 5. rapid taps on two languages: the last one wins, even when the first
   //    language's file arrives last (it is held back until the second is applied)
   if (rtl && ltr) {

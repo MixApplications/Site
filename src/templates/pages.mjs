@@ -193,6 +193,40 @@ ${tools.map(card).join('\n')}
 ` : ''}      </section>
 `;
 }
+// "Every tool": each tool of the app (apps.json toolGroups -> tools.json) with its description, use cases and, when the
+// site has one for this app, its step-by-step page. Class "feature tool", so the JSON-LD featureList ignores these cards.
+const verAtLeast = (v, min) => { const x = String(v || '').match(/\d+(\.\d+)*/)?.[0].split('.').map(Number) || [], y = min.split('.').map(Number);
+  for (let i = 0; i < y.length; i++) if ((x[i] || 0) !== y[i]) return (x[i] || 0) > y[i]; return true; };
+function allTools(a, ctx) {
+  if (a.allFreeFrom && verAtLeast(ctx.play[a.pkg]?.version, a.allFreeFrom)) a = { ...a, allFree: true };
+  // a held tool ("hold": true, in an app release that is not on Google Play yet) shows only in a local preview
+  const shown = id => !ctx.tools.tools[id]?.hold || process.env.SITE_PREVIEW;
+  const groups = (a.toolGroups || []).map(g => ({ ...g, tools: g.tools.filter(shown) })).filter(g => g.tools.length);
+  if (!groups.length) return '';
+  const T = ctx.tools, guide = id => (ctx.content || []).find(p => p.kind === 'tool' && p.path === `/tools/${id}.html` && p.apps.includes(a.id));
+  const tokens = (ctx.content || []).find(p => p.path === `/apps/${a.id}/tokens.html`);
+  const free = (id, t) => !tokens ? (a.allFree || t.free === true ? `\n            <p class="free" data-i18n="app.tfreeall">Free: no payment and no usage limit.</p>` : '') : !t.free ? '' : t.free === true
+    ? `\n            <p class="free"><span data-i18n="app.tfree">No tokens needed: use it as often as you like, with no limit.</span> <a href="${tokens.path}" data-i18n="app.tcosts">Token costs</a></p>`
+    : `\n            <p class="free"><span data-i18n="tool.${id}.free">${t.free}</span> <a href="${tokens.path}" data-i18n="app.tcosts">Token costs</a></p>`;
+  const card = id => {
+    const t = T.tools[id] || (() => { throw new Error(`apps.json ${a.id}: unknown tool ${id} (tools.json)`); })();
+    if (!t.text || !(t.uses || []).length) throw new Error(`tools.json ${id}: needs text and uses`);
+    const g = t.page && guide(t.page);
+    return `          <div class="feature tool" id="t-${id}"><h4 data-i18n="tool.${id}.n">${t.name}</h4><p data-i18n="tool.${id}.d">${t.text}</p>
+            <p class="uses-h" data-i18n="app.usefor">Use it when:</p><ul class="uses">${t.uses.map((u, i) => `<li data-i18n="tool.${id}.u${i + 1}">${u}</li>`).join('')}</ul>${free(id, t)}${g ? `
+            <a class="more" href="${g.path}" data-i18n="app.toolguide">Step-by-step guide</a>` : ''}</div>`;
+  };
+  return `      <section class="panel" id="tools">
+        <h2 data-i18n="app.alltools">Every tool in this app</h2>
+        <p class="lead" data-i18n="app.alltoolsd">What each tool does and when to use it.</p>
+${a.allFree ? `        <p class="lead free" data-i18n="app.allfree">Every tool in this app is free: no payment is needed and there is no usage limit.</p>
+` : ''}${groups.map(g => `${g.group ? `        <h3 class="toolgroup" data-i18n="tg.${g.group}">${T.groups[g.group] || (() => { throw new Error(`tools.json: unknown group ${g.group}`); })()}</h3>
+` : ''}        <div class="features">
+${g.tools.map(card).join('\n')}
+        </div>
+`).join('')}      </section>
+`;
+}
 // "With our USB apps": what each live partner app does together with this app (apps.json withApps)
 function withApps(a, apps, play) {
   const cards = (a.withApps || []).map((w, i) => ({ ...w, i, o: apps.find(x => x.id === w.app && x.status === 'live') })).filter(w => w.o);
@@ -246,7 +280,7 @@ ${a.category === 'usb' && !a.download ? `          <div class="feature"><h3 data
 ${a.useCases.map((u, i) => `          <div class="feature usecase"><h3 data-i18n="app.${a.id}.u${i + 1}">${u.title}</h3><p data-i18n="app.${a.id}.u${i + 1}d">${u.text}</p></div>`).join('\n')}
         </div>
       </section>
-` : ''}${withApps(a, apps, play)}${guides(a, ctx)}${shots.length ? `      <section class="panel">
+` : ''}${allTools(a, ctx)}${withApps(a, apps, play)}${guides(a, ctx)}${shots.length ? `      <section class="panel">
         <h2 data-i18n="app.shots">Screenshots</h2>
         <div class="shots">
 ${shots.map((u, i) => `          <img src="${playImg(u, 'h600')}" alt="${esc(a.short || a.name)} screenshot ${i + 1}" height="300" loading="lazy">`).join('\n')}
