@@ -166,7 +166,11 @@ const asset = name => {
   if (!versions[name]) fail('unknown asset ' + name);
   return `/assets/${name}?v=${versions[name]}`;
 };
-const ctx = { apps, play, data: { ...data, faqFamilies: families }, policies, asset };
+// every tool of every app (description + use cases), shared by the apps that list it in apps.json toolGroups
+const tools = readJson('data/tools.json');
+for (const [id, t] of Object.entries(tools.tools)) if (t.page && !fs.existsSync(path.join(SRC, 'content/pages/tools', t.page + '.html'))) fail(`tools.json ${id}: no tool page ${t.page}`);
+for (const a of data.apps) for (const g of a.toolGroups || []) for (const id of g.tools) if (!tools.tools[id]) fail(`apps.json ${a.id}: unknown tool ${id}`);
+const ctx = { apps, play, data: { ...data, faqFamilies: families }, policies, asset, tools };
 
 // ---------------------------------------------------------------- pages
 const list = [];
@@ -470,7 +474,7 @@ for (const page of list) {
 // ---------------------------------------------------------------- sitemap
 // lastmod = time (UTC) of the last commit to the page's own source; the daily Play numbers do not count as a change.
 // A full time, not only the day, so a second push on the same day still shows as a change (IndexNow, Google).
-const sourceOf = p => p.source ? [p.source] : p.path === '/index.html' || p.path.startsWith('/apps/') ? ['src/data/apps.json', 'src/templates/pages.mjs']
+const sourceOf = p => p.source ? [p.source] : p.path === '/index.html' || p.path.startsWith('/apps/') ? ['src/data/apps.json', 'src/data/tools.json', 'src/templates/pages.mjs']
   : p.path === '/contact.html' ? ['src/content/support.html'] : ['src/content/policies' + p.path];
 const lastmod = files => {
   try { const t = execFileSync('git', ['log', '-1', '--format=%ct', '--', ...files], { cwd: ROOT }).toString().trim();

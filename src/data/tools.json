@@ -1,0 +1,2510 @@
+{
+  "_comment": "Every tool of every app: name, description (text) and use cases (uses). apps.json toolGroups lists which tools an app page shows, in groups named here. page = the step-by-step page /tools/<page>.html when there is one. Keys: tool.<id>.n/.d/.u<n>, tg.<group>.",
+  "groups": {
+    "bootable-image-writing": "Bootable &amp; Image Writing",
+    "disk-management": "Disk Management",
+    "data-recovery": "Data Recovery",
+    "gaming-tools": "Gaming Tools",
+    "file-storage": "File &amp; Storage",
+    "diagnostics-info": "Diagnostics &amp; Info",
+    "storage": "Storage",
+    "files": "Files",
+    "tabs-and-panes": "Tabs and panes",
+    "operations": "Operations",
+    "settings": "Settings",
+    "drives": "Drives",
+    "active-drive": "Active drive",
+    "device-check": "Device check",
+    "select-theme": "Select Theme",
+    "theme-library": "Theme library",
+    "home-lock-screen": "Home &amp; lock screen",
+    "system-ui": "System UI",
+    "apps-fonts": "Apps &amp; fonts",
+    "theme-details": "Theme details",
+    "preview-and-export": "Preview and export",
+    "home": "Home",
+    "level": "Level",
+    "convert": "Convert",
+    "edit-organize": "Edit &amp; organize",
+    "protect-privacy": "Protect &amp; privacy",
+    "advanced": "Advanced",
+    "in-an-open-document": "In an open document",
+    "scan": "Scan",
+    "add": "Add",
+    "vault": "Vault",
+    "security": "Security",
+    "vault-file": "Vault file",
+    "security-settings": "Security settings",
+    "privacy": "Privacy",
+    "identity": "Identity",
+    "video": "Video",
+    "audio": "Audio",
+    "images": "Images",
+    "gif-motion": "GIF &amp; motion",
+    "subtitles": "Subtitles",
+    "more-tools": "More tools",
+    "music": "Music",
+    "videos": "Videos",
+    "widgets": "Widgets"
+  },
+  "tools": {
+    "ventoy": {
+      "name": "Ventoy - Unofficial",
+      "page": "ventoy",
+      "text": "Installs Ventoy on a USB drive from the phone, so one drive can start many ISO files. You choose the partition table (MBR or GPT), the file system (FAT32, exFAT or NTFS), the cluster size, Secure Boot support and 4K alignment, and you can pick another Ventoy release from GitHub. After the install you copy ISO files to the drive, or download them straight onto it, and choose one from the Ventoy menu when the computer starts. The same screen updates or removes Ventoy and opens USB File Manager, Config Hub and Theme Manager for the drive.",
+      "uses": [
+        "You want one stick that installs several systems: install Ventoy, copy the Windows and Linux ISO files onto it, and pick one at boot.",
+        "A new Ventoy release is out: tap Update and the drive gets it while your ISO files stay on the drive.",
+        "You need a rescue ISO and have no computer at hand: download it straight onto the Ventoy drive from the app's own browser.",
+        "You no longer need the boot drive: tap Clear to remove Ventoy and format the drive for everyday use."
+      ],
+      "free": "Copying or downloading ISO files to the drive, the file manager, themes and settings need no tokens: use them as often as you like, with no limit."
+    },
+    "iso-burner": {
+      "name": "ISO Burner",
+      "page": "iso-burner",
+      "text": "Writes a bootable USB drive from an image file: Windows 7 to 11 installers, Windows To Go, Linux ISOs, Intel macOS DMG images and Raspberry Pi or other ARM images, also from .gz, .xz, .bz2 or .zip files. The app reads the image and sets the partition table (MBR or GPT), the file system and the other options from it; for Linux you can add a persistent partition, and for Windows 10 and 11 you can set installer options such as a local account or skipping the Windows 11 hardware checks. It can also make an MS-DOS or FreeDOS boot drive, or format the drive as non-bootable. Drives that get a new file system are checked before the app reports success.",
+      "uses": [
+        "Your laptop no longer starts: write a Windows 11 installer to a USB stick from your phone and reinstall Windows from it.",
+        "You want to try Linux and keep your files between sessions: write the ISO with a persistent partition.",
+        "You are setting up a Raspberry Pi: write the Raspberry Pi OS image, even as a compressed .xz or .zip file, to the card in a USB card reader.",
+        "An old PC needs a DOS tool for a BIOS update: make a FreeDOS boot drive and put the tool on it."
+      ],
+      "free": "Writing an image as it is (for example an Apple DMG image, or Linux with Advanced Options turned off) needs no tokens: write as many as you like, with no limit."
+    },
+    "raw-write": {
+      "name": "Raw Write",
+      "page": "raw-write",
+      "text": "Writes an image file onto a USB drive byte by byte, exactly as it is, with no options to set. You pick the file, for example an .img image, confirm that the drive will be erased, and the app writes it and waits until the drive confirms the data is stored. If the drive is unplugged, plug the same drive back in and tap Retry to continue where the write stopped.",
+      "uses": [
+        "You saved an .img copy of a boot drive earlier: write it onto a new stick to get the same drive again.",
+        "A device maker ships its system or firmware as a disk image: write it to the drive exactly as it is.",
+        "You built a partition image on the phone with Partition Image Manager: write it to a real USB drive."
+      ],
+      "free": true
+    },
+    "format-usb": {
+      "name": "Format USB",
+      "page": "format-usb",
+      "text": "Formats a USB drive as one partition with the file system you choose: FAT16, FAT32, exFAT, NTFS, EXT2, EXT3 or EXT4. You also choose the cluster size, the partition table (MBR or GPT) and a volume label; the app preselects the values that fit your drive. After formatting, the app tests the drive and reports success only when the test passes.",
+      "uses": [
+        "A new drive has to work on both Windows and Mac computers: format it as exFAT.",
+        "A stick shows the wrong size or will not open after it was used as a boot drive: format it back to one normal partition.",
+        "A car stereo or TV reads only FAT32: format the drive as FAT32 with MBR.",
+        "You need a drive for a Linux machine: format it as EXT4 with a label of your choice."
+      ]
+    },
+    "partition-wizard": {
+      "name": "Partition Wizard",
+      "page": "partition-wizard",
+      "text": "Shows the partitions of a USB drive and lets you plan changes on them: Create, Format, Delete, Wipe, Rename, Backup, Restore, and Convert between MBR and GPT. Each action goes into a list of changes that you can review and undo before you tap Apply Changes. New and formatted partitions are tested before the app reports success.",
+      "uses": [
+        "Split a large drive into two parts: an exFAT partition for files and an EXT4 partition for a Linux machine.",
+        "A computer needs a GPT drive: convert the partition table from MBR to GPT.",
+        "Save one partition as an .img file before you change it, and write it back later with Restore.",
+        "Space is left unused on the drive: create a new partition in the unallocated space."
+      ],
+      "free": "Convert, Delete, Wipe, Rename, backup and restore need no tokens: use them as often as you like, with no limit."
+    },
+    "usb-defragmenter": {
+      "name": "USB Defragmenter",
+      "page": "usb-defragmenter",
+      "text": "Defragments a FAT32 or exFAT partition, putting the pieces of fragmented files back together. You pick the partition and tap START; the app scans the drive, analyzes the files, moves them and shows SUCCESS at the end. If the drive is unplugged, the files moved so far stay safe and you can run it again.",
+      "uses": [
+        "Open PS2 Loader (OPL) reports a fragmented game: defragment the drive so the game files are stored in one piece.",
+        "A media player stutters on large files from an old, often refilled FAT32 stick: defragment it.",
+        "Before you hand over a well-used drive, tidy its files so each one is stored in one piece."
+      ],
+      "free": true
+    },
+    "usb-encryption": {
+      "name": "USB Encryption",
+      "page": "usb-encryption",
+      "text": "Encrypts a whole USB drive with a password. You type a password of at least 8 characters, with a strength meter to guide you, confirm, and the drive is erased and set up as an encrypted drive with an exFAT file system inside. Later you unlock it in the app with your password to open or browse its files, and you can change the password at any time. The encrypted drive opens only in this app and locks again when you leave the app.",
+      "uses": [
+        "You carry work documents on a stick: encrypt it so a lost drive shows nothing to whoever finds it.",
+        "Keep private photos on a drive that others in the house also use, locked with your password.",
+        "Your password may have been seen: unlock the drive and change it, and the old password stops working at once."
+      ]
+    },
+    "wipe-usb": {
+      "name": "Wipe USB",
+      "page": "wipe-usb",
+      "text": "Overwrites the whole USB drive so its old data cannot be read back. You choose one of five methods (NIST SP 800-88 Clear, Australian ISM, DoD 5220.22-M, Bruce Schneier or Peter Gutmann) and a verification (None, Sampled or Full), and the app shows the estimated time. At the end you get a data erasure report and, for a completed erasure, a certificate of erasure, which you can save as a PDF or share.",
+      "uses": [
+        "You sell or give away a drive: wipe it so the next owner cannot recover your files.",
+        "Your company needs proof that a drive was erased: save the erasure report and certificate as a PDF.",
+        "A long wipe was interrupted: connect the same drive again and continue the saved wipe from where it stopped."
+      ],
+      "free": true
+    },
+    "backup-restore": {
+      "name": "Backup / Restore",
+      "page": "backup-restore",
+      "text": "Backup saves a full byte-by-byte copy of a USB drive as one .bk file in a folder you pick. Restore writes such a file back to a drive, which is erased first and must be at least as large as the backup. If the drive is unplugged during a job, plug the same drive back in and tap Retry to continue.",
+      "uses": [
+        "Before you try something risky on a working boot drive, back it up, and restore it if things go wrong.",
+        "Keep an exact copy of a game or camera drive in a folder of your choice.",
+        "Move everything from an old drive to a new one: back up the old drive, then restore the file to the new drive."
+      ],
+      "free": true
+    },
+    "usb-clone": {
+      "name": "USB Clone",
+      "text": "Copies a whole USB drive, sector by sector, onto another USB drive, so the target becomes an exact copy of the source. With both drives connected (a USB hub or an OTG adapter with two ports) you choose the target and tap Start Clone; with only one USB port, Clone Through the Phone saves the source on the phone first and you then swap the drives. The source is only read, and sectors that cannot be read are written as zeros on the target and listed in the result.",
+      "uses": [
+        "You rely on a boot drive: clone it onto a second stick so you always have a spare.",
+        "An old stick is starting to fail: clone it onto a new one while it still reads.",
+        "Your phone has only one USB port: clone through the phone and swap the drives when the app asks.",
+        "You move to a larger stick: clone the old drive onto it and use the extra space later with Partition Wizard."
+      ],
+      "hold": true
+    },
+    "recover-files": {
+      "name": "Recover deleted files",
+      "page": "recover-files",
+      "text": "Scans a USB drive for deleted files and saves the ones you choose to the phone. The scan only reads the drive; it works on FAT12, FAT16, FAT32, exFAT, NTFS, ext2, ext3 and ext4 and finds photos, videos, music, documents, archives and other files, also by their content, even after a format. You can preview files, sort and filter the results, and pause a scan and continue it later; recovered files go to the phone's Downloads folder or another folder you pick.",
+      "uses": [
+        "You deleted holiday photos from a stick by mistake: scan it, preview the pictures and save them to your phone.",
+        "A drive was formatted before its files were copied off: scan it for the documents that were on it.",
+        "A drive has read errors: let the app copy the whole drive to the phone first and scan the copy.",
+        "The drive was unplugged during a long scan: plug it in again and the scan continues."
+      ],
+      "free": true
+    },
+    "recover-partitions": {
+      "name": "Recover lost partitions",
+      "page": "recover-partitions",
+      "text": "Searches a USB drive for partitions that were deleted or lost. For each partition it finds, Browse files copies its files to the phone without changing the drive, and Put back writes the partition back into the drive's partition table. The old table is saved first, so Undo can bring it back.",
+      "uses": [
+        "Your drive suddenly shows as empty or unformatted: search for the lost partition and put it back.",
+        "You are not sure a found partition is the right one: browse its files and copy them to the phone, leaving the drive as it is.",
+        "No partition turns up: start the search for deleted files from the same screen."
+      ],
+      "free": true
+    },
+    "ps2-usb-utils": {
+      "name": "PS2 USB Utils",
+      "page": "ps2-usb-utils",
+      "text": "Prepares a USB drive for Open PS2 Loader (OPL) and manages the PS2 games on it. Fix sets the drive up as FAT32 or exFAT with MBR, and Import &amp; Split ISO copies an ISO or ZSO game directly or splits it into USBExtreme (.ul) parts. It also imports PS1 .VCD games for POPStarter, renames, deletes, exports and defragments games, rebuilds ul.cfg and downloads game art.",
+      "uses": [
+        "Play a PS2 game you own from USB: import its ISO and it appears in OPL.",
+        "A game is larger than 4 GB and the drive is FAT32: let the app split it into .ul parts.",
+        "OPL shows no covers: download the game art for the games on the drive.",
+        "Add a PS1 game for POPStarter: import its .VCD file and the app writes the launcher."
+      ],
+      "free": "Every action except a Fix that formats the drive needs no tokens: use them as often as you like, with no limit."
+    },
+    "ps3-iso-tools": {
+      "name": "PS3 ISO TOOLS",
+      "page": "ps3-iso-tools",
+      "text": "Works with PS3 game images on the phone. It makes an ISO from a game folder, extracts an ISO, splits and joins ISO and PKG files, renames an ISO and adds tags, patches an ISO for a target CFW version and shows the game's details. You pick the source, set the options and choose where the result goes.",
+      "uses": [
+        "Your drive is FAT32: split a large ISO or PKG into parts that fit, and join them again later.",
+        "Turn a game folder that holds PS3_GAME/PARAM.SFO into one ISO file.",
+        "Check an ISO's title, title ID and required firmware before you copy it.",
+        "Patch an ISO's target firmware to match the CFW version of your console."
+      ],
+      "free": true
+    },
+    "game-converter": {
+      "name": "Game Converter",
+      "page": "game-converter",
+      "text": "Converts game disc images between formats. It reads ISO, BIN/CUE, VCD, ZSO, CSO, CHD, ECM, CloneCD (CCD/IMG), Alcohol (MDS/MDF), Nero (NRG) and Dreamcast GDI, and writes ISO, BIN/CUE, VCD, ZSO, CSO and CHD. You choose the source and destination format, pick the file or folder and the output folder, and can convert all games in a folder at once.",
+      "uses": [
+        "Save space on your drive: convert PS2 ISO files to compressed ZSO.",
+        "Your emulator wants CHD files: convert your BIN/CUE games to CHD.",
+        "Prepare a PS1 game for POPStarter: convert its BIN/CUE to VCD.",
+        "A game came as CloneCD or Alcohol files: convert it to a plain ISO."
+      ],
+      "free": true
+    },
+    "file-manager": {
+      "name": "USB File Manager",
+      "page": "file-manager",
+      "text": "Opens the partitions of a USB drive so you can browse and manage their files on FAT12, FAT16, FAT32, exFAT, NTFS, ext2, ext3 and ext4. You can copy, cut, paste, delete, rename, search and sort, import files and folders from the phone, export files to it, and open a file in another app straight from the drive. A drive opens here even when the phone's own file manager does not show it.",
+      "uses": [
+        "Your phone does not show an NTFS or ext4 stick: open it here and copy the files you need.",
+        "Move photos from the phone to a stick: import a whole folder in one step.",
+        "Watch a video from a stick without copying it first: open it from the drive in your player app."
+      ],
+      "free": true
+    },
+    "partition-mounter": {
+      "name": "Partition Mounter",
+      "page": "partition-mounter",
+      "text": "Mounts a partition of the USB drive so the system Files app and other apps can open its files through Android's file picker. You choose the partition and Read Only or Read / Write, tap Mount, then Open Files App. When you are done, tap Unmount before you unplug the drive.",
+      "uses": [
+        "Edit a document on the stick in your office app and save it back, with Read / Write.",
+        "Attach a file from the USB drive to an email through the usual file picker.",
+        "Let a photo editor open pictures from the drive without copying them to the phone first."
+      ],
+      "free": true
+    },
+    "partition-image-manager": {
+      "name": "Partition Image Manager",
+      "page": "partition-image-manager",
+      "text": "Creates partition image files and opens existing ones. Create Partition Image .img makes a new image of the size you set, with FAT32, exFAT, NTFS, Ext2, Ext3 or Ext4. View Partition Image (.img/.bk) opens an .img file or a .bk backup, and you browse, copy, import, export, rename and delete its files as on a drive.",
+      "uses": [
+        "Look inside a .bk backup made with Backup / Restore and copy out one file without restoring the whole drive.",
+        "Build a FAT32 image with files for an emulator or a virtual machine.",
+        "Prepare an image on the phone, add files to it, and write it to a stick later with Raw Write."
+      ],
+      "free": true
+    },
+    "archive-extractor": {
+      "name": "Archive Extractor",
+      "page": "archive-extractor",
+      "text": "Extracts archives on the phone: 7z, Arj, BZip2, Cab, Chm, Cpio, Deb, GZip, HFS, Iso, Lzh, Lzma, Nsis, Rar, Rpm, Split, Tar, Udf, Wim, Xar, Z and Zip, including archives split into several volumes. You pick the archive and the output folder, enter the password if the archive has one, and tap START.",
+      "uses": [
+        "You downloaded a RAR or 7z file that the phone cannot open: extract it to a folder.",
+        "Someone sent you a password-protected ZIP: enter the password and extract it.",
+        "Get the files out of an ISO image without writing it to a drive."
+      ],
+      "free": true
+    },
+    "duplicate-finder": {
+      "name": "Duplicate Finder",
+      "text": "Finds files with exactly the same content on a USB partition or in a phone folder, and shows what uses the space: totals by type and by folder, and the largest files. Duplicates are listed in sets with a tick box on each copy; Delete selected removes the ticked copies and always keeps one copy of every set. Before each delete the copy is compared again, byte by byte, with the kept copy, so a file that changed since the scan is kept.",
+      "uses": [
+        "Your stick is full after years of copying photos onto it: find the extra copies and free the space.",
+        "See which folders and file types take most of a drive before you clean it up.",
+        "Tidy a phone folder of downloads that holds the same files several times."
+      ],
+      "free": true,
+      "hold": true
+    },
+    "wifi-share": {
+      "name": "Wi-Fi Share",
+      "text": "Lets a computer, TV or another phone open the files of the USB drive, or of a folder on this phone, in its web browser. Tap Share the USB drive or Share a phone folder, and the app shows an address and a QR code to open on the other device, which must be on the same Wi-Fi or on this phone's hotspot. The share is read only: files can be viewed, played and downloaded, and sharing ends when you tap Stop sharing or leave the screen.",
+      "uses": [
+        "Show photos from a stick on a smart TV's browser without plugging the stick into the TV.",
+        "Copy files from a USB drive to a laptop with no matching USB port by downloading them over Wi-Fi.",
+        "Watch a video stored on the drive on a tablet in the same room.",
+        "There is no Wi-Fi around: turn on the phone's hotspot, connect the other device to it and share from there."
+      ],
+      "free": true,
+      "hold": true
+    },
+    "device-info": {
+      "name": "Device Info",
+      "page": "device-info",
+      "text": "Shows the details of the connected USB drive: manufacturer, product, vendor ID and product ID, serial number, version, interface count, size, block size, total blocks and partition count. Validate partitions checks the partition table for overlapping partitions, alignment problems and partition type mismatches.",
+      "uses": [
+        "Check that a new drive reports the maker and size you expected.",
+        "Write down a drive's serial number for an inventory list.",
+        "A drive behaves oddly: validate its partitions to see whether the table has overlaps or misaligned partitions."
+      ],
+      "free": true
+    },
+    "benchmark": {
+      "name": "Benchmark",
+      "page": "benchmark",
+      "text": "Measures the read and write speed of a USB drive and shows the results in MB/s. You choose the mode (Sequential, Random or Both) and the type (Read Only or Read / Write), and tap START. Your files stay as they were in both types.",
+      "uses": [
+        "Compare two sticks before you choose one for a boot drive.",
+        "Find out whether your OTG adapter slows the drive down by testing with another adapter.",
+        "Check whether a cheap drive is as fast as its box says."
+      ],
+      "free": true
+    },
+    "bad-blocks-check": {
+      "name": "Bad Blocks Check",
+      "page": "bad-blocks-check",
+      "text": "Writes test patterns to the drive and reads them back to find sectors that do not keep data correctly, in 1 or 2 passes. With Detect fake / counterfeit capacity on, it also tests whether the drive really stores as much as it reports. The check erases all data on the drive, so copy your files off first.",
+      "uses": [
+        "You bought a large drive cheaply online: check whether its real capacity matches what it reports.",
+        "Files on a stick keep getting corrupted: run the check to see whether the flash is failing.",
+        "Test a used drive before you trust it with important files."
+      ],
+      "free": true
+    },
+    "ventoy-config-hub": {
+      "name": "Config Hub",
+      "page": "ventoy",
+      "text": "Changes Ventoy's settings on the USB drive (its ventoy.json file) without a computer. Its tabs are Boot, Names, Tips, Security and Persistence: menu timeout, default entry, menu mode, language, keyboard layout and Windows 11 setup options, names of menu entries, tips text, boot and file passwords, and persistence. Add persistence creates an ext4 image file on the drive for a Linux ISO so your changes are kept between boots; saved settings take effect on the next boot.",
+      "uses": [
+        "Start your usual ISO without waiting: set a default boot entry and a short menu timeout.",
+        "Install Windows 11 on an older PC: turn on the bypass for the hardware checks and for the online account.",
+        "Keep your files and settings in a live Ubuntu: add a persistence image for its ISO.",
+        "Lend the drive to someone: set a boot password first."
+      ],
+      "free": true
+    },
+    "ventoy-theme-manager": {
+      "name": "Theme Manager",
+      "page": "ventoy",
+      "text": "Changes how the Ventoy boot menu looks, using GRUB2 themes. You import a theme archive (zip, tar.gz or tar.xz) to the drive, choose a menu resolution and apply the theme. You can also rename or delete themes, or go back to the default theme.",
+      "uses": [
+        "Give your boot drive a look you like: import a GRUB2 theme and apply it.",
+        "The boot menu looks wrong on a large screen: choose another menu resolution.",
+        "Go back to the plain Ventoy menu with the default theme."
+      ],
+      "free": true
+    },
+    "usbfm-drives": {
+      "name": "Storage",
+      "text": "The Storage screen shows one card for every USB drive plugged into the phone, such as flash drives, card readers and hard disks, also several at once. Each card lists the drive's partitions with their file system (FAT12, FAT16, FAT32, exFAT, NTFS, ext2, ext3 or ext4) and a used and free space bar, and a drive with no partition table shows as one volume. The card also warns when a drive may store less than its size says, has read errors, is write-protected or is connected at USB 1.1 speed. Tap a partition to open its files.",
+      "uses": [
+        "You plug in a hard disk formatted on a Windows PC: its NTFS partition shows on the card and opens without formatting.",
+        "A card reader with two cards is plugged in: each card shows as its own drive, so you can copy between them.",
+        "A cheap flash drive keeps losing files: the card warns that it may store less than its size says, so you keep your copies elsewhere.",
+        "You want to know how full a drive is before you copy: the bar under each partition shows used and free space."
+      ]
+    },
+    "usbfm-refresh-drives": {
+      "name": "Refresh drives",
+      "text": "Refresh drives reads the connected drives and the phone's SD card slot again. Tap it in the menu, or pull down on the Storage screen. Inside a folder, pulling down reloads that folder from the drive.",
+      "uses": [
+        "You swapped the card in a card reader: refresh the drives and the new card's partitions appear.",
+        "A drive was changed on a computer while it was plugged into a hub: refresh to read it again.",
+        "A folder does not show a file you just added from another tab: pull down to reload it."
+      ]
+    },
+    "usbfm-eject": {
+      "name": "Eject",
+      "text": "Eject finishes writing everything to the drive and closes it, so you can unplug it safely. When it is done, the app says the drive can be removed and the card shows Connect to open it again without unplugging.",
+      "uses": [
+        "You copied photos to a flash drive for a friend: tap Eject before you pull it out, so every file is complete.",
+        "You need to unplug one drive from a hub: eject only that drive and keep working with the others.",
+        "You ejected too early and still need a file: tap Connect on the card to open the drive again."
+      ]
+    },
+    "usbfm-sd-card": {
+      "name": "SD card",
+      "text": "On a rooted phone with a card in its SD card slot, the SD card card offers Mount. The card then opens in the app like a USB drive, with the same file tools, and Unmount closes it again. The app asks your root manager for access first.",
+      "uses": [
+        "Your phone's SD card is formatted as ext4 or NTFS and Android does not show it: mount it here and open its files.",
+        "You want to move files from the SD card to a USB drive: mount the card and copy between the two.",
+        "You are about to take the SD card out: tap Unmount first."
+      ]
+    },
+    "usbfm-rename-label": {
+      "name": "Rename label",
+      "text": "Rename label changes the name a partition shows on phones and computers. Long-press the partition on the Storage screen, or choose Rename label in the folder menu, type the new name and confirm. If the label cannot be changed, the app says why.",
+      "uses": [
+        "Several flash drives all show as NO NAME: give each one its own label so you can tell them apart.",
+        "You use one drive for backups: label it BACKUP so it is easy to find on the computer.",
+        "A drive still has an old project name: rename it before you give it away."
+      ]
+    },
+    "usbfm-repair": {
+      "name": "Repair",
+      "text": "When a drive is connected, the app first opens every volume read-only and repairs a FAT, exFAT or NTFS volume that was not closed properly, showing the repair progress on its row. An ext journal is replayed when the volume is read. If an NTFS volume still needs repair, it opens read-only and the app offers Repair in a message and in the folder menu, then says whether it worked.",
+      "uses": [
+        "A drive was pulled out of a computer without ejecting: the app repairs it when you connect it, before anything is written.",
+        "A drive opens read-only with the message that it was not closed properly: tap Repair and then copy your files to it.",
+        "A Linux-made ext4 drive was unplugged during a copy: its journal is replayed when the app reads it."
+      ]
+    },
+    "usbfm-drive-not-detected": {
+      "name": "Drive not detected?",
+      "text": "When no drive appears, the Storage screen shows the steps to connect one and a Drive not detected? sheet with things to try: turn on OTG, use another adapter or cable, use a powered hub for a hard disk, check the drive on a computer, and plug it in again, then Scan again. Show me how, and How to enable OTG connection in Settings, open the Connect with OTG screen, which shows live whether a USB drive is detected and the steps to switch OTG on for your phone, with a button to open Settings.",
+      "uses": [
+        "Your phone shows nothing when you plug in a drive: the Connect with OTG screen shows where to switch OTG on for your phone.",
+        "A hard disk does not appear: the sheet tells you to try a powered USB hub.",
+        "OTG worked yesterday but not today: the screen says some phones switch OTG off again, and shows when the drive is detected."
+      ]
+    },
+    "usbfm-browse": {
+      "name": "Browse files",
+      "text": "Tap a partition to open its folders. Each row shows a type icon (folder, image, video, audio, document, archive, APK or other file), the size and the date. The path bar at the top lets you jump to any parent folder, and Back goes up one folder.",
+      "uses": [
+        "You want a document from a deep folder on a backup drive: open the folders one by one, then jump back with the path bar.",
+        "You are looking for videos among many files: the video icon shows which rows are videos.",
+        "You opened the wrong folder: tap a higher folder in the path bar to go straight back."
+      ]
+    },
+    "usbfm-search": {
+      "name": "Search",
+      "text": "Search filters the open folder by name as you type, without caring about upper or lower case. Each tab keeps its own search. Clear the search or press Back to see the whole folder again.",
+      "uses": [
+        "A folder holds hundreds of photos: type part of the name to find one.",
+        "You need every file with invoice in its name in a folder: search for it and select the results.",
+        "You do not remember the exact case of a name: search finds it anyway."
+      ]
+    },
+    "usbfm-sort": {
+      "name": "Sort By",
+      "text": "Sort By orders the files by name (A to Z or Z to A), date (newest or oldest first) or size (largest or smallest first). Folders always come first. The app remembers your choice.",
+      "uses": [
+        "You want the newest camera files first: sort by date, newest first.",
+        "The drive is full and you look for what takes the most space: sort by size, largest first.",
+        "You keep files in numbered names: sort by name A to Z."
+      ]
+    },
+    "usbfm-select": {
+      "name": "Select All",
+      "text": "Long-press a file or folder to start selecting, then tap others to add or remove them, or use Select All. The bar shows how many items are selected and how much space they need on the phone compared with the free space there. The selected items can then be copied, moved, shared, deleted or opened in a new tab.",
+      "uses": [
+        "You want to copy a whole folder of music to the phone: Select All, then To phone.",
+        "You pick a few files to delete: long-press the first, tap the others, then Delete.",
+        "Before copying, you check whether the selection fits on the phone: the selection bar shows the size and your free space."
+      ]
+    },
+    "usbfm-open": {
+      "name": "Open with…",
+      "text": "Tap a file to open it in another app, chosen from Android's Open list. The file is read straight from the drive without copying it first, and the chosen app can save changes back to the drive. Where that is not possible, the app copies the file to its cache and opens the copy.",
+      "uses": [
+        "You want to watch a large film stored on a flash drive: tap it and it plays in your video player without copying.",
+        "You need to edit a spreadsheet on the drive: open it in your office app and save it back to the drive.",
+        "You want to look at a PDF on a hard disk: tap it and choose your PDF viewer."
+      ]
+    },
+    "usbfm-share": {
+      "name": "Share",
+      "text": "Share sends the selected files from the drive to another app through Android's share sheet, without copying them to the phone first. The receiving app can only read the files.",
+      "uses": [
+        "You want to send a few photos from a flash drive by email: select them and tap Share.",
+        "A colleague needs a document stored on a USB drive: share it to a messaging app.",
+        "You want to upload a video from the drive to cloud storage: share it to the cloud app."
+      ]
+    },
+    "usbfm-to-phone": {
+      "name": "To phone",
+      "text": "To phone (in the selection bar) and Copy to phone (in a file's options) copy the selected files and folders to a folder on the phone that you pick in Android's folder picker. The app checks the free space first. When the copy is done, the message has Open to see the copied files.",
+      "uses": [
+        "Your computer is not at hand and you need files from a USB stick: copy them to your phone's Downloads folder.",
+        "You want to keep holiday photos from a camera card in a card reader: copy the folder to the phone's Pictures folder.",
+        "A drive shows read errors: copy your files to the phone soon."
+      ]
+    },
+    "usbfm-add": {
+      "name": "Add",
+      "text": "The Add button offers Import File / Files, Import Directory and New folder. The two Import choices open Android's picker, so you can choose files or a whole folder from the phone and copy them into the open folder on the drive. New folder makes a folder with a free name already filled in, which you can change.",
+      "uses": [
+        "You want to back up your phone's camera folder: Import Directory and pick DCIM.",
+        "You need to bring a few documents to a printer shop on a flash drive: Import File / Files and pick them.",
+        "You want to sort the drive: make a New folder for each project and move files into it."
+      ]
+    },
+    "usbfm-copy-move": {
+      "name": "Copy",
+      "text": "Copy or Move puts the selected items on a clipboard, and Paste here in any folder, tab, volume or drive copies or moves them there. A move inside one partition only renames the path, so nothing is copied, and a move to another volume removes each original only after its copy is complete. When a name is already in use, you choose Replace, Skip or Keep both, and can do the same for the other conflicts.",
+      "uses": [
+        "You want to move files from an old flash drive to a new one: plug both in through a hub, Move, open the new drive and Paste here.",
+        "You reorganise a drive: Move a folder to another folder on the same partition, and it is done at once.",
+        "You copy a folder that partly exists at the target: choose Skip for all conflicts to add only the missing files.",
+        "You keep two versions of a file: choose Keep both and the new one gets its own name."
+      ]
+    },
+    "usbfm-copy-to": {
+      "name": "Copy to…",
+      "text": "Copy to… and Move to… in the selection menu list the other open folders, tabs and every open volume, and copy or move the selection there in one step. With two panes, Copy across and Move across send the selection to the folder in the other pane.",
+      "uses": [
+        "You have two drives open in tabs: Copy to… the other drive's tab without visiting it.",
+        "You sort files on a tablet with two panes: Move across to the folder on the other side.",
+        "You back up one partition to another partition on the same disk: pick it from the Copy to… list."
+      ]
+    },
+    "usbfm-rename": {
+      "name": "Rename",
+      "text": "Rename changes the name of a file or folder on the drive. Open the file's options, tap Rename, type the new name and confirm. If the name is already used in that folder, the app tells you so you can pick another.",
+      "uses": [
+        "A camera named a file IMG_0042: rename it to say what it shows.",
+        "You want a file to come first in the list: rename it with a number in front.",
+        "A file name has a typo: fix it straight on the drive."
+      ]
+    },
+    "usbfm-delete": {
+      "name": "Delete",
+      "text": "Delete removes the selected files and folders from the drive after you confirm. The confirmation names the item or counts them and warns when folders are included. Progress is shown while it runs, and if you stop it, what was not deleted yet stays.",
+      "uses": [
+        "A drive is full of old installers: select them and delete them to make space.",
+        "You lent a flash drive and want your private files off it: delete them before you hand it over.",
+        "You started deleting the wrong folder: stop it, and the files not deleted yet stay."
+      ]
+    },
+    "usbfm-properties": {
+      "name": "Properties",
+      "text": "Properties shows the type and exact size of the selected items, with their contents counted live (you can stop counting), plus the location, the date modified, the volume and the file system. It also says when a folder could not be read.",
+      "uses": [
+        "You want to know if a folder fits on another drive: open Properties and read its exact size.",
+        "You need to know how many files a backup folder holds: Properties counts them.",
+        "You want to know when a file was last changed: Properties shows the date modified."
+      ]
+    },
+    "usbfm-volume-properties": {
+      "name": "Volume properties",
+      "text": "Volume properties is in the folder menu while a partition is open. It shows the partition's label, file system, capacity, used space with its percentage, free space, and the drive and partition it is on.",
+      "uses": [
+        "You want to know whether a drive is FAT32, exFAT or NTFS before copying a large file: open Volume properties.",
+        "You check how much free space is left before a big copy.",
+        "You have two partitions with similar names: Volume properties shows which drive and partition you are in."
+      ]
+    },
+    "usbfm-tabs": {
+      "name": "New tab",
+      "text": "Every open location is a tab. The + button opens this folder again or any volume, including one not opened yet, in a new tab, and Open in new tab opens a selected folder there. A tab's menu offers Close tab, Close other tabs, Duplicate tab and Move to other pane, and tabs stay open when you go back to Storage.",
+      "uses": [
+        "You copy between a USB stick and the SD card: keep each in its own tab and switch with one tap.",
+        "You compare two folders on the same drive: open the second one in a new tab.",
+        "You finished with many folders: Close other tabs keeps only the one you need."
+      ]
+    },
+    "usbfm-two-panes": {
+      "name": "Two panes",
+      "text": "On a wide screen such as a tablet or an unfolded foldable, Two panes shows two folders side by side, each with its own tabs. You can drag the selection to the other pane, a folder or a tab and choose Copy here or Move here, or use Copy across and Move across. The app remembers whether two panes are on.",
+      "uses": [
+        "On a tablet you sort files between two drives: one drive left, one right, and drag files across.",
+        "You move a folder into another folder of the other pane: drag it onto the folder and choose Move here.",
+        "On an unfolded foldable, turn on Two panes and see both folders side by side."
+      ]
+    },
+    "usbfm-operations": {
+      "name": "Operations",
+      "text": "Copies, moves, imports, copies to the phone and deletes run one at a time, and new ones wait in a queue. The progress page shows files and bytes done, speed and time left, with Pause, Resume, Stop and Minimize, and the Operations sheet lists every job with its route and status, with Clear finished. If the drive is unplugged or stops responding during a copy, the app waits for it to come back and continues without copying finished files again, and a copy counts as done only after the drive confirms it was saved.",
+      "uses": [
+        "You start a large photo import and then queue a second folder: the second one starts by itself when the first is done.",
+        "You need the phone's speed for something else for a moment: pause the copy and resume it later.",
+        "The cable slipped out during a copy: plug the drive back in and the copy goes on.",
+        "At the end of a long copy, the problem list shows which files could not be copied and why."
+      ]
+    },
+    "usbfm-theme": {
+      "name": "Theme",
+      "text": "Theme sets the app to System default, Light or Dark. On Android 12 and newer, Use wallpaper colours gives the app the colours of your wallpaper.",
+      "uses": [
+        "You copy files at night: choose Dark.",
+        "You want the app to match your phone's look: turn on Use wallpaper colours.",
+        "You want the app to follow your phone's dark mode: choose System default."
+      ]
+    },
+    "usbfm-keep-damaged": {
+      "name": "Keep partly unreadable files",
+      "text": "Normally a file with unreadable sectors on the drive is skipped and listed with the reason. With Keep partly unreadable files on, the app copies everything that can be read and fills the rest with zeros, and lists the file with how much could not be read.",
+      "uses": [
+        "A failing flash drive holds family videos: turn the setting on and get most of each video back instead of nothing.",
+        "A large archive on a damaged card cannot be copied: copy the readable parts and try to repair the archive on the phone.",
+        "You want only complete files: leave the setting off and the damaged ones are skipped and named."
+      ]
+    },
+    "vd-new-drive": {
+      "name": "New drive",
+      "text": "New drive creates an empty virtual drive in the app's storage. You type a name and a size in GB, or tap one of the sizes 4, 8, 16, 32 or 64, and tap Create. The full size is set aside on the phone at once, and the screen shows the free space and the largest drive you can make now.",
+      "uses": [
+        "You want to install Windows from your phone: create an 8 GB or larger drive, then write the installer to it with DROFUS or Ultimate USB.",
+        "You only need to carry a few documents to a computer: create a small drive and fill it from the computer.",
+        "You keep a big collection of ISO files for Ventoy: create a 64 GB drive for them."
+      ]
+    },
+    "vd-active-drive": {
+      "name": "Active drive",
+      "text": "Tap a drive in the Drives list to make it the active drive. The active drive is the one our USB apps work on and the one you connect to a computer, and its card shows the name, the size and what is on it, such as Ventoy or the label the USB app gave it. A drive with nothing on it yet is marked empty, with a note to prepare it in a USB app or format it on the computer.",
+      "uses": [
+        "You keep one drive with a Windows installer and one with Ventoy: select the one you need before you start the computer.",
+        "You want Ultimate USB to format a different drive: make that drive active, then open Ultimate USB.",
+        "You do not remember what a drive holds: its card shows Ventoy when Ventoy is on it."
+      ]
+    },
+    "vd-rename-drive": {
+      "name": "Rename",
+      "text": "Open a drive's More menu and tap Rename, type the new name and tap Rename again. The drive keeps its content and shows under the new name in the Drives list.",
+      "uses": [
+        "You made several drives called Drive 1, Drive 2: rename them Windows 11, Linux and Ventoy.",
+        "A drive now holds something else: rename it so the list stays clear.",
+        "You share a phone with a family member: name each drive after its owner."
+      ]
+    },
+    "vd-delete-drive": {
+      "name": "Delete",
+      "text": "Open a drive's More menu and tap Delete to remove the drive and everything on it. The app asks you to confirm first, and the space goes back to the phone.",
+      "uses": [
+        "You finished installing Windows: delete the installer drive to get the space back.",
+        "Your phone storage is getting full: delete drives you no longer use.",
+        "You want to start over with a different size: delete the drive and create a new one."
+      ]
+    },
+    "vd-back-to-app": {
+      "name": "Back to (USB app)",
+      "text": "When Ultimate USB, Ventoy (Unofficial), DROFUS or USB Tools needs a virtual drive and opens Virtual Drive, a card at the top says that app needs a drive and asks you to create or choose one. When the active drive is ready, the card's button takes you back to that app, which finds the active drive.",
+      "uses": [
+        "You opened DROFUS without a USB stick: it sends you to Virtual Drive, you create a drive and tap back to DROFUS to write the ISO.",
+        "You have several drives and Ultimate USB asks for one: select a drive in the list and go back to Ultimate USB.",
+        "You do not need a drive right now: tap Dismiss and the card goes away."
+      ]
+    },
+    "vd-connect-to-pc": {
+      "name": "Connect to PC",
+      "text": "Connect to PC presents the active drive to a computer over the phone's USB cable, after the app gets root access (Grant root asks your root manager). The card then shows whether the computer is using the drive and how much it has read and written, and a notification with Disconnect stays while it is connected. Disconnect from PC, in the app or in the notification, ends it and puts the phone's USB back the way it was.",
+      "uses": [
+        "Your laptop needs a Windows reinstall and you have no USB stick: write the installer to a drive with DROFUS, connect the phone and start the laptop from it.",
+        "You want to run Windows To Go from your phone: make a Windows To Go drive with DROFUS, connect the phone and start the computer from it.",
+        "You use Ventoy: install it on a drive with Ventoy (Unofficial), connect the phone, copy ISO files to it from the computer and start the computer from the one you pick.",
+        "You need to carry files between two computers that are not on the same network: connect the phone to the first, copy the files to the drive, then connect it to the second and copy them off."
+      ]
+    },
+    "vd-method": {
+      "name": "Method",
+      "text": "Method chooses how the phone presents the drive to the computer. Automatic (recommended) tries each method the phone supports and moves on by itself when the computer cannot read the drive. You can also choose one method, such as a kernel or app-served method next to Android's USB or alone, the phone maker's mass storage mode or the old android_usb interface; the list shows only the methods the device check found on your phone.",
+      "uses": [
+        "You just want the drive to work: leave Method on Automatic.",
+        "Automatic found a method that works on your phone and you want the same one every time: choose it and tap Save.",
+        "A computer does not see the drive with one method: switch back to Automatic or try another method in the list."
+      ]
+    },
+    "vd-restore-usb": {
+      "name": "Restore USB now",
+      "text": "If the last connection did not end cleanly, for example the session did not finish or the helper stopped answering while the drive was connected, a card says USB needs to be restored and gives the reason. Restore USB now puts the phone's USB back to its normal state and says when USB is back to normal.",
+      "uses": [
+        "The last session did not finish: open the app and tap Restore USB now before you connect again.",
+        "After a cut connection the phone does not show up for file transfer on the computer: restore USB so it works as before.",
+        "A USB app says USB was not restored after the last connection: open Virtual Drive and restore it."
+      ]
+    },
+    "vd-device-check": {
+      "name": "Device check",
+      "text": "Device check looks at the phone and shows root access, SELinux mode, the USB controller and its state, whether the phone has a ConfigFS gadget, kernel mass storage, kernel FunctionFS and the legacy android_usb interface, and Android's USB mode. Below that it lists the methods available on this phone and warns when USB is not in its normal state. Check again runs it once more, and Last attempt shows the details of the last connection try.",
+      "uses": [
+        "You want to know whether your phone can act as a USB drive before you prepare one: open Device check.",
+        "A computer did not see the drive: read Last attempt to see what happened.",
+        "You changed your root setup: tap Check again to see the methods available now."
+      ]
+    },
+    "vd-send-report": {
+      "name": "Send report",
+      "text": "Send report, on the Device check screen, shares a plain text report through Android's share sheet. It holds the app version, the phone maker and model, the Android version, the kernel version, the connection state and the raw device check result. Nothing is sent unless you share it.",
+      "uses": [
+        "The drive does not work on your phone: send the report to support by email.",
+        "You want to keep a record of what your phone supports: share the report to a notes app.",
+        "Someone is helping you in a forum: paste the report text there."
+      ]
+    },
+    "vd-reset-usb": {
+      "name": "Reset USB",
+      "text": "Reset USB removes anything the app may have left in the phone's USB settings and asks Android to set USB up again. After you confirm, the phone disconnects from the computer for a moment, then the app says whether USB was reset and runs the device check again. A restart of the phone does the same.",
+      "uses": [
+        "After using the app, the phone no longer shows up on a computer for file transfer: tap Reset USB.",
+        "Device check says USB is not in its normal state: reset it before you connect again.",
+        "You cannot restart the phone right now but USB behaves oddly: reset USB instead."
+      ]
+    },
+    "chaome-open-theme": {
+      "name": "Pick a theme",
+      "text": "The start screen lists the themes already installed on the phone. Pick one, or tap Browse to open a .mtz theme file, then tap Start to load it into the editor. A .mtz file can also be opened from another app with Open with. On Android 11 and newer, the list of installed themes is read through the Shizuku app.",
+      "uses": [
+        "You downloaded a theme you almost like: open its .mtz file and change only the parts you do not like.",
+        "The theme on your phone is fine but the font is not: pick it from the list and give it another font.",
+        "A friend sent you a theme file in a chat app: open it with Open with and start editing it."
+      ],
+      "free": true
+    },
+    "chaome-templates": {
+      "name": "Start from a template",
+      "text": "Creates a Light starter or a Dark starter theme for the system version chosen in Settings and keeps it in the theme library. Tap Start to edit it like any other theme. You get a clean base to build your own theme on instead of changing someone else's.",
+      "uses": [
+        "You want a theme that is all your own: start from the Light starter and add your wallpaper, icons and colours.",
+        "You use your phone mostly at night: start from the Dark starter and build a dark theme from it.",
+        "You make a theme for a friend's phone on another system version: choose that version in Settings, then create the starter for it."
+      ],
+      "free": true
+    },
+    "chaome-library": {
+      "name": "Theme library",
+      "text": "Keeps every theme you build or add, single parts you saved and your saved projects, and shows how many items there are and how much space they use. Search it, add a theme file or a Themes app backup (.bak), save one part of the open theme, and open, compare, share or delete any entry. Back up the whole library to a zip file and restore it later.",
+      "uses": [
+        "You are moving to a new phone: back up the library to a zip file and restore it on the new phone.",
+        "You like the icons of one theme: save them as a part and reuse them in a later theme.",
+        "You have a backup made by the Themes app: add the .bak file and its themes appear in the library.",
+        "You keep several versions of your theme: find the one you want with search and open it in the editor again."
+      ],
+      "free": true
+    },
+    "chaome-compare": {
+      "name": "Compare with…",
+      "text": "Compares two themes in the library and shows how many items were added, removed and changed. It lists what is only in one of the two themes and the values of each part in both, so you see exactly what differs.",
+      "uses": [
+        "You edited a theme last month and forgot what you changed: compare your version with the original.",
+        "Two themes look almost the same: compare them to find which colours and files differ.",
+        "You converted a theme for another system version: compare it with the original to see the changes."
+      ],
+      "free": true
+    },
+    "chaome-combine": {
+      "name": "Combine with parts of other themes",
+      "text": "Builds a new theme from parts of several themes in the library: icons, lock screen, clock widgets, always-on display, status bar and notifications, Control Center, wallpapers, font, sounds, boot animation and single apps. Each part comes whole from the theme you choose for it, and any part can be left out. You name the new theme and it is saved in the library.",
+      "uses": [
+        "You like the icons of one theme and the lock screen of another: combine both into one theme.",
+        "You always want your favourite font and sounds: take them into every new theme you combine.",
+        "A theme has a boot animation you do not want: combine it without that part."
+      ]
+    },
+    "chaome-convert": {
+      "name": "Convert for another system version",
+      "text": "Makes a copy of a library theme for another MIUI or HyperOS version. The result lists what was changed, for example colours copied for dark mode or Control Center images moved to where the new system reads them, and what will not show on that version. Nothing is removed, and the original theme is unchanged.",
+      "uses": [
+        "You found a HyperOS theme you like but your phone runs MIUI 14: convert it for MIUI 14.",
+        "Your old MIUI 12 theme no longer looks right after a system update: convert it for HyperOS.",
+        "You make themes for several phones: keep one original and convert a copy for each system version."
+      ]
+    },
+    "chaome-wallpaper": {
+      "name": "Wallpaper",
+      "text": "Sets the home-screen wallpaper of the theme. Pick a picture and crop it to a portrait frame; the wallpaper is built into the exported theme.",
+      "uses": [
+        "You want a photo of your family on the home screen: crop it and make it the theme's wallpaper.",
+        "A downloaded theme has a wallpaper you do not like: replace it and keep the rest of the theme.",
+        "You want the whole theme to match a picture: set it as wallpaper, then take the colours from it in Theme Palette."
+      ],
+      "free": true
+    },
+    "chaome-lock-screen": {
+      "name": "Lock Screen",
+      "text": "Sets the theme's lock-screen wallpaper and opens More lock screen. There you set the theme's lock screen options, replace the images the lock screen draws, recolour and replace the images of the 4 × 2 and 4 × 3 clock widgets, and change the colours of the unlock pattern line, lock-screen notifications and clock. You can also make a new clock widget (layout, time and date colours, card, date style, bold time) or build a new lock screen with a clock style and font, colours and modules such as weather, steps, battery ring, music card and notifications.",
+      "uses": [
+        "You want a different picture on the lock screen than on the home screen: set its own lock-screen wallpaper.",
+        "The theme's clock widget clashes with your wallpaper: recolour it or make a new clock widget in your colours.",
+        "You prefer a simple lock screen: build a new one with a large clock, your colours and only the modules you use.",
+        "The unlock pattern line is hard to see on your wallpaper: give it a brighter colour."
+      ]
+    },
+    "chaome-aod-power-menu": {
+      "name": "Always-on display and power menu",
+      "text": "Edits the theme's always-on display and power menu. For the always-on display, choose which lines (battery, notification icons, lunar calendar) can be switched in the Themes app and how each starts, replace its images, check it against the always-on display rules, or make a new one with your own layout, time size, date style and colours. For the power menu, change its texts in each language the theme carries and replace its images.",
+      "uses": [
+        "The theme's always-on display is too busy: make a new one with only the time, date and battery.",
+        "You want other words on the power menu: change its texts in each language the theme carries.",
+        "You drew your own art for the always-on display: replace the theme's images with it."
+      ]
+    },
+    "chaome-icons": {
+      "name": "Apps Icons",
+      "text": "Changes the app icons of the theme. Import a whole icon pack from an installed icon-pack app, a ZIP file or a folder of images named by package and cut its icons to a shape, or pick an icon for one app from the gallery or an icon pack. Further screens edit the icon mask and its layers, dynamic calendar and clock icons (also drawn in your own colours), how icons of other apps are resized and recoloured, effects for all icons (shape, recolour, two colours, grain, bevelled edge, glass, glow, drop shadow) and two-colour icons. Options remove the theme's old icons, give every other app a matching icon and bounce the icons when you go home.",
+      "uses": [
+        "You use an icon pack in your launcher: import it into the theme so the Themes app applies it too.",
+        "One app has no icon you like: pick a picture from your gallery and use it as that app's icon.",
+        "Some apps keep their own icons and break the look: give every other app a matching icon.",
+        "You want all icons round: set the shape for icon-pack icons or cut every icon to a circle with the effects."
+      ],
+      "free": true
+    },
+    "chaome-launcher": {
+      "name": "Launcher",
+      "text": "Edits the home screen around the icons: the folder, search bar and recents menu backgrounds, launcher colours (search bar, recents menu, memory text) and Grid &amp; Layout (home-screen columns and rows, icon label size, dock height). More launcher colours sets folder, search field, recents, widget and label-shadow colours. Launcher art replaces pictures such as the back-gesture arrow, dock, page dots, unread badge, recents task icons and the long-press menu, and Clear-button animation sets the Recents clear button's animation.",
+      "uses": [
+        "You want more apps on one page: set five columns and more rows in Grid &amp; Layout.",
+        "The search bar is bright white in your dark theme: give it a dark background and outline.",
+        "You want custom page dots and a dock background: replace them in Launcher art."
+      ],
+      "free": true
+    },
+    "chaome-theme-palette": {
+      "name": "Theme Palette",
+      "text": "Five colours repaint the whole theme at once: Accent, Panels and cards, Buttons and chips, Text and icons, and Secondary text. Pick each colour yourself or take them from the theme's wallpaper with Colours from wallpaper. A colour you leave alone keeps the theme's own.",
+      "uses": [
+        "You want the theme in your favourite colour: change the Accent and the whole system follows.",
+        "You set a new wallpaper: take the colours from it so panels and buttons match.",
+        "A theme's text is hard to read: set a stronger Text and icons colour."
+      ],
+      "free": true
+    },
+    "chaome-status-bar": {
+      "name": "Status Bar",
+      "text": "Changes the battery, signal and Wi-Fi icons in the status bar, with a preview of the status bar. Choose from the built-in sets, or import your own signal or Wi-Fi pack from a ZIP file or a folder.",
+      "uses": [
+        "You want a different battery icon: pick one of the built-in battery styles.",
+        "A designer shared a status bar icon pack: import it from its ZIP file.",
+        "Your theme's Wi-Fi icon looks out of place: pick another built-in Wi-Fi set."
+      ],
+      "free": true
+    },
+    "chaome-notifications-panel": {
+      "name": "Notifications Panel",
+      "text": "Edits the notification panel in three parts. Notifications panel background sets the picture behind the notifications, Shortcuts panel icons sets each shortcut's icon and its on and off colours (for all selected icons at once or one by one), and Edit Colours sets the panel's text colours.",
+      "uses": [
+        "You want your own picture behind the notifications: set it as the panel background.",
+        "The shortcut toggles do not match your theme: give the on and off states your colours.",
+        "Notification text is hard to read on the background: change the text colours."
+      ],
+      "free": true
+    },
+    "chaome-system-colours": {
+      "name": "System Colours",
+      "text": "Sets single colours of the status bar and notifications (title, text, notification time and app name, pop-up notification background), of Quick Settings (tile label, panel background, page dots, data usage text) and of the brightness slider (track and fill). Only the colours you pick are changed.",
+      "uses": [
+        "Notification times are too faint: give them a stronger colour.",
+        "You want the brightness slider in your accent colour: set its fill.",
+        "Pop-up notifications blend into apps: give them a background colour of their own."
+      ],
+      "free": true
+    },
+    "chaome-volume-dialog": {
+      "name": "Volume Dialog",
+      "text": "Sets the colours of the volume dialog: dialog background, collapsed background and expanded panel, slider fill and disabled slider, selected button, and icon tints for light and dark. Only the colours you pick are changed.",
+      "uses": [
+        "The volume slider is still blue in your green theme: set the slider fill to your colour.",
+        "The volume panel is too bright at night: give it a dark background.",
+        "Icons on the volume panel are hard to see: set the light and dark icon tints."
+      ],
+      "free": true
+    },
+    "chaome-navigation-bar": {
+      "name": "Navigation Bar",
+      "text": "Replaces the Back, Home and Recents button icons of the three-button navigation, each for light and for dark backgrounds. For gesture navigation it sets the gesture handle's colours (over dark and over light content) and the roundness of its corners.",
+      "uses": [
+        "You use the three navigation buttons: give them icons that fit your theme.",
+        "The gesture handle is hard to see on your wallpaper: change its colours.",
+        "You want a rounder gesture handle: raise its corner radius."
+      ],
+      "free": true
+    },
+    "chaome-fingerprint": {
+      "name": "Fingerprint",
+      "text": "Changes the icon shown over an in-screen fingerprint sensor and the animation when a finger touches it. Pick a picture or a GIF and an effect: Original, Pulse, Spin, Glow, Ripple, Heartbeat, Bounce, Shimmer, Flip, Orbit or No animation.",
+      "uses": [
+        "You want your own symbol over the fingerprint sensor: pick a picture as the fingerprint icon.",
+        "You like a GIF: use it as the unlock animation.",
+        "You want a calm lock screen: keep the icon and choose No animation."
+      ],
+      "free": true
+    },
+    "chaome-hide-elements": {
+      "name": "Hide Elements",
+      "text": "Switches off parts of the system UI: the notification panel background, the brightness slider end icons, the Wi-Fi and mobile data activity arrows and the HD (VoLTE) badge. Unchecking one restores it.",
+      "uses": [
+        "The HD badge clutters your status bar: hide it.",
+        "You want a clean status bar: hide the Wi-Fi and mobile data activity arrows.",
+        "You want to see your wallpaper behind the notifications: hide the notification panel background."
+      ],
+      "free": true
+    },
+    "chaome-more-system-ui": {
+      "name": "More System UI",
+      "text": "Lists further system screens with their sizes, colours and images: status bar clock (text size, spacing, 24-hour and 12-hour time patterns, date pattern), notification cards, focus notifications, island size, Control Center shape, Control Center sliders and media, volume panel, quick settings labels, corner radius, status bar text and clock colours, status bar indicator icons, privacy indicator icons, wireless charging colours, power menu and screenshot buttons. Each screen lists the rows the chosen system version offers, and a row you do not set keeps the theme's own value.",
+      "uses": [
+        "You want the date next to the time in the status bar: add it to the clock's time pattern.",
+        "Quick settings tiles have long names: rename their labels.",
+        "You want more tiles in each row of the Control Center: set its tile columns.",
+        "You want your own camera and microphone indicators: replace the privacy indicator icons."
+      ],
+      "free": true
+    },
+    "chaome-recent-background": {
+      "name": "Recent Background",
+      "text": "Sets the background picture behind the recent apps screen of the theme. The screen shows the theme's own picture first; pick a new picture and crop it to replace it.",
+      "uses": [
+        "You want a picture behind your recent apps: pick it as the recents background.",
+        "The recents background of a theme does not match its wallpaper: replace it.",
+        "You want a plain dark background when switching apps: pick a dark picture."
+      ],
+      "free": true
+    },
+    "chaome-incall-background": {
+      "name": "Incall Background",
+      "text": "Sets the background picture of the in-call screen of the theme. The screen shows the theme's own picture first; pick a new picture and crop it to replace it.",
+      "uses": [
+        "You want a calm picture while you are on a call: set it as the in-call background.",
+        "The theme's call screen is too bright: replace it with a dark picture.",
+        "You want the call screen to match your wallpaper: use the same picture."
+      ],
+      "free": true
+    },
+    "chaome-fonts": {
+      "name": "Fonts",
+      "text": "Changes the theme's font. Choose a built-in font or your own .ttf or .otf font, or a .zip that holds one, and see a sample of it; you can also give each style (italic, bold, bold italic, extra bold, heavy and their italics) its own font file. Save this font as a theme of its own makes a small theme that holds only the font and its preview.",
+      "uses": [
+        "You downloaded a font you like: choose the .ttf file and it becomes your phone's default font.",
+        "Your phone shows Arabic, Hindi or another script: choose a custom font that contains it.",
+        "You want to change only the font, not the theme: save it as a font-only theme and apply that."
+      ],
+      "free": true
+    },
+    "chaome-sounds": {
+      "name": "Sounds",
+      "text": "Adds sounds and a boot animation to the theme. Ringtones sets the ringtone, notification sound and alarm from MP3 files, with a slider to keep only part of each sound; System sounds sets the charger connected and charger disconnected sounds from OGG files. Boot animation makes the start-up animation from pictures, a GIF, a video or a ready bootanimation.zip, with its speed, repeat options and an optional MP3 boot sound.",
+      "uses": [
+        "You want your favourite song as the ringtone: choose the MP3 and keep only the chorus.",
+        "You want a short sound when the charger is plugged in: set your own OGG sound.",
+        "You made a short video clip: turn it into the animation your phone shows while it starts."
+      ],
+      "free": true
+    },
+    "chaome-apps": {
+      "name": "Apps",
+      "text": "Opens a list of apps you can theme one by one. It covers Contacts and the dialer (call button, dialpad buttons and background, contacts background, missed-call and other text colours), the Settings background, the Messaging background, and the colours of the Security app, the Notification settings app and the Themes app.",
+      "uses": [
+        "You want your own picture behind the dialpad: set it as the dialpad background.",
+        "Missed calls should stand out: give their text a strong colour.",
+        "You want Settings and Messaging to match your wallpaper: set their backgrounds."
+      ],
+      "free": true
+    },
+    "chaome-description": {
+      "name": "Description",
+      "text": "Sets the theme's title, author, designer and version, the description language and a title for each language. Theme engine version keeps the theme's own, is decided at export, or is picked by you. From here you also type the lock screen's settings text in other languages.",
+      "uses": [
+        "You built a theme to share: put your name as author and give it a clear title.",
+        "You release a new version of your theme: raise the version number.",
+        "Your theme is used in several countries: give it a title in each language."
+      ],
+      "free": true
+    },
+    "chaome-preview": {
+      "name": "Preview",
+      "text": "Sets the preview images the Themes app shows for the theme: cover, icons, lock screen, launcher, contacts and messaging. Pick a picture for each preview you want to change, or make them from mock-ups in the Whole-theme preview.",
+      "uses": [
+        "Your theme shows the old previews in the Themes app: replace them with screenshots of your version.",
+        "You want a nice cover in My themes: set your own cover picture.",
+        "You share the theme: show what its lock screen and icons look like in the previews."
+      ],
+      "free": true
+    },
+    "chaome-presets-reset": {
+      "name": "Presets &amp; Reset",
+      "text": "Presets save the current choices under a name and apply them to another theme; a preset can also be deleted. Reset Edits undoes the screens you pick, and only edited screens can be selected.",
+      "uses": [
+        "You built a look you like: save it as a preset and apply it to the next theme you edit.",
+        "Your icon changes went wrong: reset only the icons and keep your other edits.",
+        "You want to try a new style: apply a preset, and reset the screens you do not like."
+      ],
+      "free": true
+    },
+    "chaome-nine-patch": {
+      "name": "Nine-patch editor",
+      "text": "Opens a PNG image and lets you set where it stretches across and down and where its content sits, with a preview drawn wider and taller. It checks that the result is a valid nine-patch and saves it as a file.",
+      "uses": [
+        "You drew a background for notification cards: make it a nine-patch so it stretches without blurring its corners.",
+        "A theme image looks stretched on your phone: set its stretch areas again.",
+        "The advanced editors ask for a compiled nine-patch to replace one: make it here first."
+      ],
+      "free": true
+    },
+    "chaome-theme-check": {
+      "name": "Theme check",
+      "text": "Opens a .mtz file and checks it against the official theme rules: description and name, file sizes, wallpapers, icon size and count, folder and dynamic icons, nine-patch images, XML files, the lock-screen clock and more. Each finding is listed as Error, Warning or Store rule, with the screen that fixes it. It is also offered after a theme is saved.",
+      "uses": [
+        "The Themes app refuses your theme: run Theme check to see which rule it does not meet.",
+        "You want to publish a theme: check it against the store rules before you upload it.",
+        "A downloaded theme shows broken pictures: check it to find damaged nine-patch images or XML files."
+      ],
+      "free": true
+    },
+    "chaome-advanced-editors": {
+      "name": "Advanced editors",
+      "text": "Gives direct access to the theme's files and values. Theme files lists every part and file: rename, replace, add, delete or save a copy, and fix names the system cannot read. The XML editor edits XML files with a check that they are well-formed and saves them in their own encoding; further screens edit theme values keys and the resource catalogue.",
+      "uses": [
+        "A theme has one wrong colour no screen offers: change its key in Theme values keys.",
+        "A file in the theme has a broken name: fix it with Fix name.",
+        "You want to adjust a layout file by hand: edit it in the XML editor and see if it is well-formed."
+      ]
+    },
+    "chaome-maml": {
+      "name": "MAML code",
+      "text": "Lists the theme's parts written in MAML and opens one in a code editor. The preview draws the code as you type and lists the elements drawn, those not drawn and images not found. Saved code goes into the theme when it is exported.",
+      "uses": [
+        "You want to move the clock on a theme's lock screen: change its position in the MAML code and watch the preview.",
+        "A lock screen shows an empty box: see in the preview which image is not found.",
+        "You are learning to write MAML: edit a working theme and see each change drawn at once."
+      ]
+    },
+    "chaome-whole-theme-preview": {
+      "name": "Before / after",
+      "text": "Opens the Whole-theme preview: mock-ups of the lock screen, home screen, status bar and Control Center made from the theme's own wallpapers, icons and colours, as loaded and with your edits. The mock-ups can become the theme's store previews (cover, home screen and icons) or be shared as a picture of the theme. The same bar in the editor has Undo and Redo.",
+      "uses": [
+        "You changed many screens: compare the theme as loaded with your edited version before you export.",
+        "Your theme has no good previews: turn the mock-ups into its store previews.",
+        "You want to show friends your theme: share a picture of it."
+      ],
+      "free": true
+    },
+    "chaome-export": {
+      "name": "Export Theme",
+      "text": "Builds the .mtz theme file. In this theme lists the screens you edited; choose the file name and save it to MIUI/theme or a folder you pick. Then the app offers to install the theme in the Themes app (directly on Android 10 and older, with Shizuku or root on Android 11 and newer), to open Themes, and to set the wallpaper the normal Android way so it stays if the theme is reset.",
+      "uses": [
+        "Your theme is done: export it and install it in the Themes app in one go.",
+        "You want to send the theme to a friend: save the .mtz file to a folder you can share from.",
+        "You want the wallpaper to stay even if the theme goes back to default: tap Set Wallpaper after installing."
+      ],
+      "free": true
+    },
+    "chaome-settings": {
+      "name": "Settings",
+      "text": "Phone system version sets the MIUI or HyperOS version themes are built for, from MIUI 9.4 or earlier to HyperOS 3. Other settings choose the output folder, whether the status bar and Control Center come from the theme or are the system's own, the app's language and theme (follow system, light or dark), and clear the temporary files.",
+      "uses": [
+        "You build a theme for an older phone: set its system version before you start.",
+        "You want to keep your phone's own Control Center with any theme: choose System's own.",
+        "The app uses a lot of storage: clear the temporary files; your project and chosen files are kept."
+      ],
+      "free": true
+    },
+    "chaome-reset-alert": {
+      "name": "Tell me when Xiaomi resets my theme",
+      "text": "When on, the app checks every few hours whether the applied theme went back to the default theme and tells you with a notification; tap it to re-apply the theme. The start screen also shows a card with Re-apply. The checks use Shizuku or root where the phone needs them, and nothing leaves your phone.",
+      "uses": [
+        "You do not notice when your theme is reset: get a notification as soon as it happens.",
+        "Your theme was reset while you were away: tap Re-apply on the start screen card.",
+        "You want to know how long your theme stays applied: the card says after how long it was reset."
+      ],
+      "free": true
+    },
+    "tumtum-play": {
+      "name": "Play",
+      "text": "The main button on the home screen. It reads Play in a new game and Continue with the level number afterwards, and takes you straight back to the level you were on. Above it, a summary shows your coins, your stars and how many chapters you have reached.",
+      "uses": [
+        "You have a few minutes on the bus: tap Continue and you are back on your level at once.",
+        "You open the game for the first time: tap Play and the first levels teach you the rule.",
+        "You want to see how far you got: the home screen shows your coins, stars and chapters."
+      ],
+      "free": true
+    },
+    "tumtum-chapters": {
+      "name": "Chapters",
+      "text": "Shows all 110 chapters with each chapter's name, its element and the stars you have earned in it; chapters you have not reached yet show a padlock. Open a chapter to see its 10 levels with their stars, and tap any open level to play it.",
+      "uses": [
+        "You want three stars everywhere: find the levels with fewer stars and play them again.",
+        "You liked one chapter's element: open that chapter and replay its levels.",
+        "You want to see what comes next: scroll the chapter list to the next padlock."
+      ],
+      "free": true
+    },
+    "tumtum-board": {
+      "name": "Game board",
+      "text": "Swipe on the board and every character moves at the same time, each one sliding until it hits a wall, another character or its own door; bring them all home. Some characters move their own way, for example opposite to the swipe or sideways, and boards add elements such as pits, spikes, crates, springs, belts, portals, keys and one-way tiles. Each level has a move limit, and you earn 1 to 3 stars by how close you come to the shortest solution.",
+      "uses": [
+        "You like puzzles you can play one-handed: one swipe at a time, with no timer and no lives.",
+        "You want a short challenge: each level is a small board you can solve in a few moves.",
+        "You want to master a level: solve it again in fewer moves to raise its stars."
+      ],
+      "free": true
+    },
+    "tumtum-undo": {
+      "name": "Undo",
+      "text": "Takes back your last swipe and puts every character where it was before it. It is the only way to bring back a character that fell into a pit or onto spikes, and it is also offered on the One fell! screen as Undo a move.",
+      "uses": [
+        "A character fell into a pit: undo the swipe and try another direction.",
+        "You swiped the wrong way by accident: undo it without losing the rest of your moves.",
+        "You want to test an idea: try a swipe, look at the board, and undo it if it does not help."
+      ],
+      "free": true
+    },
+    "tumtum-restart": {
+      "name": "Restart",
+      "text": "Puts the level back to its start, with the move count at zero. The same restart is offered as Start over when a character falls or when you run out of moves.",
+      "uses": [
+        "Your moves went in circles: restart and plan the order of your swipes from the beginning.",
+        "You ran out of moves: start over with the full move limit.",
+        "You solved the level but want more stars: restart and solve it in fewer moves."
+      ],
+      "free": true
+    },
+    "tumtum-hint": {
+      "name": "Hint",
+      "text": "Shows which way to swipe next, worked out from the board as it is now and the moves you have left. A hint costs coins, which you earn by solving levels for the first time, from star streaks and from a chapter chest every fifth chapter.",
+      "uses": [
+        "You are stuck on a level: tap Hint to see the next swipe and continue on your own.",
+        "You undid a few moves and lost the thread: a hint starts from the board as it is now.",
+        "You want to check your plan: take a hint and compare it with the swipe you had in mind."
+      ]
+    },
+    "tumtum-learn": {
+      "name": "Learn",
+      "text": "Opens a small book that explains every element on the current board, one page per element. The button is on the level screen in the chapters where new elements are introduced, and each new element is also explained the first time you meet it.",
+      "uses": [
+        "A new object appears on the board and you do not know what it does: tap Learn to read about it.",
+        "You forgot how a character moves: open Learn and turn to its page.",
+        "You come back after a break: read the pages again before you continue."
+      ],
+      "free": true
+    },
+    "tumtum-sound": {
+      "name": "Sound &amp; vibration",
+      "text": "Three switches turn the game's audio and feel on or off: Sound (tones for swipes, bumps and wins), Music (a quiet loop behind the game) and Vibration (a short buzz with each event). Sound volume and Music volume sliders set how loud each one is.",
+      "uses": [
+        "You play in a quiet room: turn the sound off and keep the vibration.",
+        "You want only the music: turn the tones off and set the music volume.",
+        "You play while listening to a podcast: turn the music off and keep the swipe tones low."
+      ],
+      "free": true
+    },
+    "tumtum-language": {
+      "name": "Language",
+      "text": "Chooses the game's language from English, Arabic, German, Spanish, French, Hindi, Indonesian, Japanese, Portuguese, Russian and Chinese. System default follows your phone's language again.",
+      "uses": [
+        "Your phone is in English but you prefer to play in Spanish: choose Español.",
+        "You are learning Japanese: switch the game to Japanese for some practice.",
+        "You changed your mind: pick System default to follow the phone again."
+      ],
+      "free": true
+    },
+    "mixdocs-blank-pdf": {
+      "name": "New blank PDF",
+      "text": "Makes a new PDF of empty pages. Choose the page size, portrait or landscape, and how many pages, then write, sign or fill in on them like on any other PDF.",
+      "uses": [
+        "You need to sign a note by hand and send it as a PDF: make a blank page, write and sign on it, and share it.",
+        "You want a page to sketch or take notes on with a pen: start from a blank PDF and draw on it.",
+        "A form must be filled in on paper you do not have: make a blank page, add a text box and type the answers."
+      ]
+    },
+    "mixdocs-images-to-pdf": {
+      "name": "Images to PDF",
+      "text": "Turns photos and pictures into one PDF, one picture per page. Choose the page size or keep each page the size of its picture, and add white margins if you want. The PDF is saved as a new file.",
+      "uses": [
+        "You photographed a five-page contract with your phone: put the five photos into one five-page PDF and send that.",
+        "A school asks for homework as one file: turn the photos of each page into a single PDF.",
+        "You want photographed pages to print on A4 with a white border: choose A4 and add white margins."
+      ]
+    },
+    "mixdocs-batch-convert": {
+      "name": "Batch convert",
+      "text": "Converts many files at once to one target type: PDF, Word (DOCX), ODT, RTF, Excel (XLSX), ODS, CSV, PowerPoint (PPTX), ODP, text, PNG or JPEG. Only the targets the chosen files can become are offered, and each new file keeps the name of its source.",
+      "uses": [
+        "You have twenty Word letters to send as PDFs: convert all twenty to PDF in one go.",
+        "An office asks for OpenDocument files: turn a folder of Word documents into ODT files at once.",
+        "You need pictures of every page of several PDFs for a presentation: convert them all to PNG or JPEG."
+      ]
+    },
+    "mixdocs-text-to-pdf": {
+      "name": "Text to PDF",
+      "text": "Turns a TXT, Markdown or HTML file into a PDF, in any language. Choose the paper (A4, Letter, Legal or A5), the text size and the font.",
+      "uses": [
+        "You keep a shopping list or notes in a .txt file: make a neat PDF page anyone can open.",
+        "You wrote a page in Markdown: share it as a PDF with its headings and lists formatted.",
+        "A long text file is hard to read on paper: make a PDF with a larger text size and print it."
+      ]
+    },
+    "mixdocs-pdf-to-images": {
+      "name": "PDF to images",
+      "text": "Saves the pages of a PDF as JPEG or PNG pictures in Screen, Good or Print quality, or puts all pages one below the other in one long image.",
+      "uses": [
+        "You want to post page 3 of a flyer on social media: save that page as a PNG picture.",
+        "A chat app shows PDFs badly: send the pages as one long image that scrolls in the chat.",
+        "A print shop asks for pictures of each page: save the pages at Print quality."
+      ]
+    },
+    "mixdocs-pdf-to-text": {
+      "name": "PDF to text",
+      "text": "Takes all the text out of a PDF into a .txt file. Scanned pages can be read too, with text recognition on the phone; turned off, only the text already in the file is taken, which is faster.",
+      "uses": [
+        "You need the words of a long report in an e-mail: take the text out and paste it.",
+        "A scanned letter has no copyable text: turn on reading scanned pages and get its text as a .txt file.",
+        "You want to search or count words in a PDF with another program: save its text as a plain file."
+      ]
+    },
+    "mixdocs-pdf-to-office": {
+      "name": "PDF to Word, Excel or PowerPoint",
+      "text": "Turns a PDF, even a scanned one, into a Word document you can edit, an Excel workbook of its tables, or PowerPoint slides. For Word you choose to keep every line and picture where it was on the page, or paragraphs, headings and tables that reflow, and you can also get a check PDF with the Word pages laid over the original. You can convert all pages or only some.",
+      "uses": [
+        "You only have a contract as a PDF and must change a clause: convert it to Word and edit it.",
+        "A scanned letter must be answered with changes: its text is recognised and comes out as an editable Word file.",
+        "You need the tables of a PDF report to work with the numbers: convert it to an Excel workbook.",
+        "You want to present a PDF handout: turn its pages into PowerPoint slides."
+      ]
+    },
+    "mixdocs-pdf-to-epub": {
+      "name": "PDF to e-book (EPUB)",
+      "text": "Turns a PDF into an e-book (EPUB) whose text fits any screen, with chapters, pictures and tables. Scanned pages are read too. The book is cut into chapters at the main headings, and you can convert all pages or only some.",
+      "uses": [
+        "A book PDF is too small to read on your phone: make an EPUB whose text fits the screen.",
+        "You want to read a long report in an e-book reader: convert it with one chapter per main heading.",
+        "Only some chapters matter to you: convert just those pages into an e-book."
+      ]
+    },
+    "mixdocs-make-ebook": {
+      "name": "Make an e-book",
+      "text": "Turns a Word document or a Markdown text into an e-book (EPUB), with a chapter at each main heading (Heading 1 in Word, # in Markdown), and with its tables and pictures.",
+      "uses": [
+        "You wrote a novel in Word: publish it as an e-book with one chapter per heading.",
+        "Your course notes are in Markdown: make an EPUB to read them on an e-reader.",
+        "You want to give a family history to relatives as an e-book: turn the Word file into an EPUB they can read on any phone."
+      ]
+    },
+    "mixdocs-pdf-tables": {
+      "name": "PDF tables to Excel",
+      "text": "Finds the tables in a PDF, even scanned ones, and saves them as an Excel workbook with one sheet per table, or as CSV files. Numbers become real numbers shown as written. You can read all pages or only some.",
+      "uses": [
+        "Your bank statement is a PDF: get its table into an Excel sheet and add up the amounts.",
+        "A product catalogue arrives as a scanned PDF: pull its tables out as CSV files for another program.",
+        "You need one table from a long report: read only its page and get it as a sheet."
+      ]
+    },
+    "mixdocs-extract-images": {
+      "name": "Extract images",
+      "text": "Saves the photos and pictures inside a PDF at full quality: JPEG pictures are saved as they are stored, others as PNG, and a picture used on many pages is saved once. Small icons, bullets and lines can be skipped.",
+      "uses": [
+        "You want the original product photos from a catalogue PDF: save them all at full quality.",
+        "A PDF of a presentation holds a chart you need: extract its pictures and use the chart.",
+        "You only want real photos, not logos and bullets: keep the option that skips small pictures."
+      ]
+    },
+    "mixdocs-remove-background": {
+      "name": "Remove a picture's background",
+      "text": "Makes the background of a picture transparent so the person or thing fits into any document, and saves a PNG. Choose how it is cut out, and what goes behind the subject: nothing, white, a blurred photo, a color or a picture of your own; Touch up fixes the cut-out by hand. For a photo of a document, note or receipt, it keeps the writing and puts it on clean white paper.",
+      "uses": [
+        "You need a product photo for a flyer without the table behind it: cut out the product and save a PNG.",
+        "A passport-style photo needs a plain background: put the person on white.",
+        "You photographed a handwritten note with shadows on it: keep the writing on clean white paper."
+      ]
+    },
+    "mixdocs-image-to-text": {
+      "name": "Image to text",
+      "text": "Recognises the text in photos and scans on the phone and saves it as a .txt file. The language is found by itself, or you choose it.",
+      "uses": [
+        "You want the address on a business card without typing it: read the photo and copy the text.",
+        "A printed page needs to be quoted: photograph it and get its words as text.",
+        "You scanned several pages as pictures: read them all into one text file."
+      ]
+    },
+    "mixdocs-make-searchable": {
+      "name": "Make PDF searchable",
+      "text": "Adds selectable, searchable text to scanned pages, recognised on the phone, while the pages look the same. The language is found by itself, or you choose it.",
+      "uses": [
+        "You need to find a name in a 50-page scanned file: make it searchable, then search it.",
+        "You want to copy a paragraph from a scanned contract: add the text layer and select it.",
+        "A scanned manual should let you copy its instructions: make it searchable and copy the steps."
+      ]
+    },
+    "mixdocs-read-codes": {
+      "name": "Read barcodes and QR codes",
+      "text": "Finds every barcode and QR code in a PDF or a picture and shows what each one says; every page of a PDF is read. The text of each code can be copied or shared.",
+      "uses": [
+        "A ticket PDF has a QR code with a link: read it and copy the link.",
+        "You photographed a product barcode: read the number it holds.",
+        "A delivery document carries codes on several pages: read them all at once and copy the list."
+      ]
+    },
+    "mixdocs-receipts-to-list": {
+      "name": "Receipts to a list",
+      "text": "Reads the date, shop and total of each receipt photo or PDF and lists them in a spreadsheet and a CSV file, one row per receipt.",
+      "uses": [
+        "You have twenty receipt photos from a work trip: turn them into one spreadsheet for your expense report.",
+        "At tax time you need a list of what you spent: read a folder of receipts into a CSV file.",
+        "You share costs with a flatmate: list each receipt's shop, date and total and add them up."
+      ]
+    },
+    "mixdocs-fill-from-table": {
+      "name": "Fill from a table",
+      "text": "Makes one document per row of a table: certificates, letters, labels. Add a Word document whose fields are named after the columns, and an Excel or CSV table whose first row names the columns; each field takes the value of its column. Letters made with Word's mailings fields work too. Save a Word file or a PDF per row, or all in one Word file or one PDF.",
+      "uses": [
+        "You run a course and need a certificate for every name on the list: fill one template from the table.",
+        "You send the same letter to every customer with their own name and address: make all the letters at once.",
+        "You need address labels: fill the template from your contact table and print the single PDF."
+      ]
+    },
+    "mixdocs-flashcards": {
+      "name": "Flashcards",
+      "text": "Turns the highlights and notes in a PDF into study cards. The cards are kept in the app to study with 'Again' and 'Got it', where a card you know comes back later and one you miss comes back soon, and they are also saved as a card file that flashcard apps can import.",
+      "uses": [
+        "You highlighted the key terms in a textbook PDF: turn them into cards and study them before the exam.",
+        "You wrote notes in the margins of lecture slides: make cards from them and test yourself.",
+        "You study with a flashcard app on your computer: import the saved card file there."
+      ]
+    },
+    "mixdocs-office-compress": {
+      "name": "Compress Office file",
+      "text": "Makes Word, Excel, PowerPoint and OpenDocument files smaller by storing their pictures smaller. Choose a balanced level, where pictures stay sharp on screen and in print, or a stronger one for e-mail and chat. A new file is saved only when it really is smaller.",
+      "uses": [
+        "A PowerPoint full of photos is too big to e-mail: compress it until it fits.",
+        "A Word report with many screenshots fills your storage: make a smaller copy.",
+        "You send a document in a chat app: use the stronger level for the smallest file."
+      ]
+    },
+    "mixdocs-office-merge": {
+      "name": "Merge Office files",
+      "text": "Joins several Word documents, Excel workbooks or PowerPoint presentations (all of one kind) into one file.",
+      "uses": [
+        "Three people wrote chapters of a report in separate Word files: join them into one document.",
+        "Monthly sales are in one workbook per month: merge them into one workbook.",
+        "Several speakers made their own slides: put all the presentations into one deck."
+      ]
+    },
+    "mixdocs-split-workbook": {
+      "name": "Split workbook",
+      "text": "Makes one Excel file for each sheet of a workbook, named after its sheet.",
+      "uses": [
+        "Each department has its own sheet in one workbook: send each department only its own file.",
+        "A workbook is too big to open on a small phone: split it and open the sheet you need.",
+        "You want to archive each month's sheet on its own: split the year's workbook."
+      ]
+    },
+    "mixdocs-merge-pdf": {
+      "name": "Merge PDFs",
+      "text": "Combines several PDFs into one in the order you choose. Choose the bookmarks (one per file with or without each file's own bookmarks, or none) and whether pages keep their size or all match the first page.",
+      "uses": [
+        "An application needs one file: put the form, your CV and your certificates in one PDF.",
+        "You scanned the front and back of a document as two files: join them.",
+        "You want a combined PDF that is easy to move around in: add one bookmark per original file."
+      ]
+    },
+    "mixdocs-split-pdf": {
+      "name": "Split PDF",
+      "text": "Cuts a PDF into several files or keeps only the pages you list. Split every page into its own file, by page ranges, at blank pages, at bookmarks, where a text appears, by file size, or at printed separator sheets between documents.",
+      "uses": [
+        "You must send only pages 4 to 6 of a contract: keep just those pages as their own file.",
+        "You scanned a whole stack of letters at once with blank sheets between them: split at the blank pages.",
+        "A file is too large for an upload form: split it into parts of a chosen size.",
+        "A long PDF holds many invoices: start a new file at every page that contains the word 'Invoice'."
+      ]
+    },
+    "mixdocs-rotate-pages": {
+      "name": "Rotate pages",
+      "text": "Turns all pages or only some, to the right, to the left or by 180 degrees.",
+      "uses": [
+        "A landscape table page shows sideways: turn it the right way.",
+        "A scan came out upside down: turn every page by 180 degrees.",
+        "Only a few pages are sideways: turn just those pages."
+      ]
+    },
+    "mixdocs-organize-pages": {
+      "name": "Organize pages",
+      "text": "Shows the pages as thumbnails so you can reorder, delete, duplicate, rotate or crop them, insert blank pages or keep only the selected ones. Move the selected pages earlier or later, then save a new PDF.",
+      "uses": [
+        "The last page of a scan should be the cover: move it to the front.",
+        "A PDF has pages you do not want to share: delete them or keep only the ones you need.",
+        "You need a blank page for notes after the title: insert one.",
+        "A scanned page has dark edges: crop them off."
+      ]
+    },
+    "mixdocs-bookmarks": {
+      "name": "Bookmarks",
+      "text": "Adds, renames, reorders and nests bookmarks, or suggests them from the headings of the PDF, and sets the page each bookmark goes to.",
+      "uses": [
+        "A long manual has no bookmarks: make one per chapter from its headings.",
+        "The bookmarks of a report are in the wrong order: move them and make sub-bookmarks.",
+        "A bookmark opens the wrong page: change the page it goes to."
+      ]
+    },
+    "mixdocs-page-numbers": {
+      "name": "Page numbers &amp; headers",
+      "text": "Adds page numbers, headers, footers, Bates numbers or an exhibit sticker to the pages. Choose the corner or edge, the first number and the text size, type your own text with the page number, page count, file name, date or Hijri date, and choose the sticker's corner and color.",
+      "uses": [
+        "A report needs 'Page 3 of 12' at the bottom of every page: add page numbers with the total.",
+        "Documents for a court case need Bates numbers: add a prefix and a running number to every page.",
+        "An attachment to a filing needs an 'Exhibit A' sticker: add it in a corner of the first page.",
+        "Printed handouts should show the file name and date at the top: add a header."
+      ]
+    },
+    "mixdocs-watermark": {
+      "name": "Watermark",
+      "text": "Stamps text or a picture on the pages of a PDF, or puts text behind a Word document. Choose the text, the opacity, diagonal or straight, the width of a picture, and whether it goes behind the content.",
+      "uses": [
+        "A draft must not be mistaken for the final version: put 'DRAFT' across every page.",
+        "You send a confidential offer: mark every page 'CONFIDENTIAL'.",
+        "Your photos or designs are shared as a PDF: put your logo on each page."
+      ]
+    },
+    "mixdocs-remove-watermark": {
+      "name": "Remove watermark",
+      "text": "Takes off watermarks that were saved as watermarks in a PDF or a Word document, for example ones added by MixDocs or by Word, and saves a copy without them.",
+      "uses": [
+        "Your report is final: take the 'DRAFT' watermark off your own document.",
+        "You added a test watermark to a Word letter: remove it before sending.",
+        "A PDF you made earlier with a watermark must be printed clean: save a copy without it."
+      ]
+    },
+    "mixdocs-page-layout": {
+      "name": "Page layout",
+      "text": "Rearranges pages on paper: several pages per sheet (2, 4, 6, 9 or 16), a booklet to print double-sided, fold and staple, a new paper size such as A4 or Letter, or a poster that enlarges each page across several sheets to tape together. Options include the paper, right-to-left order and a thin border around each page.",
+      "uses": [
+        "You want to save paper when printing slides: put four pages on one sheet of A4.",
+        "You are making a small program for an event: print it as a folded booklet.",
+        "A US Letter PDF must be printed on A4: change the paper size.",
+        "You want a big map on the wall: print one page as a poster over several sheets."
+      ]
+    },
+    "mixdocs-grayscale": {
+      "name": "Convert to grayscale",
+      "text": "Makes the text, drawings and pictures of a PDF gray, for printing in black and white or saving color ink. The file usually gets smaller too.",
+      "uses": [
+        "Your printer has only black ink: turn a color report gray before printing.",
+        "You want to save color ink on a long handout: print a gray copy.",
+        "An office asks for black-and-white documents: convert the PDF before sending."
+      ]
+    },
+    "mixdocs-compress-pdf": {
+      "name": "Compress PDF",
+      "text": "Makes a PDF smaller, or makes it fit a size you type in MB. Choose a level (recommended, strong or maximum), and extras such as gray pictures or a black-and-white scan for the smallest file.",
+      "uses": [
+        "A 25 MB scan must go to an office that accepts 10 MB at most: type 10 MB as the size to fit.",
+        "An upload portal refuses large files: compress the PDF before uploading.",
+        "A scanned book of plain text takes up too much room on your phone: save it as a black-and-white scan."
+      ]
+    },
+    "mixdocs-edit-properties": {
+      "name": "Edit properties",
+      "text": "Changes the title, author, subject and keywords stored in a PDF. You can also remove the extra XMP details stored in the file.",
+      "uses": [
+        "A report shows a wrong title in readers and search: give it the right title before sending.",
+        "A file still names a former colleague as author: change the author.",
+        "You want a document to be found by keywords: add them."
+      ]
+    },
+    "mixdocs-attachments": {
+      "name": "Attachments",
+      "text": "Lists the files embedded in a PDF and saves them, and makes a copy of the PDF with a file added or removed.",
+      "uses": [
+        "An invoice PDF carries the spreadsheet behind it: save the attached spreadsheet.",
+        "You want to send a report together with its data file: put the file inside the PDF.",
+        "A PDF carries an old attachment you should not share: make a copy without it."
+      ]
+    },
+    "mixdocs-add-code": {
+      "name": "Add a barcode or QR code",
+      "text": "Puts a sharp barcode or QR code on the pages of a PDF copy and checks that it reads correctly. Type what the code says, choose the kind (QR code, Data Matrix, Code 128, EAN-13, Aztec, PDF417 and more), the pages (first, last or every page), the corner and the size.",
+      "uses": [
+        "A flyer should lead to your website: add a QR code with the address.",
+        "Each page of a delivery note needs a scannable number: add a Code 128 barcode on every page.",
+        "An event invitation should open a map: add a QR code with the map link on the last page."
+      ]
+    },
+    "mixdocs-class-split": {
+      "name": "Split a class stack",
+      "text": "Splits one scanned stack of tests or homework into one PDF per student, named after the name on their first page, plus a gradebook file listing them. For sheets without names, the stack is cut every few pages instead.",
+      "uses": [
+        "You scanned a whole class set of tests at once: get one PDF per student, each named after the student.",
+        "You return marked homework by e-mail: send each student only their own file.",
+        "Worksheets have no name line: cut the stack after the same number of pages for everyone."
+      ]
+    },
+    "mixdocs-office-redact": {
+      "name": "Redact Office file",
+      "text": "Removes names, numbers and other text from a Word, Excel or PowerPoint file for good. Type the words to remove or let it find e-mail addresses, phone numbers, card numbers and IBANs, and the copy is checked before it is saved.",
+      "uses": [
+        "You share a customer spreadsheet with a supplier: remove the customers' phone numbers and e-mails.",
+        "A Word report names people who must stay anonymous: remove their names everywhere.",
+        "A presentation shows bank details: remove the IBANs before sending it."
+      ]
+    },
+    "mixdocs-pdf-password": {
+      "name": "Protect with password",
+      "text": "Locks one or several PDFs with a password using AES-256 encryption, and lets you choose whether people may print, copy text or make changes. You can also leave the password empty so the PDF opens for everyone but keeps these permissions.",
+      "uses": [
+        "You e-mail a PDF with your bank details: lock it so only people with the password can open it.",
+        "You share a product sheet that must not be changed: allow printing but not editing.",
+        "You send several payslips at once: lock them all with the same password."
+      ]
+    },
+    "mixdocs-office-password": {
+      "name": "Protect Office file",
+      "text": "Adds a password to a Word, Excel or PowerPoint file (also OpenDocument) with strong encryption, so the file opens only with the password. Older .doc, .xls, .ppt and .rtf files are saved as .docx, .xlsx or .pptx.",
+      "uses": [
+        "A salary sheet should open only for HR: lock the workbook with a password.",
+        "You e-mail a presentation with figures that are not public yet: lock it and give the password only to the receivers.",
+        "You keep an old .doc with private notes: save it as a locked .docx."
+      ]
+    },
+    "mixdocs-sign-digitally": {
+      "name": "Sign digitally",
+      "text": "Adds a digital signature that shows who signed and that nothing changed after signing. Create a signature ID with your name or import a certificate file (.p12, .pfx), add a reason, and show the signature on the first or last page or keep it invisible. You can also add a trusted time from a time server.",
+      "uses": [
+        "You sign a contract with your certificate: the receiver can check it was you and that it was not changed.",
+        "You approve a document: sign it with a reason such as 'I approve this document'.",
+        "A signed file should also prove when it was signed: add a trusted time while you are online."
+      ]
+    },
+    "mixdocs-sign-several": {
+      "name": "Sign by several people",
+      "text": "Lets several people sign a PDF in turn on one phone. Tick the signers in signing order; each person uses their own signature ID, and a signing record page is added that lists who signed and in which order.",
+      "uses": [
+        "Two partners sign an agreement at the same table: both sign on one phone, one after the other.",
+        "A committee approves minutes at a meeting: each member signs in turn and the record page lists them.",
+        "A landlord and tenant sign a lease together: get one file with both digital signatures."
+      ]
+    },
+    "mixdocs-check-signatures": {
+      "name": "Check signatures",
+      "text": "Shows who signed a PDF, whether the document was changed after signing, whether the signer is verified by a known authority, and whether a trusted time confirms when it was signed.",
+      "uses": [
+        "You received a signed contract: see who signed it and whether it was changed afterwards.",
+        "A signed form came back filled in: see that the signature still covers the signed part.",
+        "You must know whether a signature ID was made by the signer themselves: check who issued it."
+      ]
+    },
+    "mixdocs-remove-password": {
+      "name": "Remove password",
+      "text": "Saves an unprotected copy of a PDF you can open with its password, so you do not have to type the password every time.",
+      "uses": [
+        "You open an old bank statement often: save a copy without its password.",
+        "A locked PDF must be merged with other files: remove its password first.",
+        "A protected PDF is going into your own archive: keep an open copy there."
+      ]
+    },
+    "mixdocs-redact": {
+      "name": "Redact",
+      "text": "Permanently removes names, numbers and e-mail addresses from a PDF: the text is deleted from the file, not covered, and the result is checked before it is saved. Type words or phrases, or let it find e-mail addresses, phone numbers, card numbers and IBANs, and tap Find to see what will be removed.",
+      "uses": [
+        "You share a document with ID numbers in it: remove them so they are gone, not only covered.",
+        "A court filing must hide a person's name: find every place it appears and remove it.",
+        "A customer list holds card numbers: let it find them all and remove them."
+      ]
+    },
+    "mixdocs-remove-hidden-data": {
+      "name": "Remove hidden data",
+      "text": "Saves a copy of a PDF without the things you choose: document properties, XMP details, scripts and actions, attachments, page thumbnails, the open action, comments, links and form fields.",
+      "uses": [
+        "You publish a PDF on a website: remove the author name, scripts and attachments first.",
+        "A PDF carries other files inside it: remove the attachments before sharing.",
+        "A shared draft still has reviewers' comments: leave the comments out of the copy."
+      ]
+    },
+    "mixdocs-xray": {
+      "name": "X-ray",
+      "text": "Shows what is hidden inside a PDF before you trust or send it: hidden text, scripts and when they run, layers and fonts. It only reports; nothing is changed.",
+      "uses": [
+        "A PDF from an unknown sender looks odd: see whether it holds scripts that run when it opens.",
+        "Before you send a document, see whether it still carries hidden text.",
+        "A file prints differently from how it shows: see its layers and fonts."
+      ]
+    },
+    "mixdocs-flatten": {
+      "name": "Flatten",
+      "text": "Makes form fields, comments and drawings part of the page, so they can no longer be changed.",
+      "uses": [
+        "You filled in a form and send it as final: flatten the fields so no one can change your answers.",
+        "Your highlights and notes should show in any viewer: make them part of the page.",
+        "A printer drops your form entries: flatten them and print again."
+      ]
+    },
+    "mixdocs-filing-check": {
+      "name": "Filing check",
+      "text": "Runs one checklist before a court portal or a client sees a PDF: whether the text can be searched, whether it opens without a password, whether it has scripts, hidden text, comments, attachments, author names or earlier versions inside, whether all fonts are embedded, whether every signature is intact and whether a long file has bookmarks. It shows how many checks passed and what needs a fix.",
+      "uses": [
+        "Before filing a brief with a court portal, see whether it passes the usual checks.",
+        "Before you send a contract to a client, see whether earlier versions or author names are still inside.",
+        "A portal refused your upload: see which check failed and fix it."
+      ]
+    },
+    "mixdocs-office-xray": {
+      "name": "Office X-ray",
+      "text": "Shows tracked changes, comments, hidden text and personal details in Word, Excel and PowerPoint files, and makes a clean copy before sending. For the copy you choose: accept tracked changes, remove comments, hidden text, author details, speaker notes, hidden slides or hidden sheets.",
+      "uses": [
+        "Before you send a Word file outside your team, find a comment or an old tracked change you forgot.",
+        "A presentation still has speaker notes you do not want the client to read: remove them in the copy.",
+        "A workbook has hidden sheets with internal figures: remove them before sharing."
+      ]
+    },
+    "mixdocs-links": {
+      "name": "Links",
+      "text": "Makes web and e-mail addresses written as plain text clickable, links the lines of a contents page to their pages, or removes all links.",
+      "uses": [
+        "Web addresses in a document cannot be tapped: make them clickable.",
+        "A long report has a contents page: make each line jump to its chapter.",
+        "Before sharing, remove tracking links and old addresses."
+      ]
+    },
+    "mixdocs-health-check": {
+      "name": "Health check",
+      "text": "Finds what makes a PDF hard to use or share, such as scripts, an old weak password method, a heavy file, hidden text, personal details, a missing title, earlier versions inside or missing bookmarks, and gives a score. Each finding has a Fix button that opens the tool that fixes it.",
+      "uses": [
+        "A PDF is slow and too big: find what makes it heavy and fix it in one tap.",
+        "A file will not upload to a portal: see what is wrong with it.",
+        "Before publishing, check that a PDF has a title and no personal details."
+      ]
+    },
+    "mixdocs-compare": {
+      "name": "Compare",
+      "text": "Shows what changed between two versions of a document: removed words in red, added words in green, side by side, saved as a new PDF. Pick the original first, then the changed version.",
+      "uses": [
+        "You received a new draft of a contract: see the words added since the last draft.",
+        "A teacher returns a corrected essay as a new file: see what was changed.",
+        "Two versions of a product sheet look the same: find the lines that differ."
+      ]
+    },
+    "mixdocs-web-optimize": {
+      "name": "Optimize for web",
+      "text": "Arranges a PDF for fast web view, so a browser shows the first page while the rest loads. It can also change the PDF version a file says it follows.",
+      "uses": [
+        "You put a brochure PDF on a website: visitors see the first page at once.",
+        "A program or office asks for a certain PDF version: change it.",
+        "A large manual takes long to open online: optimize it for fast web view."
+      ]
+    },
+    "mixdocs-pdfa": {
+      "name": "Archive PDF (PDF/A)",
+      "text": "Makes a copy for keeping for years, with fonts inside, fixed colors and no scripts, and checks it after saving; the copy is saved only if every rule is met. You can also only check which archive rules the file already meets.",
+      "uses": [
+        "A court or archive asks for PDF/A: make an archive copy and submit it.",
+        "You keep important records for many years: save them as PDF/A.",
+        "Before you hand in a file, see which archive rules it already meets."
+      ]
+    },
+    "mixdocs-make-fillable": {
+      "name": "Make PDF fillable",
+      "text": "Turns the blanks, lines and boxes of a printed form into fields you can type in and tick, and saves them in a copy you can open to look over and try.",
+      "uses": [
+        "You received a form as a flat PDF: make it fillable and type your answers instead of printing it.",
+        "You send the same form to many people: make it fillable once so everyone can fill it on screen.",
+        "A form has many tick boxes: turn them into boxes you can tick."
+      ]
+    },
+    "mixdocs-accessibility": {
+      "name": "Accessibility check",
+      "text": "Shows what a screen reader would miss in a PDF and fixes what can be fixed in a copy: a language, a title shown instead of the file name, reading order, names for links and form fields, tags for the text and pictures, and descriptions you type for each picture. You can also only check, which saves nothing.",
+      "uses": [
+        "A public office must publish documents that blind readers can use: check and fix a copy.",
+        "Form fields are read out without names: make a fixed copy in which links and fields have names.",
+        "Pictures in a report need descriptions for screen readers: type a few words for each."
+      ]
+    },
+    "mixdocs-repair": {
+      "name": "Repair PDF",
+      "text": "Recovers a damaged PDF into a new copy and shows what was fixed, including pages that could not be recovered.",
+      "uses": [
+        "A PDF was cut short while downloading and will not open: repair it.",
+        "A file shows errors in other apps: make a repaired copy.",
+        "A PDF from an old disk opens with blank pages: see which pages could be saved."
+      ]
+    },
+    "mixdocs-versions": {
+      "name": "Previous versions",
+      "text": "Finds the earlier saved versions inside a PDF and restores one of them as a new file.",
+      "uses": [
+        "You saved over a letter yesterday: restore how it looked before.",
+        "A form was filled in after you sent it: get back the version you sent.",
+        "You want to see what a form looked like before someone changed it: restore the earlier version."
+      ]
+    },
+    "mixdocs-library-check": {
+      "name": "Library check",
+      "text": "Looks through your recent files and added folders for duplicate files, large files and damaged files; nothing is changed or deleted by the check. Repair all makes a repaired copy of each damaged PDF, and the originals stay as they are.",
+      "uses": [
+        "Your phone is running out of room: find the largest documents.",
+        "You downloaded the same file several times: find the copies.",
+        "Some old PDFs no longer open: repair them all into new copies."
+      ]
+    },
+    "mixdocs-recipes": {
+      "name": "Recipes",
+      "text": "Saves the steps of one or more tools, for example Compress and then page numbers, as a recipe. In a tool, set the options and use 'Add to a recipe'; then run the recipe on many files at once, or let it watch a folder and run on new files there by itself.",
+      "uses": [
+        "Every PDF from your scanner needs compressing and page numbers: run one recipe on all of them.",
+        "Invoices land in one folder every day: let a recipe watch the folder and process each new file.",
+        "You prepare files the same way every week: save the steps once and reuse them."
+      ]
+    },
+    "mixdocs-translate": {
+      "name": "Translate document",
+      "text": "Makes a translated copy of a document in the chosen language on the phone, keeping the layout. It works for PDF, Word, PowerPoint, Excel, OpenDocument, EPUB and text files; the first use of a language downloads it once, and the original stays as it is.",
+      "uses": [
+        "You received a rental contract in a language you do not read: make a translated copy with the same layout.",
+        "A manual for a device is only in German: translate it and read it in your language.",
+        "You must send an English summary of a Word report: translate it into a new Word file."
+      ]
+    },
+    "mixdocs-read-aloud": {
+      "name": "Read aloud",
+      "text": "Reads the page with your phone's voice and moves on by itself. You can pause, go to the previous or next sentence and choose a voice.",
+      "uses": [
+        "You want to hear a long article while cooking: let it read the pages aloud.",
+        "Reading on a small screen tires your eyes: listen to the document instead.",
+        "You learn a language: hear each sentence of a text and go back to hear it again."
+      ]
+    },
+    "mixdocs-export-audio": {
+      "name": "Export as audio",
+      "text": "Your phone's voices read the document into one audio file that you can play anywhere. Nothing is sent anywhere.",
+      "uses": [
+        "You want to listen to a report on your commute: make an audio file and play it in your music app.",
+        "You study by listening: turn your notes into audio.",
+        "A relative prefers listening to reading: send them the audio file of a letter."
+      ]
+    },
+    "mixdocs-snapshot": {
+      "name": "Snapshot",
+      "text": "Saves a picture of an area you drag over, or of the whole page, at the resolution you choose, to save or share.",
+      "uses": [
+        "You need one chart from a PDF in a chat: drag over the chart and share it as a picture.",
+        "A page holds a map you want as an image: save the whole page.",
+        "You want a sharp picture of a table for a slide: save the area at a higher resolution."
+      ]
+    },
+    "mixdocs-print": {
+      "name": "Print",
+      "text": "Lets you choose the pages, the paper, one or several pages per sheet, a booklet or a poster, the size on paper, the margins, black and white and right-to-left order, before the phone's print screen opens.",
+      "uses": [
+        "You only need the first pages of a long document: type the pages and print just those.",
+        "You want a folded program for an event: print a booklet.",
+        "Your printer is out of color ink: print in black and white."
+      ]
+    },
+    "mixdocs-look-up": {
+      "name": "Look up or translate words",
+      "text": "Select words in an open document to translate them or look up their meaning. The dictionary downloads once and then works offline.",
+      "uses": [
+        "You meet an unknown English word while reading: select it and see its meaning.",
+        "One sentence in a foreign-language letter matters: select it and translate only that.",
+        "You read on a plane without a connection: look up words in the downloaded dictionary."
+      ]
+    },
+    "mixdocs-mark-up": {
+      "name": "Mark up a PDF",
+      "text": "Highlights, underlines and strikes through text, and adds pen drawings, rectangles, ellipses, notes and text boxes to a PDF. Change color, line width, opacity and text size; undo takes back the last mark and the eraser removes one. Save keeps the marks in the file, or save a copy and leave the original as it is.",
+      "uses": [
+        "You review a contract: highlight the parts to discuss and add notes.",
+        "You correct a student's work: strike through mistakes and write comments.",
+        "You plan a route on a PDF map: draw on it with the pen."
+      ]
+    },
+    "mixdocs-forms-sign": {
+      "name": "Fill forms and sign",
+      "text": "Tap a form field to type in it, tick it or choose a value. Fill with my details fills names, addresses and dates you saved once, kept only on this phone. To sign by hand, draw, type or reuse a saved signature. Interactive forms can be opened and filled too.",
+      "uses": [
+        "An application form arrives as a PDF: type your answers and tick the boxes on your phone.",
+        "You fill in many forms with the same name and address: fill them from your saved details.",
+        "A delivery note needs your signature: draw it on the page and send it back."
+      ]
+    },
+    "mixdocs-edit-pdf": {
+      "name": "Edit text and pictures",
+      "text": "Changes words in a PDF in place. Edit images adds, replaces, moves, resizes, rotates, crops or deletes pictures, and Edit page items moves, resizes, recolors or deletes text, shapes and lines and adds rectangles, ellipses, lines and arrows. Save keeps your changes, or save a copy and leave the original as it is.",
+      "uses": [
+        "A PDF letter has a wrong date: change the date in place.",
+        "A flyer needs a new photo: replace the picture.",
+        "A plan needs an arrow pointing to the entrance: add an arrow."
+      ]
+    },
+    "mixdocs-scan": {
+      "name": "Scan",
+      "text": "Scans paper into a PDF: the edges are found, and the pages are straightened and cleaned. Choose Auto clean-up, Basic to keep the photo as it is, or ID card to place both sides on one page at their real size; then the color, page size and quality. Before saving you can rotate, crop, recolor, reorder or delete pages, and you can make the text searchable. From photos makes a PDF from pictures you already have.",
+      "uses": [
+        "You need to send a signed paper form: scan it into a PDF with your phone.",
+        "An office asks for a copy of your ID card: scan the front and back onto one page at real size.",
+        "You keep paper receipts: scan them and make the text searchable.",
+        "You photographed a whiteboard after a meeting: scan it with the Whiteboard color and share it."
+      ]
+    },
+    "mixdocs-create": {
+      "name": "Create documents",
+      "text": "On Files, the Open or create (+) button makes a new document, spreadsheet, presentation or blank PDF, and From a template gives letters, CVs, invoices and more in your language. Type a name and pick where it goes; the new file opens at once.",
+      "uses": [
+        "You need a job application letter: start from a letter template.",
+        "You want to track monthly costs: start a new spreadsheet.",
+        "You have to send an invoice: start from an invoice template and fill in your details."
+      ]
+    },
+    "cofferlock-import-files": {
+      "name": "Import files",
+      "text": "Adds files of any type to the vault, picked with the phone's own file picker, so the app needs no storage permission. Each file is encrypted on the way in, and nothing is written unencrypted. A setting decides what happens to the originals outside the vault: Ask, Secure delete or Keep.",
+      "uses": [
+        "You have scans of your passport and contracts in Downloads: move them into the vault and remove the originals.",
+        "A PDF with medical results should not sit in an open folder: import it and choose Secure delete for the original.",
+        "You want a private copy of documents while keeping the originals in place: import them and choose Keep."
+      ]
+    },
+    "cofferlock-import-photos": {
+      "name": "Import photos",
+      "text": "Adds photos and videos to the vault in one pick. They are encrypted on the way in, show as thumbnails in the vault, and the originals are asked about, securely deleted or kept, as set in Settings.",
+      "uses": [
+        "Private photos should not show in your gallery: import them and remove the originals.",
+        "You recorded a video you want to keep but not show to anyone using your phone: move it into the vault.",
+        "Photos of your ID cards should stay on the phone but out of sight: import them into a folder of their own."
+      ]
+    },
+    "cofferlock-import-folder": {
+      "name": "Import a folder",
+      "text": "Adds a whole folder with its subfolders to the vault, keeping the folder structure, empty subfolders included. Progress shows how many files are done and the speed.",
+      "uses": [
+        "A folder of tax papers with a subfolder per year should go into the vault as it is: import the whole folder.",
+        "You move to a new phone and want your private folders in the vault: import each folder in one step.",
+        "A project folder with many documents should be locked away: import it instead of picking files one by one."
+      ]
+    },
+    "cofferlock-new-folder": {
+      "name": "New folder",
+      "text": "Makes a folder inside the vault. Folders can hold subfolders, files can be moved between them, and Back walks up one level.",
+      "uses": [
+        "Keep IDs, bank papers and photos apart: make a folder for each.",
+        "You collect documents for a loan application: make a folder for them.",
+        "Family photos and work files are mixed: sort them into folders."
+      ],
+      "free": true
+    },
+    "cofferlock-sweep": {
+      "name": "Sweep private media",
+      "text": "Moves everything from chosen folders into the vault, encrypted: a messaging app's image folder, Screenshots, or any folder you pick once in the system picker. The originals follow the setting for originals after import.",
+      "uses": [
+        "Photos you received in chats pile up in your gallery: sweep that folder into the vault.",
+        "Screenshots of bank apps and receipts should not stay in your gallery: sweep the Screenshots folder.",
+        "A camera folder fills with private pictures every week: sweep it again whenever you want."
+      ]
+    },
+    "cofferlock-add-from-share": {
+      "name": "Add to Cofferlock",
+      "text": "Adds files to the vault from any app's Share menu. After you unlock, it asks whether to add them and confirms how many files went in.",
+      "uses": [
+        "Someone sends you a private photo in a chat: share it straight into the vault.",
+        "You download a bank statement in your browser: share it to the vault without leaving the browser.",
+        "You want to lock a few pictures while looking at them in your gallery: select them and share them to the vault."
+      ]
+    },
+    "cofferlock-browse": {
+      "name": "Vault",
+      "text": "Shows the vault like a file manager: folders, thumbnails of photos and videos, a list or grid view, sorting by name, date, size or type, and filters for photos, videos, audio and documents. Search looks for names in the current folder and below, and you can select many items to move, rename, share, copy out or delete them.",
+      "uses": [
+        "You need one scanned contract among hundreds of files: search for its name.",
+        "You only want to see your videos: tap the Videos filter.",
+        "You want the newest files first: sort by date."
+      ],
+      "free": true
+    },
+    "cofferlock-open": {
+      "name": "Open",
+      "text": "Opens a file from the vault in your usual app, such as a PDF reader or a video player. The other app reads the file piece by piece, decrypted only as it reads, and no unencrypted copy is saved.",
+      "uses": [
+        "You need to show a scanned ID at a counter: open it from the vault in your image viewer.",
+        "You want to read a PDF kept in the vault: open it in your PDF reader without leaving a copy behind.",
+        "You watch a private video: open it in your video player straight from the vault."
+      ],
+      "free": true
+    },
+    "cofferlock-share": {
+      "name": "Share",
+      "text": "Sends one or more files from the vault through any app's share screen. As with Open, the receiving app gets the file piece by piece, and no unencrypted copy is saved on the phone.",
+      "uses": [
+        "A doctor asks for a test result: share it from the vault by e-mail.",
+        "You send a photo from the vault to a family member in a chat app.",
+        "An office wants copies of several documents: select them and share them at once."
+      ],
+      "free": true
+    },
+    "cofferlock-envelope": {
+      "name": "Send as sealed envelope",
+      "text": "Puts one or more files into a small separate vault file with its own password, which you send through any app. The person who receives it opens it with Cofferlock and the envelope password, which you tell them in person. No server is used.",
+      "uses": [
+        "You must send a scan of your passport to an agent: send it as an envelope and tell them the password by phone.",
+        "You share private photos with a partner over a chat app: only someone with the envelope password can open them.",
+        "You hand over several contract files: seal them in one envelope with one password."
+      ]
+    },
+    "cofferlock-copy-out": {
+      "name": "Copy out",
+      "text": "Saves a decrypted copy of a file, a folder or several files outside the vault, keeping the folder structure. The copy is a normal, unencrypted file from then on, and the vault keeps its own copy.",
+      "uses": [
+        "You need to print a document from another app: copy it out to Downloads.",
+        "You give a folder of photos to a friend on a USB stick: copy the folder out first.",
+        "You stop keeping a file secret: copy it out and then delete it from the vault."
+      ],
+      "free": true
+    },
+    "cofferlock-delete": {
+      "name": "Delete",
+      "text": "Deletes files and folders from the vault securely: their contents are overwritten. With Trash turned on in Settings, deleted items stay encrypted in the Trash for 7 or 30 days first, so they can still be restored.",
+      "uses": [
+        "An old copy of your ID is no longer needed: delete it so its contents are overwritten.",
+        "You clear out a folder of photos you no longer want: select them all and delete.",
+        "You fear deleting something by mistake: turn on Trash so deleted files can be brought back for a while."
+      ]
+    },
+    "cofferlock-properties": {
+      "name": "Properties",
+      "text": "Shows a file's path, type, size and date, or how many items a folder holds at all levels. For a file it can also compute a checksum, which you can copy to check that a copy elsewhere is exactly the same.",
+      "uses": [
+        "You want to know how big a video in the vault is before sharing it: open its properties.",
+        "You need to check that a contract you sent arrived unchanged: compare its checksum with the receiver's.",
+        "You wonder how many photos a folder holds in all its subfolders: see the item count."
+      ]
+    },
+    "cofferlock-folder-pin": {
+      "name": "Add a folder PIN",
+      "text": "Gives a folder its own PIN on top of the vault password, asked every time the folder is opened. After too many wrong PINs the vault locks. The PIN can be removed again.",
+      "uses": [
+        "You let a family member look at holiday photos in the vault: keep your documents folder behind a PIN.",
+        "A folder holds especially sensitive papers: add a second lock to it.",
+        "You share the vault password with a partner but keep one private folder: give that folder a PIN."
+      ]
+    },
+    "cofferlock-show-mode": {
+      "name": "Show mode",
+      "text": "Shows only one folder and hides everything else in the vault. Leaving show mode locks the vault, so your password is needed to see the rest.",
+      "uses": [
+        "You show holiday photos to a friend on your phone: start show mode on that folder so nothing else can be reached.",
+        "A colleague needs to look at one set of documents: show only that folder.",
+        "You hand your phone to someone to see a few pictures: they cannot browse the rest of the vault."
+      ]
+    },
+    "cofferlock-duplicates": {
+      "name": "Duplicates",
+      "text": "Finds files in the vault with exactly the same content by comparing checksums, never 'looks similar', and shows how much space removing them gives back. In the review you keep one copy and delete the others or move them to the Trash.",
+      "uses": [
+        "You imported the same photo folder twice: find the copies and keep one of each.",
+        "The vault file has grown large: see how much space duplicate files take and get it back.",
+        "You are not sure whether two scans are identical: let the duplicate check compare them."
+      ]
+    },
+    "cofferlock-trash": {
+      "name": "Trash",
+      "text": "Keeps deleted items encrypted inside the vault for 7 or 30 days, where you can restore them. After that, or when you tap Empty Trash now, they are overwritten and the space goes back to your phone.",
+      "uses": [
+        "You deleted a folder of documents by mistake: restore it from the Trash.",
+        "You want deleted photos gone for good right now: empty the Trash.",
+        "You clean up the vault often: keep a 30-day Trash in case you need something back."
+      ]
+    },
+    "cofferlock-vaults": {
+      "name": "Vaults",
+      "text": "Lists your vaults and switches between them. Each vault is one encrypted file with its own password; you can create a new vault or open any vault file from a file manager or another app.",
+      "uses": [
+        "You keep work and personal files apart: make a separate vault for each, with its own password.",
+        "You copied your vault file from your old phone: open it on the new phone.",
+        "A family member keeps their own vault on a shared tablet: switch between the vaults."
+      ]
+    },
+    "cofferlock-security": {
+      "name": "Security",
+      "text": "Shows recent security events: when the vault was unlocked and locked, and each wrong password with its time if failed attempts are logged. It also shows the current auto-lock, shake-to-lock and screenshot settings, and the full history of events.",
+      "uses": [
+        "You suspect someone tried to open your vault: see the wrong-password attempts and their times.",
+        "You want to know when the vault was last unlocked: look at the recent events.",
+        "You check your settings at a glance: see whether screenshots are blocked and when the vault locks itself."
+      ]
+    },
+    "cofferlock-lock-now": {
+      "name": "Lock now",
+      "text": "Locks the vault at once from the Vault or Security screen. A Lock vault tile in Quick Settings does the same from anywhere.",
+      "uses": [
+        "Someone walks up while the vault is open: lock it with one tap.",
+        "You are done for now and do not want to wait for the auto-lock: lock it yourself.",
+        "You are in another app and remember the vault is open: lock it from Quick Settings."
+      ]
+    },
+    "cofferlock-backup": {
+      "name": "Back up",
+      "text": "Copies the vault file to a folder you choose in one tap. The copy stays encrypted, still one file. While the phone is charging, the app reminds you if the last backup is more than a week old.",
+      "uses": [
+        "Your phone could be lost or broken: keep a backup of the vault on an SD card.",
+        "Your backup folder is synced to a cloud drive: the backup there stays encrypted.",
+        "You forget backups: let the reminder ask you while the phone charges."
+      ]
+    },
+    "cofferlock-copy-file": {
+      "name": "Copy file",
+      "text": "Saves a copy of the vault file to a place you choose. The copy is still encrypted, still one file, and opens on any phone with your password. This is the way to copy a vault that is kept inside the app.",
+      "uses": [
+        "You move to a new phone: copy the vault file and open it there with your password.",
+        "Your vault is kept inside the app and would be lost with the app's data: copy it out to a folder.",
+        "You want a spare copy on a computer: copy the vault file and move it over."
+      ],
+      "free": true
+    },
+    "cofferlock-check-repair": {
+      "name": "Check &amp; repair",
+      "text": "Verifies every block of the vault file and both copies of its opening data. It can repair the opening data and clear damaged blocks so the vault keeps working; the data in a damaged block is lost.",
+      "uses": [
+        "Your SD card had errors: check the vault file for damage.",
+        "A vault will not open as it should: repair its opening data from the spare copy.",
+        "You want peace of mind before a long trip: check that every block of the vault is fine."
+      ],
+      "free": true
+    },
+    "cofferlock-reclaim-space": {
+      "name": "Reclaim space",
+      "text": "Rewrites the vault file without the space that deleted files still take up, so the file gets smaller. The deleted contents are already erased; your files and passwords stay as they are. Settings shows how much space can be reclaimed.",
+      "uses": [
+        "You deleted many large videos but the vault file is still big: reclaim the space.",
+        "Your phone is low on storage: shrink the vault file after a clean-up.",
+        "You want a smaller vault file to back up: reclaim space before copying it."
+      ],
+      "free": true
+    },
+    "cofferlock-change-password": {
+      "name": "Change password",
+      "text": "Changes the password that opens the vault at once. Only the password changes; your files are not touched.",
+      "uses": [
+        "You think someone saw you type your password: change it right away.",
+        "You chose a short password when you started: change it to a longer one.",
+        "You changed passwords after using the recovery phrase: set the one you will remember."
+      ],
+      "free": true
+    },
+    "cofferlock-auto-lock": {
+      "name": "Auto-lock",
+      "text": "Sets when the vault locks itself after you leave the app: as soon as you leave, after 10 seconds, 30 seconds, 1 minute, 5 minutes or 30 minutes, or never, so it locks only when you lock it yourself.",
+      "uses": [
+        "You often hand your phone to others: lock as soon as you leave the app.",
+        "You switch to another app to copy something and come back: lock after 1 minute.",
+        "You sort hundreds of files at home: keep the vault open a little longer."
+      ]
+    },
+    "cofferlock-fingerprint": {
+      "name": "Fingerprint unlock",
+      "text": "Unlocks this vault with your fingerprint as a shortcut on this phone. The password stays the master key and always works, and fingerprint unlock is set for each vault on its own.",
+      "uses": [
+        "You open the vault many times a day: unlock it with your finger instead of typing.",
+        "You type your password in public as little as possible: use your fingerprint there.",
+        "You want fingerprint for your everyday vault but not for another one: turn it on for that vault only."
+      ],
+      "free": true
+    },
+    "cofferlock-shake-to-lock": {
+      "name": "Shake to lock instantly",
+      "text": "Locks the vault at once when you shake the phone.",
+      "uses": [
+        "Someone grabs your attention while the vault is open: shake the phone and it locks.",
+        "Both your hands are busy and you cannot tap Lock: a shake is enough.",
+        "You look at private photos on a bus: shake to lock if someone looks over."
+      ]
+    },
+    "cofferlock-block-screenshots": {
+      "name": "Block screenshots",
+      "text": "Makes screenshots and screen recordings of the app come out black. It is on from the start, turning it off asks first, and the recovery words are always covered.",
+      "uses": [
+        "You worry that another app records the screen: keep screenshots blocked.",
+        "You share your screen in a video call: the vault shows black.",
+        "You need a screenshot of a file in the vault for yourself: turn the block off for that moment."
+      ],
+      "free": true
+    },
+    "cofferlock-slow-down": {
+      "name": "Slow down after wrong attempts",
+      "text": "Makes guessing slow: after 5 wrong passwords in a row you wait 1 minute, after 10 you wait 1 hour. It can be switched off.",
+      "uses": [
+        "Your phone is lost and someone tries passwords: each round of tries makes them wait longer.",
+        "A curious child keeps typing guesses: the vault makes them wait.",
+        "You share a home with others: make it hard to try many passwords quickly."
+      ],
+      "free": true
+    },
+    "cofferlock-blur-thumbnails": {
+      "name": "Blur thumbnails until tapped",
+      "text": "Keeps photos and videos in the list blurred until you tap them, for opening the vault in public.",
+      "uses": [
+        "You look for a document in the vault on a train: photos stay blurred so no one sees them.",
+        "You show someone one picture: the others in the folder stay blurred.",
+        "You open the vault at work: thumbnails reveal nothing to people nearby."
+      ]
+    },
+    "cofferlock-scrambled-keypad": {
+      "name": "Scrambled keypad",
+      "text": "Unlocks with a number pad whose digits change places every time, so smudges on the screen and people watching give nothing away.",
+      "uses": [
+        "Your vault password is a number and you unlock in public: the moving digits hide which keys you press.",
+        "Finger marks on the screen could show your PIN: the keys are never in the same place.",
+        "Someone sits next to you often: they cannot learn the PIN from your finger movements."
+      ]
+    },
+    "cofferlock-clear-clipboard": {
+      "name": "Clear clipboard",
+      "text": "Removes what you copy in Cofferlock, such as a file's checksum, from the clipboard after 30 seconds or at once.",
+      "uses": [
+        "You copied a checksum to compare it: it does not stay on the clipboard for other apps.",
+        "You want nothing from the vault left behind on the clipboard: clear it at once.",
+        "You paste a copied value into a message: it is gone from the clipboard soon after."
+      ]
+    },
+    "cofferlock-hide-recents": {
+      "name": "Hide from Recents",
+      "text": "Shows a blank card instead of the vault on the phone's recent-apps screen. It is on from the start.",
+      "uses": [
+        "Someone flips through your recent apps: they see a blank card, not your files.",
+        "You switch apps in a meeting while the vault is open: its content does not show in the app switcher.",
+        "You lend your phone to someone: the last vault screen is not visible in Recents."
+      ],
+      "free": true
+    },
+    "cofferlock-app-name-icon": {
+      "name": "App name &amp; icon",
+      "text": "Makes Cofferlock appear on your phone as an everyday app, such as Notes, Weather, Calculator or Calendar. The app drawer, the home screen and Recents show the name and icon you pick, the app inside stays the same, and you can switch back at any time.",
+      "uses": [
+        "You do not want others to see a vault app on your home screen: show it as Calculator.",
+        "Someone checks your phone's app list: they see Notes, not a vault.",
+        "You change your mind later: go back to the default name and icon."
+      ]
+    },
+    "cofferlock-decoy-vault": {
+      "name": "Decoy vault",
+      "text": "Sets a second password that opens a separate vault with other files. Nothing in the app shows which one is open. You choose where the decoy file lives, and the decoy password can be changed or removed.",
+      "uses": [
+        "Someone pressures you to open the vault: type the decoy password and only harmless files show.",
+        "You want a vault with everyday files for showing: keep the real one behind your main password.",
+        "You no longer need the decoy: remove its password and keep your main vault as it is."
+      ]
+    },
+    "cofferlock-recovery-phrase": {
+      "name": "Recovery phrase",
+      "text": "Gives 12 words that open the vault if you forget the password; on the unlock screen you type them and choose a new password. The words are shown once and checked by asking for some of them, and you can make new words or remove them later.",
+      "uses": [
+        "You forget your password after a holiday: unlock with the 12 words and set a new one.",
+        "You worry your written words were seen: generate a new phrase and the old one stops working.",
+        "You set up the vault in a hurry and skipped the words: create them later in Settings."
+      ],
+      "free": true
+    },
+    "cofferlock-emergency-erase": {
+      "name": "Emergency erase",
+      "text": "Sets a separate erase password. Typed on the unlock screen, it erases every file in this vault while the screen only says 'Wrong password'; the empty vault still opens with your passwords and fingerprint. It can be changed or disarmed.",
+      "uses": [
+        "You are forced to unlock the vault: type the erase password and the files are gone.",
+        "You carry very sensitive files across a border: arm an erase password before you travel.",
+        "The danger is over: disarm emergency erase and keep using the vault normally."
+      ]
+    },
+    "cofferlock-erase-after-wrong": {
+      "name": "Erase after wrong passwords",
+      "text": "Erases every file in a vault after 10 or 20 wrong passwords in a row on it, or never. It applies to every vault on the phone, and the empty vault still opens with your passwords and fingerprint.",
+      "uses": [
+        "Your phone is stolen: if someone keeps guessing, the files are erased after 10 tries.",
+        "You keep a backup elsewhere and prefer the files gone over being guessed: turn on erase after 20 wrong passwords.",
+        "You have a child who plays with your phone: leave it off so guesses never erase anything."
+      ]
+    },
+    "mixmedia-video-compress": {
+      "name": "Compress video",
+      "text": "Makes a video file smaller. You choose a target: a preset for a sharing site, chat app or email, an exact size in MB, a percentage of the original, or a quality level. You can also lower the resolution, cap the frame rate and keep, reduce or remove the sound. The result is a new MP4 or WebM file and the original stays as it is.",
+      "uses": [
+        "A phone video is too big to send in a chat: pick the chat preset and get a file that fits its size.",
+        "A form or email accepts attachments up to a set size: type that size in MB and the video is made to fit it.",
+        "Your phone storage is full of long clips: compress them by half and keep the copies.",
+        "You only need a small preview of a 4K clip: lower the resolution to 720p and the size drops with it."
+      ]
+    },
+    "mixmedia-video-convert": {
+      "name": "Convert video",
+      "text": "Changes a video's format. You pick the container (MP4, MKV, WebM, MOV, AVI, TS, 3GP, MPG, VOB or M2TS) and what the video is for: keep the video stream when the new format can hold it, plays everywhere, small file, or editing; device presets are also offered. Advanced settings let you set codecs, quality, resolution, frame rate, audio bit rate and channels, HDR tone mapping, subtitles, chapters and metadata. You get a new file in the chosen format.",
+      "uses": [
+        "An MKV film does not play on your TV: convert it to MP4 so it plays.",
+        "You want to edit a clip in a desktop editor: convert it for editing to a MOV file.",
+        "A video should play on an old player: pick its device preset and the right format and size are set for you.",
+        "An HDR clip looks washed out on other screens: convert it with tone mapping to normal colours."
+      ]
+    },
+    "mixmedia-video-geometry": {
+      "name": "Resize, crop &amp; rotate",
+      "text": "Changes the size, shape and orientation of a video. You can resize to a preset height, exact width and height, a percentage or a long edge; crop to a ratio such as 16:9, 9:16, 1:1, 4:3 or 4:5 or a free area; fill the empty space with a colour or a blurred copy; rotate by 90, 180 or 270 degrees, flip, or straighten a tilted horizon. You get a new video file.",
+      "uses": [
+        "A landscape clip must go into a vertical story: crop it to 9:16 or put it on a blurred 9:16 background.",
+        "A video was filmed sideways: rotate it by 90 degrees so it plays upright.",
+        "The horizon in your holiday clip is tilted: straighten it by a few degrees.",
+        "A 4K clip is too large for an old phone: resize it to 1080p."
+      ]
+    },
+    "mixmedia-video-cut": {
+      "name": "Trim &amp; cut",
+      "text": "Keeps only the part of a video you want. You set the start and the end and choose the mode: lossless (no re-encoding, cut at keyframes), smart, or re-encode for an exact cut. You get a new, shorter video.",
+      "uses": [
+        "Your recording has a long start before anything happens: trim the start away without losing quality.",
+        "You want just the goal from a match recording: cut that minute out as its own file.",
+        "A cut must start at an exact frame: use the re-encode mode for a frame-exact start."
+      ]
+    },
+    "mixmedia-video-merge": {
+      "name": "Merge videos",
+      "text": "Joins two or more clips into one video. The mode can be automatic, lossless only, or re-encode; clips of different sizes are matched to the first clip, the largest one or a size and frame rate you choose. You can add a transition between clips and a crossfade of the sound, and save as MP4, MKV, MOV or WebM.",
+      "uses": [
+        "Your phone split a long recording into parts: merge them back into one file without re-encoding.",
+        "You filmed a party in many short clips: join them with transitions into one video to share.",
+        "Clips from two phones have different sizes: merge them and let the app match them to one size."
+      ]
+    },
+    "mixmedia-video-speed": {
+      "name": "Change speed",
+      "text": "Makes a video faster or slower, or plays it in reverse. You can keep the pitch of the sound natural, and choose whether slowed-down sound is stretched, muted or kept. For slow motion, frames can be blended or created from motion to keep the video smooth. You get a new video file.",
+      "uses": [
+        "A long walk-through video is boring at normal speed: speed it up and keep voices sounding normal.",
+        "A jump in your sports clip happens too fast: slow it down with motion frames for smooth slow motion.",
+        "You want a fun rewind effect: play the clip in reverse."
+      ]
+    },
+    "mixmedia-video-frames": {
+      "name": "Extract frames",
+      "text": "Saves pictures from a video. You can take a frame every few seconds, one frame at a given time, every frame, a frame at each scene change, or a contact sheet with a grid of frames in one picture. Pictures are saved as JPG, PNG or WebP.",
+      "uses": [
+        "The best moment of a clip is a perfect photo: save the frame at that time as a picture.",
+        "You need a preview of a long video: make a contact sheet with a grid of frames.",
+        "You want one picture per scene of a film: extract a frame at each scene change."
+      ]
+    },
+    "mixmedia-video-extract-audio": {
+      "name": "Extract audio",
+      "text": "Saves a video's sound as an audio file. You can copy the sound as it is, with no loss, or save it as MP3, M4A, Opus, FLAC or WAV, and pick the audio track when the video has more than one. You get an audio file you can play in any music player.",
+      "uses": [
+        "You recorded a talk on video and only need the sound: save it as an MP3 to listen to later.",
+        "A concert video has a song you like: extract it as a lossless copy of the original sound.",
+        "A film has two language tracks: extract only the one you need."
+      ]
+    },
+    "mixmedia-video-fix": {
+      "name": "Fix video",
+      "text": "Repairs videos that do not play or play badly. Automatic mode checks the file and tries the lightest repair first; you can also choose a repair yourself, such as fixing the file structure, the timing, the audio sync, the rotation, a constant frame rate, or saving what can be read from a damaged file. A strict setting allows only repairs that do not re-encode. You get a repaired copy and the original stays as it is.",
+      "uses": [
+        "A video from a camera that lost power will not open: run the automatic repair to save what can be read.",
+        "The sound in a clip is a little ahead of the picture: shift the audio by the needed milliseconds.",
+        "A video shows sideways in every player: fix its rotation.",
+        "A screen recording stutters in an editor: give it a constant frame rate."
+      ]
+    },
+    "mixmedia-video-watermark": {
+      "name": "Watermark",
+      "text": "Puts a logo picture or a line of text over a video. For text you choose the font (a system font or your own font file), size, colour, outline and a background box; for a picture you choose its size. You place it in one of nine positions with a margin and opacity, and can show it only between a start and an end time. You get a new video with the mark.",
+      "uses": [
+        "You post videos of your work: add your logo in a corner of each clip.",
+        "A clip needs a caption with a name or date: add it as text with an outline so it is easy to read.",
+        "Your brand should appear only at the end: show the logo for the last seconds only."
+      ]
+    },
+    "mixmedia-video-effects": {
+      "name": "Effects &amp; colour",
+      "text": "Changes the look of a video with a live preview. You can apply a colour look (LUT) with an intensity, adjust brightness, contrast, saturation, gamma and colour temperature, reduce noise, sharpen, remove interlacing, add a vignette, and fade in or out. A stabilizer with light, medium and strong levels smooths shaky camera movement. You get a new video file.",
+      "uses": [
+        "A handheld clip shakes too much: stabilize it at the strong level.",
+        "An indoor video looks dark and grainy: raise the brightness and reduce the noise.",
+        "You want a film look for a short movie: apply a colour look and a soft vignette.",
+        "An old recording from a camcorder shows lines: remove the interlacing."
+      ]
+    },
+    "mixmedia-video-audio": {
+      "name": "Video sound",
+      "text": "Changes the sound of a video. You can replace it, mix in music, record a voice-over, add another audio track, mute it, change the volume, even out the loudness, delay it, or choose which audio tracks to keep. Background music can be looped and lowered automatically under speech. You get a new video with the new sound.",
+      "uses": [
+        "Your clip has wind noise and no talking: replace the sound with a song.",
+        "You made a tutorial video: record a voice-over and let the original sound duck under it.",
+        "A video is too quiet on every phone: even out its loudness.",
+        "A film has several language tracks you do not need: keep only one track."
+      ]
+    },
+    "mixmedia-video-privacy": {
+      "name": "Privacy",
+      "text": "Removes private details from a video before you share it. You can remove the metadata, such as the recording location, while keeping the date, title or chapters if you want, or blur, pixelate or cover areas you mark in the picture. You get a new video file.",
+      "uses": [
+        "You share a video filmed at home: remove its location data first.",
+        "A car's number plate is visible in your clip: blur that area.",
+        "A screen recording shows a private message: cover it with a box before posting."
+      ]
+    },
+    "mixmedia-video-editor": {
+      "name": "Video editor",
+      "text": "Combines clips on a timeline into one video. You can trim each clip, change its speed and volume or mute it, add transitions between clips, put text on screen at chosen times, and add background music that can loop and duck under speech. You choose the frame shape (source, 16:9, 9:16, 1:1, 4:5 or 4:3), the resolution and frame rate, and save as MP4, MKV or WebM.",
+      "uses": [
+        "You want a short trip film from many clips: line them up, trim them and add transitions and music.",
+        "A vertical video for a story: set the frame to 9:16 and add text titles.",
+        "A birthday video needs a song under it: add the music and let it fade in and out."
+      ]
+    },
+    "mixmedia-audio-convert": {
+      "name": "Convert audio",
+      "text": "Changes the format of an audio file. You can save as MP3, M4A, Opus, OGG, FLAC, WAV, AIFF or AC3 at a quality level or bit rate you choose, change the sample rate or make it mono or stereo, even out the loudness with presets, trim the start and end, and add fades. You get a new audio file.",
+      "uses": [
+        "A WAV recording is too big to send: convert it to MP3 or Opus.",
+        "Your podcast episodes have different volumes: convert them with the same loudness preset.",
+        "An old player only plays MP3: convert your M4A songs to MP3."
+      ]
+    },
+    "mixmedia-audio-edit": {
+      "name": "Edit audio",
+      "text": "Edits sound on a waveform. In edit mode you can trim, fade in and out, change gain, tempo and pitch, reverse, remove silences, and clean up clipping, clicks, hum and noise; there are EQ presets and bass and treble controls, a noise gate, a compressor, a de-esser, automatic levelling, channel changes and voice effects such as echo, reverb and chorus. Split mode cuts a file at chosen times, into equal parts or at silences, and join mode puts several files together with a crossfade or a gap.",
+      "uses": [
+        "A voice memo has a loud hum: remove the hum and the noise and save a clean copy.",
+        "A long recording of a concert: split it at the silences into one file per song.",
+        "Several short recordings belong together: join them with a short crossfade.",
+        "A podcast voice sounds dull: apply the voice clarity EQ and the compressor."
+      ]
+    },
+    "mixmedia-audio-ringtone": {
+      "name": "Ringtone maker",
+      "text": "Cuts a short part of a song for a ringtone, notification or alarm. The part can be found by loudness, taken from the start, or chosen by hand, with a length, fades and an even volume. You save it as OGG, Opus, MP3 or M4A and can set it directly as the ringtone, notification or alarm sound, or only save it.",
+      "uses": [
+        "You want the chorus of a song as your ringtone: pick it and set it as the ringtone in one step.",
+        "Your alarm sound is too harsh: make a soft alarm from a song with a fade in.",
+        "A notification sound should be short: cut a two-second part and set it as the notification sound."
+      ]
+    },
+    "mixmedia-audio-tags": {
+      "name": "Tags &amp; cover",
+      "text": "Edits the information inside an audio file: title, artist, album, album artist, track, disc, year, genre, composer, comment and lyrics. Tags can also be read from the file name. You can keep, replace, remove or save the cover picture, resize it or make it square, and keep, set or remove volume-levelling data. You get a copy with the new tags.",
+      "uses": [
+        "Songs show as \"Unknown artist\": fill in the artist and album so your player sorts them.",
+        "An album has no cover: add a picture as the cover art.",
+        "File names already hold the artist and title: fill the tags from the file names."
+      ]
+    },
+    "mixmedia-audio-tovideo": {
+      "name": "Audio to video",
+      "text": "Makes a video from a sound file. The picture can be the song's cover, a picture of your choice or a colour, with a moving waveform or spectrum if you want, and an optional title. You choose the shape (16:9, 1:1, 9:16 or 4:5) and the height, and save as MP4 or WebM.",
+      "uses": [
+        "You want to post a song or podcast on a video site: turn it into a video with its cover.",
+        "A voice message should be shared as a video: add a waveform that moves with the sound.",
+        "A story needs a square music clip: make a 1:1 video with a title line."
+      ]
+    },
+    "mixmedia-image-convert": {
+      "name": "Convert image",
+      "text": "Changes the format of a picture. You can save as JPG, PNG, WebP, AVIF, JPEG XL, TIFF, BMP, ICO, TGA, PCX or HEIC, set the quality or a lossless mode, resize it, and remove all metadata or only the location. You get a new picture file.",
+      "uses": [
+        "A website does not accept HEIC photos: convert them to JPG.",
+        "You need a small modern format for a web page: convert pictures to WebP or AVIF.",
+        "You need an icon file: convert a PNG to ICO."
+      ]
+    },
+    "mixmedia-image-compress": {
+      "name": "Compress image",
+      "text": "Shrinks a photo to the size you need. You set a target size in KB, a quality level, or a percentage, and allow the picture to be made smaller in pixels if needed. You can keep the format or save as JPG, WebP or AVIF, optimise PNG files, and remove metadata. You get a new, smaller picture.",
+      "uses": [
+        "An online form accepts photos up to a fixed KB size: set that size and the photo is made to fit.",
+        "You send many photos by email: compress them so they all fit in one message.",
+        "Screenshots take a lot of space: optimise the PNG files."
+      ]
+    },
+    "mixmedia-image-form": {
+      "name": "Photo for a form",
+      "text": "Makes a photo with the exact pixel size, file size window and DPI that an official form asks for. You choose a preset or enter the width, height and maximum and minimum KB yourself, whether the photo fills or fits the frame, a background colour, and JPG or PNG. You get a photo ready to upload.",
+      "uses": [
+        "A visa application asks for a 600 x 600 pixel photo under a set KB size: pick the preset and get a matching file.",
+        "An exam registration site wants a photo of an exact size: enter the width, height and KB limit it states.",
+        "An ID form needs a white background behind a fitted photo: choose fit and a white background."
+      ]
+    },
+    "mixmedia-image-geometry": {
+      "name": "Resize &amp; crop photos",
+      "text": "Changes the size and shape of photos. You can trim plain borders, crop to a ratio (1:1, 4:3, 3:4, 16:9, 9:16, 4:5, 5:4, 3:2, 2:3, 21:9) or an exact area, rotate by 90-degree steps or any angle, flip, and resize to fit, fill, an exact size, a percentage or a long edge. You can add padding or extend the canvas to a ratio with a colour, and choose the output format.",
+      "uses": [
+        "A profile picture must be square: crop the photo to 1:1.",
+        "A photo is too large to upload: resize it to a long edge you choose.",
+        "A whole photo should fit a 9:16 story without cutting: extend the canvas with a colour.",
+        "A scanned page is slightly crooked: rotate it by a small angle."
+      ]
+    },
+    "mixmedia-image-edit": {
+      "name": "Edit image",
+      "text": "Fixes the light and colour of a photo with a live preview. You can change exposure, brightness, contrast, highlights, shadows, saturation, temperature and tint, apply looks such as black and white or sepia, presets and colour looks (LUT), use auto levels, sharpen, blur, reduce noise and add a vignette. You can also replace a plain background (green, blue, a picked colour or automatic) with transparency, a colour or blur, and blur, pixelate or cover the faces the phone finds.",
+      "uses": [
+        "A photo taken indoors is dark and yellow: raise the exposure and cool the temperature.",
+        "A product shot on a plain wall: replace the background with transparency for a shop listing.",
+        "A group photo should be posted without showing the children's faces: blur the faces.",
+        "You want a black-and-white print: apply the grayscale look."
+      ]
+    },
+    "mixmedia-image-layers": {
+      "name": "Text &amp; watermark",
+      "text": "Adds text and pictures on top of a photo, in up to three layers. For text you set the font, size, colour, outline and shadow; for a picture, its size. Each layer has its own position, margin, opacity and rotation. You choose the output format and get a new picture.",
+      "uses": [
+        "You sell items online: add your shop name as a watermark on each photo.",
+        "A photo needs a caption and a logo: put the text in one layer and the logo in another.",
+        "You want a quote over a picture: add large text with a shadow so it is easy to read."
+      ]
+    },
+    "mixmedia-image-meta": {
+      "name": "Photo details",
+      "text": "Shows and changes the hidden details of a photo (EXIF). You can view them, remove only the location or everything, edit the date (set it or shift it) and the GPS position, or copy the details from another photo. Only the details change; the picture itself is not re-encoded.",
+      "uses": [
+        "Before posting a photo taken at home, remove its location.",
+        "Your camera's clock was wrong on a trip: shift the date of the photos by the right amount.",
+        "You want to know which camera and settings took a photo: view its details."
+      ]
+    },
+    "mixmedia-motion-make": {
+      "name": "Make GIF / WebP",
+      "text": "Turns part of a video into an animated GIF, WebP or APNG. You choose the start and end, frame rate, width, speed, whether it loops, and can reverse it or make a boomerang. Advanced settings control the number of colours and dithering. You get an animated picture.",
+      "uses": [
+        "A funny moment from a video should become a reaction GIF: pick the seconds and make a GIF.",
+        "A product demo for a web page: make a small animated WebP.",
+        "A short clip as a back-and-forth loop: make a boomerang."
+      ]
+    },
+    "mixmedia-motion-tools": {
+      "name": "GIF tools",
+      "text": "Edits GIFs and other short animations. You can trim, change speed, reverse, boomerang, set the loop, crop, resize, change the frame rate, delete frames, and optimise colours and transparency, or let the tool shrink it to a target size in KB. You save as GIF, WebP, APNG, MP4 or WebM.",
+      "uses": [
+        "A GIF is too big to post: set a target size and it is shrunk to fit.",
+        "A GIF plays too fast: slow it down and set it to loop forever.",
+        "You want a GIF as a small video file: save it as MP4."
+      ]
+    },
+    "mixmedia-motion-stickers": {
+      "name": "Sticker maker",
+      "text": "Makes animated or still stickers from photos, GIFs and videos and collects them in sticker packs. You choose how the picture fits, a margin, a transparent or coloured background, an outline, and for animated stickers the start, length and frame rate. You name the pack and its publisher, add emojis, and can add the pack to a chat app that accepts sticker packs.",
+      "uses": [
+        "Turn a funny clip of your pet into an animated sticker for your chats.",
+        "Make a pack of stickers from family photos with a white outline.",
+        "Collect your favourite GIFs into one named sticker pack."
+      ]
+    },
+    "mixmedia-motion-photo": {
+      "name": "Motion photo",
+      "text": "Works with motion photos, which hold a short video inside a still picture. You can save the video, save the still, pick the best frame, turn it into a GIF, or create a motion photo from a video. You get the file you chose.",
+      "uses": [
+        "Share the moving part of a motion photo as a normal video.",
+        "The still of a motion photo is blurred: pick a better frame from its video.",
+        "Turn a motion photo into a GIF to send to friends."
+      ]
+    },
+    "mixmedia-subs-burn": {
+      "name": "Burn subtitles",
+      "text": "Prints subtitles into the picture of a video so they show in every player. You can keep the style from the subtitle file or use your own font size, colour, outline, position (bottom, top or centre) and bold. You get a new MP4, MKV or MOV video.",
+      "uses": [
+        "Your TV cannot load a separate subtitle file: burn the subtitles into the film.",
+        "A social video needs captions that always show: burn them in at the bottom with an outline.",
+        "Subtitles in a film are too small: burn them with a larger font."
+      ]
+    },
+    "mixmedia-subs-convert": {
+      "name": "Convert subtitles",
+      "text": "Changes the format of a subtitle file: SRT, VTT, ASS, SSA, SUB, TTML, SAMI, LRC or STL. It reads text in many character sets, including Arabic, Cyrillic, Greek, Turkish, Chinese and Japanese ones, and saves it as UTF-8 or UTF-16, which repairs garbled letters. You can also remove styles and choose line endings.",
+      "uses": [
+        "Subtitles show strange symbols instead of Arabic letters: convert them from the right character set to UTF-8.",
+        "A web player needs VTT subtitles: convert your SRT file.",
+        "A styled ASS file should be plain: convert it to SRT and remove the styles."
+      ]
+    },
+    "mixmedia-subs-sync": {
+      "name": "Sync subtitles",
+      "text": "Fixes subtitles that run early or late. You can shift all lines by a time, set two lines to their correct times so the timing between them is stretched to match, or convert timing from one frame rate to another. You get a corrected subtitle file.",
+      "uses": [
+        "Every line appears two seconds too early: shift the whole file by two seconds.",
+        "Subtitles are right at the start but drift later on: set the first and last line to their true times.",
+        "Subtitles made for a 25 fps version are off on a 23.976 fps film: convert the frame rate timing."
+      ]
+    },
+    "mixmedia-subs-editor": {
+      "name": "Edit subtitles",
+      "text": "Cleans up and corrects a subtitle file. You can shift the timing, fix overlapping lines, set a minimum duration and reading speed, remove hearing-impaired notes, re-wrap lines to a maximum length and number of lines, find and replace text, handle right-to-left marks, and sort lines by time. You get a corrected subtitle file.",
+      "uses": [
+        "Lines overlap and flash on screen: fix the overlaps and set a minimum duration.",
+        "You want subtitles without sound descriptions such as [music]: remove the hearing-impaired notes.",
+        "A name is spelled wrong in every line: find and replace it in one step."
+      ]
+    },
+    "mixmedia-subs-extract": {
+      "name": "Extract subtitles",
+      "text": "Saves the subtitle tracks inside a video as separate files. You pick the track and keep its format or save it as SRT, ASS or VTT. You get a subtitle file you can edit or use with another player.",
+      "uses": [
+        "An MKV film has subtitles you want to correct: extract them, then edit the file.",
+        "Another player needs a separate subtitle file: extract the track as SRT.",
+        "A video has several languages: extract only the one you need."
+      ]
+    },
+    "mixmedia-media-info": {
+      "name": "Media info",
+      "text": "Shows all the details of a media file: format, streams, codecs, bit rates, frame rate, colour and HDR data, and metadata. It can also read the packets for a deeper look, show photo EXIF data and file hashes. You can save the report as text or JSON.",
+      "uses": [
+        "A video will not play on your TV: check its codec and format to see which one it needs.",
+        "You want to know if a clip is HDR and at what frame rate it was filmed.",
+        "You need to check that a copied file is identical: compare its hashes."
+      ]
+    },
+    "mixmedia-music-player": {
+      "name": "Music",
+      "text": "Plays the music on your phone. You browse by songs, albums, artists, genres, folders and playlists, make, import and save playlists, and use favourites, most played and recently played lists. The player has an equaliser, bass boost, surround, loudness boost, volume levelling, crossfade and albums without gaps, speed and pitch, skip silence, a sleep timer, A-B repeat and lyrics from the song or a .lrc file.",
+      "uses": [
+        "Listen to a whole album without gaps between the songs.",
+        "Fall asleep to music: set the sleep timer to stop at the end of the song.",
+        "Learn a song: loop a part with A-B repeat and slow it down without changing the pitch.",
+        "Sing along: show the lyrics and tap a line to play from there."
+      ]
+    },
+    "mixmedia-video-player": {
+      "name": "Videos",
+      "text": "Plays the videos on your phone, shown as a grid or a list with search, and resumes a video where you stopped. While playing you can jump back and forward, choose the audio track and subtitles or add a subtitle file, change the fit to the screen, lock the controls or the rotation, watch in a small window, or keep the sound playing in the background. A long press on a video opens the Studio tools for it.",
+      "uses": [
+        "Continue a film tomorrow from the exact point where you stopped.",
+        "Watch a video in a small window while you chat.",
+        "Listen to a recorded lecture with the screen off: keep the sound playing.",
+        "A film has its subtitles in a separate file: add that file while you watch."
+      ]
+    },
+    "mixmedia-channels": {
+      "name": "Channels",
+      "text": "Plays live TV and radio streams from M3U channel lists that you add from a secure link (https) or from a file on your phone. Lists can be refreshed, renamed and deleted, and channels can be searched by name, group or number and shown as a grid or a list. It opens from the Videos tab (Channels) and the Music tab (Radio). MixMedia does not provide any channels or lists; add only lists you have the right to watch.",
+      "uses": [
+        "Your TV provider gives you an M3U link: add it and watch your channels on the phone.",
+        "Listen to radio stations from a list you have: open it under Radio.",
+        "A long list is hard to browse: search a channel by its name or number."
+      ]
+    },
+    "mixmedia-widgets": {
+      "name": "Widgets",
+      "text": "Two home-screen widgets. Now playing shows your music with play, pause, next and previous, and can be resized to show more. Quick tools shows your most used tools, one tap from the home screen.",
+      "uses": [
+        "Skip songs from the home screen without opening the app.",
+        "You compress videos often: open Compress video straight from the Quick tools widget."
+      ]
+    }
+  }
+}
