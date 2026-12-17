@@ -19,5 +19,8 @@
   "devDependencies": {
     "google-play-scraper": "10.1.3",
     "html-validate": "11.16.1"
+  },
+  "overrides": {
+    "css-what": "8.1.0"
   }
 }
