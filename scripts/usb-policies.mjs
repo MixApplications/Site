@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const OUT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content', 'policies');
-const UPDATED = 'December 22, 2026';
+const UPDATED = 'December 23, 2026';
 
 // ps2       PS2 tools: game list and cover art from our artwork server, game title in crash reports,
 //           a POPS system file the user picks is kept for later drives
@@ -81,6 +81,7 @@ ${sections.map((s, i) => `      <li><a href="#s${i + 1}">${s}</a></li>`).join('\
         <li><strong>Update notice.</strong> When the App starts, it asks <strong>Google Firebase Remote Config</strong> whether a newer version is available or required. Firebase receives a Firebase installation identifier and basic app and device details.</li>
         <li><strong>Purchase check</strong> when you buy tokens or Pro (Section 4).</li>
         <li><strong>Ad connection check</strong> (free version only). To tell you when an ad blocker or Private DNS stops ads from loading, the App tries to connect to a few advertising servers. Nothing is sent beyond the connection attempt. The free version needs an internet connection: running operations pause while you are offline or while ads are blocked.</li>
+        <li>The app may connect to external servers to get the date and time. These servers receive your IP address, as with any internet connection.</li>
 ${on(a.ps2, `        <li><strong>Game artwork.</strong> The PS2 tools download the game list and cover art (for PS2 and PS1 games) from our artwork server (<code>oplm.mixapplications.com</code>). A cover-art request carries only the identifier of a game found on your drive (such as its disc serial) and your IP address; file contents are never sent.</li>\n`)}${on(a.browser, `        <li><strong>Downloads you start.</strong> ${a.browser} opens a built-in browser that starts at Google; text you type that is not a web address is sent to Google Search. The websites you visit receive your requests as in any browser, and the file you choose is downloaded from that website straight onto your USB drive. Those requests go to the websites you choose, not to us.</li>\n`)}${on(a.themes, `        <li><strong>Ventoy themes.</strong> The theme gallery opens the theme website (gnome-look.org) in your browser.</li>\n`)}    </ul>
 
     <h2 id="s2">2. Where Your Data Is</h2>
