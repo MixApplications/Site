@@ -506,7 +506,8 @@
     {
       "_comment": "Google Play app (owner 2026-12-16). status unlisted: the page goes live by itself when the daily Play sync finds the package. Text: only facts the app session confirmed (owner 2026-12-16: booting a computer from the drive and Windows To Go work, and every DROFUS and Ventoy (Unofficial) job works on a virtual drive; macOS/Linux computers are not confirmed). useCases = the Use cases section of the app page.",
       "id": "virtual-drive",
-      "name": "Virtual Drive",
+      "name": "Virtual Drive (Root)",
+      "short": "Virtual Drive",
       "pkg": "com.mixapplications.virtualdrive",
       "status": "unlisted",
       "policy": "virtual_drive_privacy.html",

@@ -1,13 +1,13 @@
-<!--meta {"title": "Privacy Policy — Virtual Drive", "description": "How the Virtual Drive app handles data: your virtual drives stay on your phone and are never uploaded; what the advertising, analytics, crash-reporting, update and purchase-check services in the app collect; your choices; and your rights under GDPR, CCPA and LGPD."} -->
+<!--meta {"title": "Privacy Policy — Virtual Drive (Root)", "description": "How the Virtual Drive (Root) app handles data: your virtual drives stay on your phone and are never uploaded; what the advertising, analytics, crash-reporting, update and purchase-check services in the app collect; your choices; and your rights under GDPR, CCPA and LGPD."} -->
   <section class="pagehead reveal in">
-    <h1>Privacy Policy — Virtual Drive</h1>
-    <p>This policy applies to the <strong>Virtual Drive</strong> app (<code>com.mixapplications.virtualdrive</code>) published by MixApplications. It is specific to Virtual Drive; other MixApplications apps have their own policies, listed in the <a href="privacy_policy.html">general privacy policy</a>. Where the two differ, this page applies to Virtual Drive.</p>
-    <span class="stamp">Last updated: December 23, 2026</span>
+    <h1>Privacy Policy — Virtual Drive (Root)</h1>
+    <p>This policy applies to the <strong>Virtual Drive (Root)</strong> app (<code>com.mixapplications.virtualdrive</code>), called Virtual Drive on this page, published by MixApplications. It is specific to Virtual Drive; other MixApplications apps have their own policies, listed in the <a href="privacy_policy.html">general privacy policy</a>. Where the two differ, this page applies to Virtual Drive.</p>
+    <span class="stamp">Last updated: December 28, 2026</span>
   </section>
 
   <div class="highlight reveal">
     <b>The short version</b>
-    <p>Virtual Drive makes your phone appear to a computer as a USB flash drive. <strong>Your virtual drives, your image files and everything on them stay on your phone</strong>; the App never uploads them. The App has no account. What is collected comes from the services built into it: ads (with consent where the law requires it), Firebase Analytics and crash reports (both off for users Google Play reports as under 18), an update check, and a purchase check when you buy Pro. Pro is a one-time purchase that removes the ads. A device report leaves your phone only if you share it yourself.</p>
+    <p>Virtual Drive makes your <strong>rooted</strong> phone appear to a computer as a USB flash drive: connecting a drive to a computer needs root. <strong>Your virtual drives, your image files and everything on them stay on your phone</strong>; the App never uploads them. The App has no account. What is collected comes from the services built into it: ads (with consent where the law requires it), Firebase Analytics (only where no consent is required or where you agreed; off under 13 and with Pro), crash reports, an update check, and a purchase check when you buy Pro. Pro is a one-time purchase that removes the ads; usage statistics are off with it. A device report leaves your phone only if you share it yourself.</p>
   </div>
 
   <nav class="toc reveal d1" aria-label="Contents">
@@ -40,14 +40,14 @@
 <p>This Privacy Policy explains how the mobile app <strong>Virtual Drive</strong> (the &ldquo;App&rdquo;), published by <strong>MixApplications</strong> ("we," "us," or "our"), handles information. By downloading or using the App, you agree to the practices described here.</p>
 
     <h2 id="s1">1. Overview</h2>
-    <p>Virtual Drive creates virtual drives on your phone and shows the active one to a computer connected with a USB cable, as a USB flash drive. It can also show an .iso or .img file that is already on your phone, read-only. We do not upload, collect or receive your drives, your image files or their contents. The App has no user accounts.</p>
+    <p>Virtual Drive creates virtual drives on your phone and shows the active one to a computer connected with a USB cable, as a USB flash drive. <strong>Showing a drive to a computer needs a rooted phone</strong> (Section 3). It can also show an .iso or .img file that is already on your phone, read-only. We do not upload, collect or receive your drives, your image files or their contents. The App has no user accounts.</p>
     <p>The App&rsquo;s use of the internet includes these services, each described below:</p>
     <ul>
         <li><strong>Ads</strong> through the Appodeal mediation platform and the ad networks reachable through it, after consent where the law requires it (Sections 6 and 17). The free version needs an internet connection; Pro has no ads.</li>
-        <li><strong>Firebase Analytics</strong>: basic usage statistics, switched off for users Google Play reports as under 18 (Sections 16 and 17).</li>
-        <li><strong>Crash reports</strong> sent to Firebase Crashlytics when the App crashes or hits an error, switched off for users Google Play reports as under 18 (Sections 16 and 17).</li>
+        <li><strong>Firebase Analytics</strong>: basic usage statistics. It is on where no consent is required or where you agreed in the consent form. It is off if you refused, have not answered or are reported as under 13, and it is off with Pro (Sections 16 and 17).</li>
+        <li><strong>Crash reports</strong> sent to Firebase Crashlytics when the App crashes or hits an error, for every user, free or Pro, whatever the age or consent choice (Section 17).</li>
         <li><strong>Update check and ad settings.</strong> When the App starts, it asks <strong>Google Firebase Remote Config</strong> whether a newer version is available or required, and how often ads may appear. As Google documents for Firebase (<a href="https://firebase.google.com/docs/android/play-data-disclosure" rel="nofollow">Firebase data disclosure</a>), Firebase collects with it a random <strong>Firebase installation identifier</strong> (created for this installation of the App; Google states it does not uniquely identify a user or a physical device), your device&rsquo;s model, brand and Android version, its country, language and time zone, and the App&rsquo;s package name and version. See also <a href="https://firebase.google.com/support/privacy" rel="nofollow">Privacy and Security in Firebase</a>.</li>
-        <li><strong>Google Play</strong>: showing and restoring the Pro purchase (Section 5) and the age range Google Play may share (Section 16).</li>
+        <li><strong>Google Play</strong>: showing and restoring the Pro purchase (Section 5) and, where sharing it is mandatory, your age range (Section 16).</li>
         <li><strong>Purchase check</strong> when you buy or restore Pro (Section 5).</li>
         <li>The app may connect to external servers to get the date and time. These servers receive your IP address, as with any internet connection.</li>
     </ul>
@@ -68,7 +68,7 @@
     <p><strong>Internet and network state.</strong> Used for the App&rsquo;s connections, including the services described in Section 1, and to tell you when you are offline.</p>
     <p><strong>Storage.</strong> The App&rsquo;s permission list includes reading and writing the phone&rsquo;s shared storage (<code>READ_EXTERNAL_STORAGE</code> and <code>WRITE_EXTERNAL_STORAGE</code>). They come with the Vungle ad SDK integration. The App&rsquo;s own code neither asks you for them nor relies on them: it lists and reads .iso and .img files through root access, as described in Section 2. If you allow storage access for the App in your Android settings, the permission applies to the whole App, including the SDKs in it. As Android documents, the write permission has no effect for this App on Android 11 and later, and the read permission has none on Android 13 and later.</p>
     <p><strong>Advertising ID.</strong> Used by the ad partners as described in Section 6.</p>
-    <p>The Google libraries and ad SDKs in the App add further entries to its permission list, as their documentation describes: Google Play Billing adds the in-app purchase permission; the ad SDKs add Android&rsquo;s advertising-services permissions (ad ID, attribution and topics), Wi-Fi state, the storage permissions described above and a fraud-prevention attestation permission; Google&rsquo;s libraries add access to the Google Play Install Referrer service and a Firebase Cloud Messaging receive permission (the App sends no push messages). The App has no camera, microphone, location or contacts permission.</p>
+    <p>The Google libraries and ad SDKs in the App add further entries to its permission list, as their documentation describes: Google Play Billing adds the in-app purchase permission; the ad SDKs add Android&rsquo;s advertising-services permissions (ad ID, attribution and topics), Wi-Fi state, the storage permissions described above and a fraud-prevention attestation permission; on Android 8.1 and older only, the App also declares Bluetooth, which the video players of the ad SDKs need there (the App does not use Bluetooth itself); Google&rsquo;s libraries add access to the Google Play Install Referrer service and a Firebase Cloud Messaging receive permission (the App sends no push messages). The App has no camera, microphone, location or contacts permission.</p>
 
     <h2 id="s4">4. Other Apps and the Computer</h2>
     <p>Our USB apps (Ultimate USB, Ventoy (Unofficial), DROFUS, ISO 2 USB and USB Tools) can read and write the <strong>active</strong> virtual drive through the App, on your phone, so that you can prepare it there; other apps are refused. They can also ask whether a file you opened in them is in use by Virtual Drive; they cannot open an .iso or .img file through the App. Nothing is sent to us by this.</p>
@@ -81,8 +81,8 @@
     <p>We never receive your payment card or banking details. Google provides us with transaction records (such as order number, product, price, date and country) in the Google Play Console, which we use only for accounting, tax and refunds.</p>
 
     <h2 id="s6">6. How Ads and Consent Work</h2>
-    <p>Ads (banners, medium rectangles, full-screen ads and an optional reward video that pauses ads for a while) are provided through the <strong>Appodeal</strong> mediation platform and the advertising networks reachable through it (listed in Section 17). Before any ad is requested, the App waits for Google Play&rsquo;s age range or a time limit (Section 16), and Appodeal&rsquo;s consent manager asks for your consent where the law requires it (for example in the EEA and the UK) and records your choice. If you do not consent, ads are shown without personalisation.</p>
-    <p>Once Google Play has confirmed Pro, the App shows no ads. If Google Play does not answer within a few seconds after the App opens, the App may start as the free version, with ads, until Google Play answers. Some ad libraries start a small component when the App opens, for every user, as their own documentation describes.</p>
+    <p>Ads (banners, medium rectangles, full-screen ads and an optional reward video that pauses ads for a while) are provided through the <strong>Appodeal</strong> mediation platform and the advertising networks reachable through it (listed in Section 17). Before any ad is requested, the App waits for Google Play&rsquo;s age answer or a time limit (Section 16), and Appodeal&rsquo;s consent form asks for your choice where the law requires it (for example in the EEA and the UK) and records it. The App has no consent question of its own. If you do not consent, ads are shown without personalisation.</p>
+    <p>Once Google Play has confirmed Pro, the App shows no ads, Appodeal does not start and usage statistics are off. If Google Play does not answer within 10 seconds after the App opens, the App works as the free version, with ads, until it does, and your purchase is not lost. Some ad libraries start a small component when the App opens, for every user, as their own documentation describes.</p>
     <p>Virtual Drive shows ads. Google AdMob and the other advertising partners named in this policy may serve ads, collect information directly from your device, and use your device&rsquo;s advertising ID (and, inside the web content of an ad, cookies or similar technologies) to show ads, limit how often you see them, measure their performance, prevent fraud and, where you have consented or the law allows, personalize them. To learn how Google uses this information, see <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow">How Google uses information from sites or apps that use our services</a>. You can choose whether Google shows you personalized ads in <a href="https://myadcenter.google.com/" rel="nofollow">My Ad Center</a>, and you can reset or delete your advertising ID at any time in your Android settings (<em>Settings &rarr; Privacy &rarr; Ads</em>, or <em>Settings &rarr; Google &rarr; Ads</em> on some devices).</p>
     <p>The ad partners never receive your virtual drives, your image files or their contents from the App.</p>
 
@@ -90,8 +90,9 @@
     <ul>
         <li><strong>Ad privacy choices.</strong> Where a privacy choice is required for your region, the main screen shows an <em>Ad privacy choices</em> button. It reopens the consent form so you can change or withdraw your consent.</li>
         <li><strong>Device controls.</strong> You can reset or delete your advertising ID in your Android settings, and choose ad personalisation in <a href="https://myadcenter.google.com/" rel="nofollow">My Ad Center</a>, at any time.</li>
-        <li><strong>Pro</strong> removes the ads.</li>
-        <li><strong>Objections.</strong> To object to usage statistics or crash reports, contact us (Section 20). Uninstalling the App ends all collection by it.</li>
+        <li><strong>Pro</strong> removes the ads, and usage statistics are off.</li>
+        <li><strong>Usage statistics.</strong> Where the consent form is shown, refusing or withdrawing your consent there turns them off.</li>
+        <li><strong>Objections.</strong> To object to crash reports, contact us (Section 20). Uninstalling the App ends all collection by it.</li>
     </ul>
 
     <h2 id="s8">8. Device Report You Choose to Share</h2>
@@ -117,7 +118,7 @@
     <p><strong>Deletion requests:</strong> we do not offer a data deletion service. We keep no user database and no account, so we hold no data from the App that we can find and delete for one person. Data collected through Firebase is deleted automatically (Crashlytics after 90 days, Analytics after the period stated above). To limit advertising data, reset or delete your advertising ID in your Android settings, change your ad consent in the App (where it is shown for your region: <em>Ad privacy choices</em> on the main screen), or contact the advertising partner directly (Section 17). Uninstalling the App or clearing its data removes everything it keeps in its own storage on your phone.</p>
 
     <h2 id="s12">12. European Privacy Rights (GDPR)</h2>
-    <p>If you are located in the EU/EEA or the UK, your personal data is processed in accordance with the General Data Protection Regulation (GDPR) and UK GDPR. The legal bases are <strong>consent</strong> (personalised advertising, and storing analytics data on your device), <strong>legitimate interests</strong> (fixing crashes, basic usage statistics, preventing fraud and invalid traffic in ads, and non-personalised ads; you can object at any time, Section 20), <strong>performance of a contract</strong> (providing the App and keeping it up to date, providing the Pro version you buy, and answering your request) and compliance with <strong>legal obligations</strong> (tax and accounting). Google acts as our processor for Firebase. You have the following rights:</p>
+    <p>If you are located in the EU/EEA or the UK, your personal data is processed in accordance with the General Data Protection Regulation (GDPR) and UK GDPR. The legal bases are <strong>consent</strong> (personalised advertising and usage statistics), <strong>legitimate interests</strong> (fixing crashes, preventing fraud and invalid traffic in ads, and non-personalised ads; you can object at any time, Section 20), <strong>performance of a contract</strong> (providing the App and keeping it up to date, providing the Pro version you buy, and answering your request) and compliance with <strong>legal obligations</strong> (tax and accounting). Google acts as our processor for Firebase. You have the following rights:</p>
     <ul>
         <li>The right to request access to the personal data that we process.</li>
         <li>The right to correct inaccurate personal data.</li>
@@ -154,21 +155,20 @@
     <p>We aim to honor data subject rights for users in other jurisdictions with comprehensive privacy laws, including Canada (PIPEDA), South Korea (PIPA), Japan (APPI), South Africa (POPIA), India (DPDPA), and Australia (Privacy Act 1988), to the extent required by applicable law. Where those laws apply to you, you may request access, correction, or deletion using the contact details in Section 20. This section describes rights we extend on request and is not a representation of independently certified or audited compliance with each named framework.</p>
 
     <h2 id="s16">16. Children and Audience</h2>
-    <p>The App is <strong>not directed to children</strong>, and we do not knowingly collect personal information from children. Because an app store cannot prevent a younger user from installing an app, the App uses Google Play&rsquo;s <strong>Age Signals API</strong>. Google Play &mdash; not the App &mdash; decides whether to share an age range, and may show its own prompt asking permission to do so.</p>
+    <p>Virtual Drive is intended for users <strong>aged 18 and older</strong>. The App is <strong>not directed to children</strong>, and we do not knowingly collect personal information from children. Because an app store cannot prevent a younger user from installing an app, the App uses Google Play&rsquo;s <strong>Age Signals API</strong>. Where Google Play says sharing an age range is mandatory, the App asks Google Play for it; elsewhere it does not ask. Google Play may show its own prompt first.</p>
     <ul>
-        <li>If Google Play reports a user <strong>under 18</strong>, a supervised account with a pending or declined approval, or an account whose age still has to be verified, ads are requested as child-directed and <strong>never personalised</strong>, and Firebase Analytics and crash reports are switched off.</li>
-        <li>Where the law requires an age range to be shared and none is available, ads are never personalised and Firebase Analytics stays off.</li>
-        <li>If Google Play reports an adult, or shares no age range where sharing is not required, the App uses its normal settings, where personalisation still depends on your consent (Section 6).</li>
-        <li>If Google Play has not answered after a short wait, the App continues as if no age range was shared and changes these settings when the answer arrives.</li>
-        <li>Pro is bought through Google Play, which handles a parent&rsquo;s approval for supervised accounts.</li>
+        <li><strong>Under 13:</strong> the App asks for child-directed, non-personalised ads, and usage statistics are off.</li>
+        <li><strong>Ages 13 to 17:</strong> the App asks for non-personalised ads. If Google Play&rsquo;s answer arrives after ads have started, this applies from the next time the App opens.</li>
+        <li><strong>Adults, or when no age is known:</strong> ads may be personalised, subject to your choice in the consent form (Section 6).</li>
+        <li>Purchases are open to all ages; for supervised accounts, Google Play asks the parent.</li>
     </ul>
-    <p>We receive only a broad age range, never a birth date or identity document. It is kept in memory for the current session only, is not stored or sent anywhere by the App, and is asked for again the next time the App starts. If you believe a child has sent us personal information, contact us (Section 20) and we will delete it.</p>
+    <p>We receive only a broad age range, never a birth date or identity document. It is kept in memory while the App is open, and is never saved, logged or sent to anyone. If you believe a child has sent us personal information, contact us (Section 20) and we will delete it.</p>
 
     <h2 id="s17">17. Data Types Collected and Shared</h2>
     <p>To operate, monetize and improve the App, specific categories of data are collected and shared through third-party SDKs:</p>
     <ul>
         <li><strong>Diagnostics</strong>: crash logs and other app performance data: stack traces, device model and Android version, how the App was installed, and basic session information. Error text in a crash report can include a technical message, such as a file path. The contents of your drives and files are never included. The advertising SDKs also collect diagnostics about their own operation.</li>
-        <li><strong>App interactions</strong>: through Firebase Analytics (basic usage such as app opens and screens; no advertising ID, and not used for ads) and through the advertising SDKs (such as ads viewed or tapped). Until the consent step is complete, and where the GDPR applies and you do not consent, Firebase Analytics stores no identifier of its own on your device. It also reads the Google Play install referrer, as Firebase documents.</li>
+        <li><strong>App interactions</strong>: through Firebase Analytics (basic usage such as app opens and screens; no advertising ID, and not used for ads) and through the advertising SDKs (such as ads viewed or tapped). It is off until you answer the consent form where one is required (Section 1). When it is on, it also reads the Google Play install referrer, as Firebase documents.</li>
         <li><strong>Approximate location</strong>: inferred by advertising SDKs and Google services from network information such as your IP address; the App does not request or use Android location permissions.</li>
         <li><strong>Device or other IDs</strong>: the advertising ID, the App Set ID used by advertising SDKs, the Firebase installation identifier, and your IP address, which every network request carries.</li>
         <li><strong>Purchase history</strong>: the purchase token of the Pro version you buy, processed as described in Section 5.</li>
@@ -186,7 +186,7 @@
             <tbody>
                 <tr>
                     <td><strong>Analytics &amp; Crash Reporting (<a href="https://firebase.google.com/support/privacy" rel="nofollow">Firebase</a> Analytics and Crashlytics)</strong></td>
-                    <td>Fixing crashes and errors, and basic usage statistics; both off for users Google Play reports as under 18 (Section 16)</td>
+                    <td>Fixing crashes and errors (Crashlytics, every user); basic usage statistics (Analytics, only where no consent is required or where you agreed; off under 13 and with Pro)</td>
                     <td>Crashlytics data is retained for 90 days; user-level and event-level Firebase Analytics data for 2 or 14 months, as set in Google Analytics. Deleted automatically thereafter.</td>
                 </tr>
                 <tr>
@@ -200,14 +200,14 @@
                     <td>Not stored in a database; server logs are kept for 30 days (Section 5).</td>
                 </tr>
                 <tr>
-                    <td><strong>Ad Networks &amp; Mediation</strong> (<a href="https://appodeal.com/privacy-policy/" rel="nofollow">Appodeal</a> mediation platform, with its own bidding through <a href="https://www.bidon.org/privacy-policy" rel="nofollow">Bidon</a>, and the networks reachable through it: <a href="https://policies.google.com/privacy" rel="nofollow">Google AdMob / Google Ad Manager</a>, <a href="https://www.bidmachine.com/privacy-policy" rel="nofollow">BidMachine</a>, <a href="https://www.bigossp.com/privacy" rel="nofollow">Bigo Ads</a>, <a href="https://www.digitalturbine.com/legal/privacy-policy" rel="nofollow">Digital Turbine Exchange (Fyber)</a>, <a href="https://www.mintegral.com/en/privacy" rel="nofollow">Mintegral</a>, <a href="https://ads.vk.com/documents" rel="nofollow">myTarget / VK Ads (including its MyTracker SDK)</a>, <a href="https://liftoff.ai/privacy-policy/" rel="nofollow">Vungle (Liftoff)</a>, and <a href="https://yandex.com/legal/confidential/en/" rel="nofollow">Yandex Ads (including its AppMetrica SDK)</a>)</td>
+                    <td><strong>Ad Networks &amp; Mediation</strong> (<a href="https://appodeal.com/privacy-policy/" rel="nofollow">Appodeal</a> mediation platform, with its own bidding through <a href="https://www.bidon.org/privacy-policy" rel="nofollow">Bidon</a>, and the networks reachable through it: <a href="https://policies.google.com/privacy" rel="nofollow">Google AdMob / Google Ad Manager</a>, <a href="https://www.bidmachine.com/privacy-policy" rel="nofollow">BidMachine</a>, <a href="https://www.bigossp.com/privacy" rel="nofollow">Bigo Ads</a>, <a href="https://www.digitalturbine.com/legal/privacy-policy" rel="nofollow">Digital Turbine Exchange (Fyber)</a>, <a href="https://liftoff.ai/privacy-policy/" rel="nofollow">Vungle (Liftoff)</a>, and <a href="https://yandex.com/legal/confidential/en/" rel="nofollow">Yandex Ads (including its AppMetrica SDK)</a>)</td>
                     <td>Advertising, Marketing, Ad personalization (where consented / permitted)</td>
                     <td>Subject to each respective partner&rsquo;s policy.</td>
                 </tr>
                 <tr>
                     <td><strong>Play Age Signals (Google Play)</strong></td>
-                    <td>Determining an age-appropriate advertising experience (Section 16)</td>
-                    <td>Not stored by us; kept in memory for the current session and asked for again on the next start.</td>
+                    <td>Choosing age-appropriate ads and turning usage statistics off under 13 (Section 16)</td>
+                    <td>Not stored by us; kept in memory while the App is open.</td>
                 </tr>
             </tbody>
         </table>
