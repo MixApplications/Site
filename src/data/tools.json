@@ -701,12 +701,12 @@
     },
     "chaome-library": {
       "name": "Theme library",
-      "text": "Keeps every theme you build or add, single parts you saved and your saved projects, and shows how many items there are and how much space they use. Search it, add a theme file or a Themes app backup (.bak), save one part of the open theme, and open, compare, share or delete any entry. Back up the whole library to a zip file and restore it later.",
+      "text": "Keeps every theme you build or add, single parts you saved and your saved projects, and shows how many items there are and how much space they use. Search it, add a theme file or a Themes app backup (.bak), save one part of the open theme, and open, install, compare, share or delete any entry. Back up the whole library to a zip file and restore it later.",
       "uses": [
         "You are moving to a new phone: back up the library to a zip file and restore it on the new phone.",
         "You like the icons of one theme: save them as a part and reuse them in a later theme.",
         "You have a backup made by the Themes app: add the .bak file and its themes appear in the library.",
-        "You keep several versions of your theme: find the one you want with search and open it in the editor again."
+        "You keep several versions of your theme: find the one you want with search and install it again."
       ],
       "free": true
     },
@@ -760,7 +760,7 @@
     },
     "chaome-aod-power-menu": {
       "name": "Always-on display and power menu",
-      "text": "Edits the theme's always-on display and power menu. For the always-on display, choose which lines (battery, notification icons, lunar calendar) can be switched in the Themes app and how each starts, replace its images, check it against the always-on display rules, or make a new one with your own layout, time size, date style and colours. For the power menu, change its texts in each language the theme carries and replace its images.",
+      "text": "Edits the theme's always-on display and power menu. For the always-on display, choose which lines (battery, notification icons, lunar calendar) can be switched in the Themes app and how each starts, replace its images, check it against the always-on display rules, or make a new one with your own layout, time size, date style and colours. For the power menu, change its texts in each language the theme carries, replace its images, or make a new power menu with Reboot and Power off.",
       "uses": [
         "The theme's always-on display is too busy: make a new one with only the time, date and battery.",
         "You want other words on the power menu: change its texts in each language the theme carries.",
@@ -800,11 +800,11 @@
     },
     "chaome-status-bar": {
       "name": "Status Bar",
-      "text": "Changes the battery, signal and Wi-Fi icons in the status bar, with a preview of the status bar. Choose from the built-in sets, or import your own signal or Wi-Fi pack from a ZIP file or a folder.",
+      "text": "Changes the battery, signal and Wi-Fi icons in the status bar, with a preview of the status bar. Choose from the built-in sets and set the colours of the drawn ones, or import your own battery, signal or Wi-Fi pack from a ZIP file or a folder.",
       "uses": [
         "You want a different battery icon: pick one of the built-in battery styles.",
         "A designer shared a status bar icon pack: import it from its ZIP file.",
-        "Your theme's Wi-Fi icon looks out of place: pick another built-in Wi-Fi set."
+        "Your status bar icons should match your accent colour: set the colours of the drawn icons."
       ],
       "free": true
     },
@@ -929,6 +929,16 @@
       ],
       "free": true
     },
+    "chaome-remove-parts": {
+      "name": "Remove parts",
+      "text": "Takes parts out of the loaded theme so the phone keeps its own default for them, while the rest of the theme stays. For each part choose: keep it in the theme, remove it, remove only its images, or remove only its colours and sizes.",
+      "uses": [
+        "You love a theme but want the phone's own home screen: remove the launcher part.",
+        "You like the theme's icons but not its Control Center: remove only that part.",
+        "You want the theme's colours but your phone's own pictures: remove only the images of a part."
+      ],
+      "free": true
+    },
     "chaome-description": {
       "name": "Description",
       "text": "Sets the theme's title, author, designer and version, the description language and a title for each language. Theme engine version keeps the theme's own, is decided at export, or is picked by you. From here you also type the lock screen's settings text in other languages.",
@@ -1019,11 +1029,21 @@
     },
     "chaome-settings": {
       "name": "Settings",
-      "text": "Phone system version sets the MIUI or HyperOS version themes are built for, from MIUI 9.4 or earlier to HyperOS 3. Other settings choose the output folder, whether the status bar and Control Center come from the theme or are the system's own, the app's language and theme (follow system, light or dark), and clear the temporary files.",
+      "text": "Phone system version sets the MIUI or HyperOS version themes are built for, from MIUI 7.5 or earlier to HyperOS 4. Other settings choose the output folder, whether the status bar and Control Center come from the theme or are the system's own, the app's language and theme (follow system, light or dark), and clear the temporary files.",
       "uses": [
         "You build a theme for an older phone: set its system version before you start.",
         "You want to keep your phone's own Control Center with any theme: choose System's own.",
         "The app uses a lot of storage: clear the temporary files; your project and chosen files are kept."
+      ],
+      "free": true
+    },
+    "chaome-keep-theme-applied": {
+      "name": "Keep my theme applied",
+      "text": "Works to stop your phone from switching back to the default theme, and tells you if a reset still happens. A short setup covers notifications, battery without restrictions, autostart and running while the app is not opened; the screen then shows whether your theme stays applied. More options can install a theme from this app again by itself after a reset (with Shizuku or root), so you only apply it once more, and pause theme update checks. It pauses if the app is force-stopped, and a phone update can still bring the default theme back.",
+      "uses": [
+        "Your theme goes back to the default after a while: turn this on and finish the setup.",
+        "You restart your phone often: allow autostart so this starts again by itself.",
+        "A phone update reset your theme: restore it from this screen."
       ],
       "free": true
     },

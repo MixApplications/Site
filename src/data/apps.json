@@ -686,7 +686,7 @@
         },
         {
           "title": "Theme check",
-          "text": "Checks a theme against the official theme rules (errors, warnings and store rules) and names the screen that fixes each one. Exports standard .mtz files for MIUI 9 to 14 and HyperOS 1 to 3."
+          "text": "Checks a theme against the official theme rules (errors, warnings and store rules) and names the screen that fixes each one. Exports standard .mtz files for MIUI up to 14 and HyperOS 1 to 4."
         },
         {
           "title": "Clean install without root",
@@ -756,6 +756,7 @@
         {
           "group": "theme-details",
           "tools": [
+            "chaome-remove-parts",
             "chaome-description",
             "chaome-preview",
             "chaome-presets-reset",
@@ -776,6 +777,7 @@
           "group": "settings",
           "tools": [
             "chaome-settings",
+            "chaome-keep-theme-applied",
             "chaome-reset-alert"
           ]
         }
